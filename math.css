@@ -1,0 +1,128 @@
+.math-page button, .math-page select, .math-page input:not([type='range']) {
+  min-height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 11px;
+  background: var(--surface);
+  color: var(--ink);
+}
+.math-page button, .math-page select { font-size: 14px; font-weight: 650; }
+.math-page button:not(:disabled):hover { border-color: var(--accent); color: var(--accent); }
+.math-page button.primary, .math-page .choices .on, .menu6 [aria-pressed='true'], #actions6 [aria-pressed='true'], #quiz6 [aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+.math-page button.primary:hover, .math-page .choices .on:hover, .math-page button[aria-pressed='true']:hover {
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+  color: #fff;
+}
+.math-actions { gap: 8px; }
+.math-actions button { background: transparent; border-color: transparent; }
+#download-status:empty { display: none; }
+.course-bar { border-bottom: 1px solid var(--line); background: var(--surface); }
+.course-bar-inner { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 61px; padding-block: 7px; }
+#hub8 { display: flex; flex-wrap: wrap; gap: 5px; }
+#hub8 button { border-color: transparent; background: transparent; }
+#hub8 .on { color: var(--accent); background: var(--tint); }
+#paper8 { white-space: nowrap; }
+
+.study-layout { display: grid; grid-template-columns: minmax(215px, 245px) minmax(0, 1fr); align-items: start; gap: clamp(25px, 4.7vw, 68px); margin-block: 36px 45px; }
+.study-sidebar { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 15px 12px 12px; }
+.study-sidebar label { margin: 0 5px 8px; color: var(--ink); font-size: 14px; }
+.study-sidebar select { width: 100%; text-overflow: ellipsis; }
+#lessons { display: grid; gap: 2px; margin-top: 10px; }
+#lessons button { display: flex; gap: 9px; align-items: baseline; width: 100%; border-color: transparent; text-align: start; line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#lessons .on { background: var(--tint); color: var(--accent); }
+#lessons span { font: 500 12px/1.2 ui-monospace, monospace; color: var(--muted); }
+
+.study-article { --reading-size: 17px; min-width: 0; overflow-wrap: anywhere; }
+.study-article.big6 { --reading-size: 21px; }
+.lesson-path { margin: 0 0 6px; color: var(--accent); font-size: 14px; font-weight: 700; }
+.study-article h1 { margin: 0 0 18px; font-size: clamp(31px, 4vw, 45px); line-height: 1.2; letter-spacing: -.055em; word-break: keep-all; }
+.study-article h2 { margin: 0 0 12px; font-size: 1.38em; line-height: 1.35; letter-spacing: -.035em; }
+.study-article .progress-note { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
+.math-page small, .math-page label { display: block; color: var(--muted); font-weight: 600; }
+.math-page small { font-size: .86em; }
+.math-page b { color: var(--accent); }
+.pane6 { padding: clamp(17px, 3vw, 29px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); font-size: var(--reading-size); }
+.menu6, #actions6, .tail6, .choices, .row { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
+.menu6 { padding: 5px; margin-bottom: 15px; background: #edebf1; border: 1px solid var(--line); border-radius: var(--radius); scroll-margin-top: 9px; }
+.menu6 button:not([aria-pressed='true']) { background: transparent; border-color: transparent; }
+.menu6 button:not([aria-pressed='true']):hover { background: var(--surface); }
+#large6 { margin-inline-start: auto; white-space: nowrap; }
+.tail6 { justify-content: flex-end; margin-top: 18px; }
+.row { justify-content: space-between; }
+.choices { margin-block: 7px; }
+.choices button { min-width: 42px; }
+
+#explore > p { max-width: 66ch; margin: 0 0 18px; color: var(--muted); word-break: keep-all; }
+.spread6 { display: grid; grid-template-columns: minmax(0, 1.14fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.spread6 figure { margin: 0; padding: 11px; background: #f5f3fc; border: 1px solid #e5e0f6; border-radius: 10px; }
+.spread6 svg { display: block; width: 100%; height: auto; margin-bottom: 8px; }
+.spread6 svg text { font: 700 18px system-ui, sans-serif; text-anchor: middle; stroke: #f5f3fc; stroke-width: 4px; paint-order: stroke; }
+.spread6 figcaption, .spread6 label { font-size: .85em; color: var(--muted); }
+.spread6 input[type='range'] { width: 100%; height: 30px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.spread6 output { color: var(--accent); }
+.note6 h3 { margin: 0 0 10px; font-size: 1.1em; }
+.note6 details { border-top: 1px solid var(--line); padding-top: 11px; }
+.note6 p { margin: 8px 0 12px; }
+.math, .eq6 { font: 1.24em/1.45 "Cambria Math", Georgia, serif; font-variant-numeric: tabular-nums; }
+.eq6 { padding: 10px 12px; border-inline-start: 3px solid var(--accent); background: var(--tint); border-radius: 5px 9px 9px 5px; color: var(--accent-hover); }
+.lesson { word-break: keep-all; }
+.lesson .lead { font-weight: 650; margin-top: 5px; }
+.lesson .balance { padding: 14px; border-radius: 9px; margin-block: 15px; background: var(--tint); }
+.lesson .math { color: var(--accent-hover); margin-block: 4px; }
+.lesson h2:not(:first-child) { margin: 23px 0 7px; }
+.lesson ol, .lesson ul { padding-inline-start: 25px; }
+.lesson li { padding: 5px 0 8px 4px; }
+.lesson li::marker { color: var(--accent); font-weight: 700; }
+.lesson details { padding-block: 10px; border-bottom: 1px solid var(--line); }
+.lesson .why { border: 0; padding-block: 2px; font-size: .88em; }
+summary { color: var(--accent-hover); cursor: pointer; font-weight: 650; }
+.proof { padding: 9px 12px; border-radius: 8px; color: #185c44; background: #eaf6ef; }
+
+#practice hr { border: 0; border-top: 1px solid var(--line); margin-block: 16px; }
+progress { width: 100%; height: 10px; accent-color: var(--accent); }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block: 14px; border-top: 1px solid var(--line); }
+.cell { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; padding: 9px; border-bottom: 1px solid var(--line); }
+.cell:nth-child(odd) { border-inline-end: 1px solid var(--line); }
+.cell .math { flex: 1; min-width: min(100%, 108px); }
+.young .cell .math { font-size: 1.35em; }
+.cell input, .cell select { width: 70px; }
+.cell i { color: var(--muted); font: 12px ui-monospace, monospace; }
+.cell small { width: 100%; }
+
+dialog { width: min(500px, calc(100% - 28px)); max-height: 90vh; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); padding: clamp(16px, 4vw, 26px); }
+dialog::backdrop { background: #1d1b367a; }
+dialog h2 { margin: 0 0 10px; font-size: 22px; }
+dialog form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+dialog input { width: 100%; }
+dialog .row input { width: 88px; }
+#sheetOpts label { flex: 1; }
+#sheetOpts select, #code8 { display: block; width: 100%; min-width: 65px; margin: 4px 0 10px; }
+#close { min-width: 42px; font-size: 19px; line-height: 1; }
+#again8 { color: var(--accent); text-decoration: underline; }
+
+@media (max-width: 990px) {
+  .spread6 { grid-template-columns: 1fr; }
+  .spread6 figure { width: min(100%, 500px); }
+}
+
+@media (max-width: 720px) {
+  .math-page .header-inner { flex-wrap: wrap; gap: 8px; padding-block: 10px; }
+  .math-actions { gap: 4px; flex-wrap: wrap; }
+  .math-actions button, .math-actions select, #hub8 button, #paper8 { padding-inline: 7px; font-size: 13px; }
+  .study-layout { grid-template-columns: minmax(0, 1fr); gap: 21px; margin-block: 15px 30px; }
+  .study-sidebar { padding: 10px; }
+  #lessons { display: flex; overflow: auto; padding-bottom: 4px; }
+  #lessons button { flex: none; width: auto; }
+  .menu6 { gap: 4px; }
+  .menu6 button { padding-inline: 8px; }
+}
+
+@media (max-width: 550px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .cell:nth-child(odd) { border-inline-end: 0; }
+}

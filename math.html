@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Forma Academy의 수학 학습실. 개념과 풀이, 예제, 확인 문제와 인쇄용 학습지를 제공합니다.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>수학 학습실 · Forma Academy</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="math.css">
+  <script src="math.js" defer></script>
+</head>
+<body class="math-page">
+  <a class="skip-link" id="skip-content" href="#lesson-content">학습 내용으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
+      <div class="site-nav math-actions">
+        <button id="download" type="button">HTML 다운로드</button>
+        <button id="dash" type="button">로그인</button>
+        <select id="lang" aria-label="언어">
+          <option lang="en">English</option>
+          <option lang="ko" selected>한국어</option>
+          <option lang="es">Español</option>
+          <option lang="zh">中文</option>
+        </select>
+        <small id="download-status" role="status"></small>
+      </div>
+    </div>
+  </header>
+  <div class="course-bar">
+    <div class="shell course-bar-inner">
+      <nav id="hub8" aria-label="수학 과정"></nav>
+      <button class="button button-quiet" id="paper8" type="button">PDF 인쇄</button>
+    </div>
+  </div>
+  <main class="shell study-layout">
+    <aside class="study-sidebar">
+      <label for="course" id="outline">학습 목차</label>
+      <select id="course"></select>
+      <nav id="lessons" aria-labelledby="outline"></nav>
+    </aside>
+    <article id="lesson-content" class="study-article" tabindex="-1">
+      <noscript>이 학습실을 사용하려면 JavaScript를 켜 주세요.</noscript>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Forma Academy</span><small>Good Mind Society · Linkers Project 3.0</small></div>
+  </footer>
+</body>
+</html>
