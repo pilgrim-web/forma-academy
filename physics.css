@@ -1,0 +1,29 @@
+.physics-page .spread6 svg text, .print-diagram text { font: 650 13px system-ui, sans-serif; fill: #24203e; }
+.physics-page .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.physics-page .spread6 figure label { display: flex; justify-content: space-between; gap: 6px; }
+.physics-page .spread6 figcaption { margin-bottom: 7px; color: var(--accent-hover); font-weight: 650; }
+.physics-page .pane6 .row + h3 { margin-top: 18px; }
+.physics-page .pane6 form { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-block: 12px; }
+.physics-page .answer { width: 8em; }
+.physics-page .pane6 .note { color: var(--muted); font-size: .86em; }
+.physics-page #feedback:empty { display: none; }
+.physics-page #feedback { font-weight: 650; color: var(--accent-hover); }
+#print-dialog form { display: block; }
+#print-dialog form .row { justify-content: flex-start; }
+#print-dialog .row input { width: auto; }
+#print-area { display: none; }
+
+@media print {
+  @page { size: auto; margin: 14mm; }
+  html, body { background: #fff; color: #000; font-size: 10.5pt; }
+  .physics-page > :not(#print-area) { display: none !important; }
+  #print-area { display: block; }
+  .sheet:not(:last-child) { break-after: page; }
+  .sheet h1 { margin: 0 0 5mm; font-size: 17pt; }
+  .sheet h2 { margin: 5mm 0 2mm; font-size: 12pt; }
+  .sheet p { margin: 2mm 0; }
+  .sheet li { margin: 2mm 0; break-inside: avoid; }
+  .sheet .write { height: 7mm; border-bottom: 1px solid #888; }
+  .sheet .print-diagram { width: 84mm; height: 42mm; }
+  .sheet .metric { margin: 1mm 0; }
+}

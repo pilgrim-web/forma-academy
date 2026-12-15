@@ -7,16 +7,23 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <title>수학 학습실 · Forma Academy</title>
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="math.css">
+  <link rel="stylesheet" href="study.css">
+  <script src="study.js" defer></script>
   <script src="math.js" defer></script>
 </head>
-<body class="math-page">
+<body class="study-page math-page">
   <a class="skip-link" id="skip-content" href="#lesson-content">학습 내용으로 건너뛰기</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
-      <div class="site-nav math-actions">
-        <button id="download" type="button">HTML 다운로드</button>
+      <div class="study-brand">
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
+        <nav class="subject-nav" aria-label="과목" data-online-only>
+          <a href="math.html" aria-current="page" data-subject="math">수학</a>
+          <a href="physics.html" data-subject="physics">물리</a>
+        </nav>
+      </div>
+      <div class="site-nav study-actions">
+        <button id="download" type="button" data-filename="Forma-Academy-Math.html">HTML 다운로드</button>
         <button id="dash" type="button">로그인</button>
         <select id="lang" aria-label="언어">
           <option lang="en">English</option>
@@ -30,8 +37,8 @@
   </header>
   <div class="course-bar">
     <div class="shell course-bar-inner">
-      <nav id="hub8" aria-label="수학 과정"></nav>
-      <button class="button button-quiet" id="paper8" type="button">PDF 인쇄</button>
+      <nav class="level-nav" id="hub8" aria-label="수학 과정"></nav>
+      <button class="button button-quiet print-button" id="paper8" type="button">PDF 인쇄</button>
     </div>
   </div>
   <main class="shell study-layout">
@@ -45,7 +52,13 @@
     </article>
   </main>
   <footer class="site-footer">
-    <div class="shell footer-inner"><span>Forma Academy</span><small>Good Mind Society · Linkers Project 3.0</small></div>
+    <div class="shell footer-inner">
+      <a class="credit-link" href="https://goodmindsociety.org/linkers/">Good Mind Society · Linkers Project</a>
+      <div class="footer-links">
+        <a href="support.html" data-online-only data-footer="donate">Zelle 후원</a>
+        <a href="mailto:js@goodmindsociety.com?subject=Forma%20Academy%20Feedback" data-footer="feedback">피드백</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

@@ -100,28 +100,39 @@ button:disabled { opacity: .55; cursor: default; }
 .courses { padding: 32px 0 49px; border-top: 1px solid var(--line); scroll-margin-top: 20px; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; margin-bottom: 18px; }
 .section-heading h2 { margin: 0; font-size: 29px; letter-spacing: -.055em; line-height: 1.3; }
-.section-heading p { margin: 0; color: var(--muted); font-size: 14px; }
-.course-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
-.course-card { display: grid; grid-template-columns: auto 1fr auto; gap: 13px; align-items: start; padding: 19px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); word-break: keep-all; }
-.course-card:hover { border-color: var(--accent); }
-.course-icon { display: grid; place-items: center; width: 43px; height: 43px; border-radius: 8px; font: italic 25px/1 Georgia, serif; }
-.course-icon.elementary { background: #e6f2ec; color: #24634d; }
-.course-icon.middle { background: #efebfc; color: #5040a6; }
-.course-icon.high { background: #f4ece3; color: #82502f; }
-.course-card h3 { margin: 1px 0 2px; font-size: 17px; letter-spacing: -.035em; line-height: 1.4; }
+.course-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }
+.course-card { padding: 19px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); word-break: keep-all; }
+.course-card:hover, .course-card:focus-within { border-color: var(--accent); }
+.course-heading { display: grid; grid-template-columns: auto 1fr auto; align-items: start; gap: 13px; }
+.course-icon { display: grid; place-items: center; width: 43px; height: 43px; border-radius: 8px; background: var(--tint); color: var(--accent); font: italic 25px/1 Georgia, serif; }
+.course-card h3 { margin: 1px 0 2px; font-size: 18px; letter-spacing: -.035em; line-height: 1.4; }
 .course-card p, .course-card small { margin: 0; color: var(--muted); font-size: 13px; }
-.course-card small { display: block; margin-top: 8px; }
+.course-levels { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 13px; }
+.course-levels a { padding: 5px 9px; border: 1px solid var(--line); border-radius: 7px; font-size: 13px; font-weight: 700; }
+.course-levels a:hover { border-color: var(--accent); color: var(--accent); }
+.course-levels small { margin-inline-start: auto; }
 .course-arrow { color: var(--accent); font: 700 17px/1.2 system-ui, sans-serif; }
 
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 5px 18px; flex-wrap: wrap; padding-block: 21px; font-size: 14px; }
-.footer-inner span { font-weight: 700; }
-.footer-inner small { color: var(--muted); font-size: 12px; }
+.credit-link { color: var(--muted); font-weight: 700; }
+.footer-links { display: flex; gap: 16px; flex-wrap: wrap; color: var(--accent); font-weight: 650; }
+.footer-inner a:hover, .support a:hover { text-decoration: underline; }
+
+.support { min-height: 60vh; padding-block: 42px; }
+.support h1 { margin: 0 0 18px; font-size: clamp(32px, 4vw, 45px); letter-spacing: -.055em; }
+.support-details { display: flex; align-items: center; gap: 18px 28px; flex-wrap: wrap; max-width: 760px; padding: clamp(18px, 3.2vw, 32px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.support-qr { position: relative; flex: 0 0 200px; height: 200px; overflow: hidden; border-radius: 8px; background: #fff; }
+.support-qr img { display: block; position: absolute; inset: 50% auto auto 50%; width: 520px; height: auto; transform: translate(-50%, -50%); }
+.support-details h2, .support-details p { margin: 0 0 6px; }
+.support-details div { flex: 1 1 250px; }
+.support-details p { color: var(--muted); word-break: keep-all; overflow-wrap: anywhere; }
+.support-details strong, .support-details a { color: var(--accent); }
 
 @media (max-width: 940px) {
   .hero { gap: 30px; }
   .wide-break { display: none; }
-  .course-card { gap: 9px; padding: 16px 12px; }
+  .course-card { padding: 16px 12px; }
   .course-icon { width: 35px; height: 35px; font-size: 21px; }
 }
 
@@ -138,7 +149,7 @@ button:disabled { opacity: .55; cursor: default; }
   .graph-card { padding: 16px; }
   .graph-formula { font-size: 32px; }
   .course-grid { grid-template-columns: 1fr; gap: 10px; }
-  .course-card { gap: 13px; padding: 14px; }
+  .course-card { padding: 14px; }
   .courses { padding-block: 24px 34px; }
 }
 

@@ -84,7 +84,7 @@ function attach6(){
  sample.className='lesson'
  while(split.nextSibling)sample.append(split.nextSibling)
  sample.prepend(split)
- $('.concept').insertAdjacentHTML('beforebegin','<div class="menu6">'+tabs6.map((x,i)=>'<button data-tab="'+i+'">'+T(x)+'</button>').join('')+'<button id="large6" aria-label="'+T('Larger type|큰 글씨|Texto grande|大字')+'">A+</button></div><section id="explore"></section><section class="concept full" id="samples"></section><section class="card" id="quiz6"></section>')
+ $('.concept').insertAdjacentHTML('beforebegin','<div class="menu6">'+tabs6.map((x,i)=>'<button data-tab="'+i+'">'+T(x)+'</button>').join('')+'<button id="large6" class="reader-size" aria-label="'+T('Larger type|큰 글씨|Texto grande|大字')+'">A+</button></div><section id="explore"></section><section class="concept full" id="samples"></section><section class="card" id="quiz6"></section>')
  $('#samples').append(sample)
  article.classList.toggle('big6',reader6)
  $('#large6').setAttribute('aria-pressed',reader6)
@@ -450,9 +450,8 @@ function quiz6(){
 
 function render(){bar();hub8();
 document.documentElement.lang=langs[L];$('#lang').selectedIndex=L
+localizeStudy(T)
 $('#lang').setAttribute('aria-label', T('Language|언어|Idioma|语言'))
-if($('#download'))$('#download').textContent=T('Download HTML|HTML 다운로드|Descargar HTML|下载 HTML')
-$('#skip-content').textContent=T('Skip to lesson|학습 내용으로 건너뛰기|Ir a la lección|跳到课程')
 $('#outline').textContent=T('Course outline|학습 목차|Temario|课程目录')
 $('#course').innerHTML=(standalone8<0?[0,1,2]:[standalone8]).map(c=>'<optgroup label="'+T(schools8[c])+'">'+years8[c].map(j=>'<option value="'+(j*12)+'" '+(j===year(k)?'selected':'')+'>'+schoolName8(j*12)+' · '+T(tracks[j])+'</option>').join('')+'</optgroup>').join('')
 $('#lessons').innerHTML=topics.map(([s],j)=>year(j)!==year(k)?'':'<button data-k="'+j+'"'+(k===j?' class="on" aria-current="true"':'')+'><span>'+ordinal(j)+'</span>'+T(s)+'</button>').join('')
@@ -1033,43 +1032,6 @@ function hub8(){
  $('#paper8').textContent='PDF · '+T('Print|인쇄|Imprimir|打印')
 }
 
-async function downloadLessonApp(){
- const button=$('#download')
- button.disabled=true
- $('#download-status').textContent=''
- try{
-  const paths=['math.html','styles.css','math.css','math.js']
-  const [html,sharedStyles,lessonStyles,script]=await Promise.all(paths.map(async path=>{
-   const response=await fetch(path)
-   if(!response.ok)throw new Error(path)
-   return response.text()
-  }))
-  const offline=new DOMParser().parseFromString(html,'text/html')
-  const policy=offline.querySelector('meta[http-equiv="Content-Security-Policy"]')
-  policy.content=policy.content.replace("script-src 'self'", "script-src 'unsafe-inline'")
-  offline.querySelector('.brand').removeAttribute('href')
-  offline.querySelector('#download').remove()
-  offline.querySelector('#download-status').remove()
-  for(const [index,link] of [...offline.querySelectorAll('link[rel="stylesheet"]')].entries()){
-   const style=offline.createElement('style')
-   style.textContent=[sharedStyles,lessonStyles][index]
-   link.replaceWith(style)
-  }
-  offline.querySelector('script').remove()
-  const inline=offline.createElement('script')
-  inline.textContent=script.replace(/<\/script/gi,'<\\/script')
-  offline.body.append(inline)
-  const file=new Blob(['<!doctype html>\n',offline.documentElement.outerHTML],{type:'text/html;charset=utf-8'})
-  const url=URL.createObjectURL(file)
-  const link=document.createElement('a')
-  link.href=url;link.download='Forma-Academy-Math.html'
-  document.body.append(link);link.click();link.remove()
-  setTimeout(()=>URL.revokeObjectURL(url),30000)
- }catch{
-  $('#download-status').textContent=T('Could not download HTML.|HTML을 다운로드하지 못했습니다.|No se pudo descargar el HTML.|无法下载 HTML。')
- }finally{button.disabled=false}
-}
-
 function guide(){return '<b>'+T('Words in this example|예제로 배우는 용어 설명|Vocabulario del ejemplo|例题词解')+'</b><br>'+T(notes[k])}
 let size=10,page=0,answers={},marks={},events=[],goals=[10,30,150,1500],user='',dlg=document.createElement('dialog')
 document.body.append(dlg)
@@ -1142,11 +1104,6 @@ else if(id=='next')page++
 else if(id=='prev')page--
 else return
 render();if(set.length)$('#practice').scrollIntoView()
-}
-const downloadButton=$('#download')
-if(downloadButton){
- downloadButton.hidden=location.protocol==='file:'
- downloadButton.onclick=downloadLessonApp
 }
 window.addEventListener('hashchange',()=>{
  const lesson=linkedLesson()

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="그래프로 개념을 이해하고 예제와 학습지로 연습하는 Forma Academy 수학 학습실. 초등부터 고등까지 156개 단원을 둘러보세요.">
-  <title>Forma Academy — 수학</title>
+  <meta name="description" content="그래프와 모형으로 개념을 이해하고 예제와 학습지로 연습하는 Forma Academy의 수학·물리 학습실입니다.">
+  <title>Forma Academy — 수학과 물리</title>
   <link rel="stylesheet" href="styles.css">
   <script src="graph.js" defer></script>
 </head>
@@ -14,19 +14,20 @@
     <div class="shell header-inner">
       <a class="brand" href="./" aria-current="page"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
       <nav class="site-nav" aria-label="주 메뉴">
-        <a href="#courses">수학 과정</a>
-        <a class="button button-quiet" href="math.html">학습실 <span aria-hidden="true">↗</span></a>
+        <a href="#courses">학습 과정</a>
+        <a href="math.html">수학</a>
+        <a href="physics.html">물리</a>
       </nav>
     </div>
   </header>
   <main class="shell" id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">수학 개념을<br><em>눈으로 이해해요.</em></h1>
-        <p>그래프를 움직여 원리를 발견하고,<br class="wide-break"> 예제와 학습지로 배운 내용을 확인해 보세요.</p>
+        <h1 id="hero-title">수학과 물리를<br><em>눈으로 이해해요.</em></h1>
+        <p>그래프와 모형을 직접 움직여 개념을 이해하고,<br class="wide-break"> 예제와 학습지로 배운 내용을 확인해 보세요.</p>
         <div class="hero-actions">
           <a class="button primary" href="math.html">수학 시작하기 <span aria-hidden="true">→</span></a>
-          <a class="text-link" href="#courses">과정 살펴보기 <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="physics.html">물리 시작하기 <span aria-hidden="true">→</span></a>
         </div>
       </div>
       <figure class="graph-card">
@@ -44,30 +45,42 @@
     </section>
     <section id="courses" class="courses" aria-labelledby="courses-title">
       <div class="section-heading">
-        <h2 id="courses-title">수학 과정</h2>
-        <p>초등부터 고등까지 · 156개 단원</p>
+        <h2 id="courses-title">학습 과정</h2>
       </div>
       <div class="course-grid">
-        <a class="course-card" href="math.html#lesson-84">
-          <span class="course-icon elementary" aria-hidden="true">½</span>
-          <div><h3>초등 수학</h3><p>수와 연산, 분수, 도형</p><small>72개 단원</small></div>
-          <span class="course-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="course-card" href="math.html#lesson-48">
-          <span class="course-icon middle" aria-hidden="true">x²</span>
-          <div><h3>중등 수학</h3><p>비율, 함수, 대수와 자료</p><small>36개 단원</small></div>
-          <span class="course-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="course-card" href="math.html#lesson-0">
-          <span class="course-icon high" aria-hidden="true">∫</span>
-          <div><h3>고등 수학</h3><p>방정식, 기하, 미적분과 통계</p><small>48개 단원</small></div>
-          <span class="course-arrow" aria-hidden="true">↗</span>
-        </a>
+        <section class="course-card" aria-labelledby="math-title">
+          <a class="course-heading" href="math.html">
+            <span class="course-icon" aria-hidden="true">x²</span>
+            <div><h3 id="math-title">수학</h3><p>수와 연산, 함수, 기하, 미적분과 통계</p></div>
+            <span class="course-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="course-levels" aria-label="수학 수준">
+            <a href="math.html#lesson-84">초등</a><a href="math.html#lesson-48">중등</a><a href="math.html#lesson-0">고등</a>
+            <small>156개 단원</small>
+          </div>
+        </section>
+        <section class="course-card" aria-labelledby="physics-title">
+          <a class="course-heading" href="physics.html">
+            <span class="course-icon" aria-hidden="true">Δv</span>
+            <div><h3 id="physics-title">물리</h3><p>힘과 운동, 에너지, 파동, 전기와 자기</p></div>
+            <span class="course-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="course-levels" aria-label="물리 수준">
+            <a href="physics.html#lesson-push">초등</a><a href="physics.html#lesson-speed">중등</a><a href="physics.html#lesson-kinematics">고등</a><a href="physics.html#lesson-rotation">고등 심화</a>
+            <small>38개 단원</small>
+          </div>
+        </section>
       </div>
     </section>
   </main>
   <footer class="site-footer">
-    <div class="shell footer-inner"><span>Forma Academy</span><small>Good Mind Society · Linkers Project 3.0</small></div>
+    <div class="shell footer-inner">
+      <a class="credit-link" href="https://goodmindsociety.org/linkers/">Good Mind Society · Linkers Project</a>
+      <div class="footer-links">
+        <a href="support.html">Zelle 후원</a>
+        <a href="mailto:js@goodmindsociety.com?subject=Forma%20Academy%20Feedback">피드백</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

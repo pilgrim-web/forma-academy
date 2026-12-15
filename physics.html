@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Forma Academy 물리 학습실. 초등부터 고등 심화까지 모형, 예제와 학습지로 38개 단원을 공부할 수 있습니다.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>물리 학습실 · Forma Academy</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="study.css">
+  <link rel="stylesheet" href="physics.css">
+  <script src="study.js" defer></script>
+  <script src="physics.js" defer></script>
+</head>
+<body class="study-page physics-page">
+  <a class="skip-link" id="skip-content" href="#lesson-content">학습 내용으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="study-brand">
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
+        <nav class="subject-nav" aria-label="과목" data-online-only>
+          <a href="math.html" data-subject="math">수학</a>
+          <a href="physics.html" aria-current="page" data-subject="physics">물리</a>
+        </nav>
+      </div>
+      <div class="site-nav study-actions">
+        <button id="download" type="button" data-filename="Forma-Academy-Physics.html">HTML 다운로드</button>
+        <select id="language" aria-label="언어">
+          <option lang="en" value="0">English</option>
+          <option lang="ko" value="1" selected>한국어</option>
+          <option lang="es" value="2">Español</option>
+          <option lang="zh" value="3">中文</option>
+        </select>
+        <small id="download-status" role="status"></small>
+      </div>
+    </div>
+  </header>
+  <div class="course-bar">
+    <div class="shell course-bar-inner">
+      <nav class="level-nav" id="physics-levels" aria-label="물리 과정"></nav>
+      <button class="button button-quiet print-button" id="library-print" type="button">PDF · 인쇄</button>
+    </div>
+  </div>
+  <main class="shell study-layout">
+    <aside class="study-sidebar">
+      <h2 id="outline">학습 목차</h2>
+      <p class="progress-note" id="sidebar-caption"></p>
+      <nav id="lessons" aria-labelledby="outline"></nav>
+    </aside>
+    <article id="lesson-content" class="study-article" tabindex="-1">
+      <noscript>이 학습실을 사용하려면 JavaScript를 켜 주세요.</noscript>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="credit-link" href="https://goodmindsociety.org/linkers/">Good Mind Society · Linkers Project</a>
+      <div class="footer-links">
+        <a href="support.html" data-online-only data-footer="donate">Zelle 후원</a>
+        <a href="mailto:js@goodmindsociety.com?subject=Forma%20Academy%20Physics%20Feedback" data-footer="feedback">피드백</a>
+      </div>
+    </div>
+  </footer>
+  <div id="print-area"></div>
+</body>
+</html>
