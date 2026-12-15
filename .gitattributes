@@ -1,0 +1,3 @@
+economy-materials/**/*.pdf binary
+economy-materials/*.epub binary
+economy-materials/*.csv -text whitespace=cr-at-eol

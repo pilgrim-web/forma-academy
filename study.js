@@ -3,6 +3,7 @@ function localizeStudy(translate) {
     '.subject-nav': 'Subjects|과목|Materias|学科',
     '[data-subject="math"]': 'Math|수학|Matemáticas|数学',
     '[data-subject="physics"]': 'Physics|물리|Física|物理',
+    '[data-subject="economy"]': 'Economics|경제|Economía|经济',
     '[data-footer="donate"]': 'Give with Zelle|Zelle 후원|Donar con Zelle|通过 Zelle 捐赠',
     '[data-footer="feedback"]': 'Feedback|피드백|Comentarios|反馈',
     '#skip-content': 'Skip to lesson|학습 내용으로 건너뛰기|Ir a la lección|跳到课程',

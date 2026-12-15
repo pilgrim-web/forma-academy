@@ -1,0 +1,52 @@
+.economy-page .pane6 section + section, .economy-page .pane6 > details { margin-top: 20px; }
+.economy-page .pane6 p { margin: 0 0 12px; }
+.economy-page .inquiry { font: inherit; font-weight: 700; }
+.economy-page .case-name { margin: -9px 0 14px; color: var(--muted); }
+.economy-page .session-plan ol { margin-block: 6px 15px; padding-inline-start: 22px; }
+.economy-page .session-plan li { margin-bottom: 4px; }
+.economy-page .source-note { display: inline; min-height: auto; margin-inline: 2px; padding: 0 3px; color: var(--accent); font-size: .78em; }
+.economy-page .references-list { padding-inline-start: 22px; }
+.economy-page .references-list li { margin-block: 6px; }
+.economy-page .references-list a, .economy-page dialog a { color: var(--accent-hover); text-decoration: underline; text-underline-offset: 2px; }
+
+.economy-page figure { margin: 15px 0; padding: 12px; background: var(--background); border: 1px solid var(--line); border-radius: var(--radius); }
+.economy-page figure canvas { display: block; width: 100%; max-width: 620px; height: auto; margin-inline: auto; }
+.economy-page figcaption { font-size: .85em; color: var(--muted); }
+.economy-page .data-table { width: 100%; border-collapse: collapse; margin-bottom: 7px; font-size: .88em; }
+.economy-page .data-table caption { text-align: start; padding: 0 0 6px; color: var(--muted); }
+.economy-page .data-table th, .economy-page .data-table td { border-top: 1px solid var(--line); padding: 5px 4px; text-align: start; }
+.economy-page .data-table td:last-child { text-align: end; font-variant-numeric: tabular-nums; }
+.economy-page .chart-cell { width: 42%; }
+.economy-page .bar-track { position: relative; height: 15px; background: var(--tint); border-radius: 3px; }
+.economy-page .bar-track i { position: absolute; inset: 3px auto 3px var(--left); width: var(--width); border-radius: 2px; background: var(--accent); }
+.economy-page .bar-track i.negative { background: #9c4a20; }
+.economy-page .bar-origin { position: absolute; left: var(--zero); height: 100%; border-left: 1px solid var(--ink); }
+.economy-page .chart-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 5px 0 0; padding: 0; list-style: none; font-size: .86em; }
+.economy-page .chart-legend li { display: flex; align-items: center; gap: 6px; }
+.economy-page .chart-legend span { width: 15px; border-top: 3px solid var(--curve); }
+
+.economy-page fieldset { min-width: 0; border: 0; padding: 0; margin: 0; }
+.economy-page .quiz-option { display: flex; gap: 7px; align-items: center; margin-block: 5px; padding: 7px; border: 1px solid var(--line); border-radius: 8px; font-size: .93em; color: var(--ink); }
+.economy-page .quiz-option input[type='radio'] { flex: none; min-height: auto; accent-color: var(--accent); }
+.economy-page textarea { width: 100%; min-height: 9em; padding: 9px; font: inherit; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; resize: vertical; }
+.economy-page .feedback { color: var(--accent-hover); font-weight: 650; }
+.economy-page .feedback:empty { display: none; }
+.economy-page .lesson-pager { margin-top: 13px; }
+.economy-page .dialog-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.economy-page .chapter-files { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px 10px; padding-left: 21px; }
+.economy-page .materials-list { padding-left: 22px; }
+.economy-page .materials-list li { margin-block: 7px; }
+
+@media (max-width: 470px) {
+  .economy-page .chart-cell { width: 24%; }
+  .economy-page .pane6 figure { padding-inline: 8px; }
+}
+
+@media print {
+  @page { margin: 14mm; }
+  .economy-page { background: #fff; color: #000; }
+  .economy-page > :not(main), .economy-page .study-sidebar, .economy-page .menu6, .economy-page .lesson-pager, .economy-page .tail6 { display: none !important; }
+  .economy-page .study-layout { display: block; width: auto; margin: 0; }
+  .economy-page .pane6 { padding: 0; border: 0; font-size: 11pt; }
+  .economy-page figure { break-inside: avoid; print-color-adjust: exact; }
+}

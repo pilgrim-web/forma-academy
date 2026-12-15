@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="희소성부터 현대 경제 정책까지, 역사와 통계로 공부하는 Forma Academy의 18주 경제 수업입니다.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>경제 학습실 · Forma Academy</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="study.css">
+  <link rel="stylesheet" href="economy.css">
+  <script src="study.js" defer></script>
+  <script src="economy-data.js" defer></script>
+  <script src="economy-locales.js" defer></script>
+  <script src="economy.js" defer></script>
+</head>
+<body class="study-page economy-page">
+  <a class="skip-link" id="skip-content" href="#lesson-content">학습 내용으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="study-brand">
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
+        <nav class="subject-nav" aria-label="과목" data-online-only>
+          <a href="math.html" data-subject="math">수학</a>
+          <a href="physics.html" data-subject="physics">물리</a>
+          <a href="economy.html" aria-current="page" data-subject="economy">경제</a>
+        </nav>
+      </div>
+      <div class="site-nav study-actions">
+        <button id="download" type="button" data-filename="Forma-Academy-Economy.html">HTML 다운로드</button>
+        <select id="language" aria-label="언어">
+          <option value="0" lang="en">English</option>
+          <option value="1" lang="ko" selected>한국어</option>
+          <option value="2" lang="es">Español</option>
+          <option value="3" lang="zh">中文</option>
+        </select>
+        <small id="download-status" role="status"></small>
+      </div>
+    </div>
+  </header>
+  <div class="course-bar">
+    <div class="shell course-bar-inner">
+      <nav id="economy-levels" class="level-nav" aria-label="경제 수업 주차"></nav>
+      <button class="button button-quiet print-button" id="materials" type="button">자료 · PDF</button>
+    </div>
+  </div>
+  <main class="shell study-layout">
+    <aside class="study-sidebar">
+      <h2 id="outline">학습 목차</h2>
+      <p class="progress-note" id="course-size">18주 · 36차시</p>
+      <nav id="lessons" aria-labelledby="outline"></nav>
+    </aside>
+    <article id="lesson-content" class="study-article" tabindex="-1">
+      <noscript>이 학습실을 사용하려면 JavaScript를 켜 주세요.</noscript>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="credit-link" href="https://goodmindsociety.org/linkers/">Good Mind Society · Linkers Project</a>
+      <div class="footer-links">
+        <a href="support.html" data-online-only data-footer="donate">Zelle 후원</a>
+        <a href="mailto:js@goodmindsociety.com?subject=Forma%20Academy%20Economics%20Feedback" data-footer="feedback">피드백</a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="references-dialog" aria-labelledby="references-title"></dialog>
+  <dialog id="materials-dialog" aria-labelledby="materials-title"></dialog>
+</body>
+</html>
