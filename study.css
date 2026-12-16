@@ -77,6 +77,11 @@
 .note6 h3 { margin: 0 0 10px; font-size: 1.1em; }
 .note6 details { border-top: 1px solid var(--line); padding-top: 11px; }
 .note6 p { margin: 8px 0 12px; }
+.model-playback { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+.study-hint { margin-block: 10px; padding: 8px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--tint); font-size: .9em; }
+.study-hint p { margin: 7px 0 3px; }
+.study-hint > details { margin-top: 8px; }
+.cell > .study-hint { width: 100%; margin-block: 3px 0; }
 .math, .eq6 { font: 1.24em/1.45 "Cambria Math", Georgia, serif; font-variant-numeric: tabular-nums; }
 .eq6 { padding: 10px 12px; border-inline-start: 3px solid var(--accent); background: var(--tint); border-radius: 5px 9px 9px 5px; color: var(--accent-hover); }
 .lesson { word-break: keep-all; }

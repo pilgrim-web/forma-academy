@@ -49,7 +49,7 @@ const levels=[
  'High School · 9–12|고등 물리 · 9–12|Preparatoria · 9–12|高中 · 9–12',
  'Advanced · 11–12|고등 심화 · 11–12|Avanzado · 11–12|高中进阶 · 11–12'
 ];
-const tabs=['Explore|그림으로 이해|Explorar|探索','Steps|개념과 풀이|Pasos|步骤','Examples|예제|Ejemplos|例题','Try it|이해 확인|Comprueba|自测','Practice|학습지|Práctica|练习'];
+const tabs=['Animation|애니메이션|Animación|动画','Steps|개념과 풀이|Pasos|步骤','Examples|예제|Ejemplos|例题','Try it|이해 확인|Comprueba|自测','Practice|학습지|Práctica|练习'];
 const u={
  band:'Choose a level|학습 수준 선택|Elige un nivel|选择学段',lessons:'Lessons|단원|Lecciones|课程',
  download:'Download offline|오프라인 다운로드|Descargar sin conexión|下载离线版', print:'Print / PDF|인쇄 / PDF|Imprimir / PDF|打印 / PDF',pack:'Print packets|전체 자료 인쇄|Imprimir cuadernos|打印学习册',
@@ -77,6 +77,7 @@ let band=[0,1,2,3].includes(saved.band)?saved.band:0;
 let lesson=content.find(item=>item[0][1]===saved.lesson&&+item[0][0]===band)||content.find(item=>+item[0][0]===band);
 let done=Array.isArray(saved.done)?saved.done:[];
 let large=!!saved.large, tab=0, difficulty=0, modelValue=2, index=0, problems=[], passed=new Set();
+let pausePhysicsPlayback;
 function keep(){
  try{localStorage.setItem('forma-physics-v1',JSON.stringify({language,band,lesson:lesson[0][1],done,large}));}catch{}
 }
@@ -364,14 +365,33 @@ const followUps={
  fields:['A compass reacts without touching a wire carrying current. What does this show?|나침반이 전류가 흐르는 도선에 닿지 않고도 반응해요. 무엇을 보여 줄까요?|Una brújula reacciona sin tocar un cable con corriente. ¿Qué indica?|指南针没有接触通电导线却发生偏转。这说明什么？','The wire’s magnetic effect extends into space|도선의 자기 효과가 주변 공간에 미쳐요|El efecto magnético del cable se extiende al espacio|导线的磁作用延伸到周围空间','Physical contact is required|서로 닿아야 해요|Se requiere contacto físico|必须接触'],
  circuit:['A lamp has an unbroken conducting path through its battery. Is the circuit open or closed?|전지를 포함한 전류 경로가 끊기지 않았어요. 열린 회로인가요, 닫힌 회로인가요?|La lámpara tiene un camino conductor continuo por su batería. ¿El circuito está abierto o cerrado?|灯泡和电池之间的导电通路没有断开。电路是断开还是闭合？','Closed|닫힘|Cerrado|闭合','Open|열림|Abierto|断开']
 };
+const conceptClues={
+ push:['Compare two trials where only the push changes.|미는 힘 한 가지만 바뀌는 두 번의 실험을 떠올려 보세요.|Compara dos pruebas en las que solo cambia el empujón.|比较两次只改变推力的实验。','Think about what changes when you give the same cart a bigger push.|같은 수레를 더 세게 밀면 무엇이 달라지는지 생각해 보세요.|Piensa qué cambia al darle un empujón mayor al mismo carrito.|想想用更大的力推同一辆小车会改变什么。'],
+ shadow:['Picture a flashlight shining through each material. How much light reaches the other side?|각 재료에 손전등을 비춘다고 생각해 보세요. 반대편까지 얼마나 많은 빛이 갈까요?|Imagina que una linterna ilumina cada material. ¿Cuánta luz llega al otro lado?|想象用手电筒照射每种材料。有多少光到达另一侧？','Draw the path from the flashlight to the cardboard. Where does the cardboard interrupt that path?|손전등에서 판지까지 빛의 경로를 그려 보세요. 판지는 어느 쪽으로 가는 빛을 가릴까요?|Dibuja el camino desde la linterna hasta el cartón. ¿Dónde lo interrumpe el cartón?|画出从手电筒到纸板的光路。纸板挡住了哪一侧的光？'],
+ sound:['Compare how many times the material moves back and forth in one second.|1초 동안 재료가 앞뒤로 몇 번 움직이는지 비교해 보세요.|Compara cuántas veces va y viene el material en un segundo.|比较材料在一秒内往复运动的次数。','Imagine plucking the rubber band close to your ear. What could you sense?|귀 가까이에서 고무줄을 튕기는 모습을 떠올려 보세요. 무엇을 느낄 수 있을까요?|Imagina que pulsas la liga cerca del oído. ¿Qué podrías percibir?|想象在耳边拨动橡皮筋。你能感受到什么？'],
+ matter:['Think about where you would put liquid water to turn it into an ice cube.|물을 얼음으로 만들려면 어디에 두어야 할지 생각해 보세요.|Piensa dónde pondrías agua líquida para hacer un cubito de hielo.|想想把液态水放在哪里能变成冰块。','Look for what collects around an ice cube as it gets smaller.|얼음이 작아질 때 주변에 무엇이 고이는지 살펴보세요.|Observa qué se acumula alrededor de un cubito cuando se hace más pequeño.|观察冰块变小的时候周围积起了什么。'],
+ balance:['Draw the two pushes as arrows and combine their directions and sizes.|두 힘을 화살표로 그리고 방향과 크기를 함께 생각해 보세요.|Dibuja los dos empujes como flechas y combina sus direcciones y tamaños.|用箭头画出两个推力，并比较它们的方向和大小。','Compare the arrows. Which one would be longer?|두 힘을 화살표로 그리면 어느 쪽이 더 길까요?|Compara las flechas. ¿Cuál sería más larga?|比较两个力的箭头。哪一个会更长？'],
+ friction:['Think about which block loses more speed in the first square of its slide.|미끄러지기 시작한 첫 한 칸에서 어느 블록의 속력이 더 많이 줄어드는지 생각해 보세요.|Piensa qué bloque pierde más rapidez en el primer cuadro de su recorrido.|想想哪个木块滑过第一格时速度下降得更多。','Choose a starting condition you can give both blocks before they touch either surface.|각 바닥을 미끄러지기 전에 두 블록에 똑같이 줄 수 있는 조건을 생각해 보세요.|Elige una condición inicial que puedas dar a ambos bloques antes de que toquen cada superficie.|想想两个木块接触各自表面前可以保持相同的初始条件。'],
+ machines:['Think about opening a door. Where is the handle compared with the hinge?|문을 여는 모습을 떠올려 보세요. 손잡이는 경첩에서 얼마나 떨어져 있나요?|Piensa en abrir una puerta. ¿Dónde queda la manija respecto a la bisagra?|想想开门时，门把手和铰链分别在哪里。','Sketch a steep ramp and a gentle ramp that reach the same height. Compare the sloping sides.|같은 높이에 이르는 가파른 경사로와 완만한 경사로를 그려 기울어진 변의 길이를 비교해 보세요.|Dibuja dos rampas de distinta inclinación que lleguen a la misma altura y compara sus lados inclinados.|画出到达同一高度的陡坡与缓坡，比较斜边长度。'],
+ magnet:['Compare the two pole labels. Picture what changes if you flip just one magnet.|마주 보는 두 극의 이름을 비교하세요. 자석 하나만 뒤집으면 무엇이 달라질까요?|Compara los nombres de los polos. Imagina qué cambia al voltear un solo imán.|比较相对的两个磁极名称。想想只翻转一个磁铁会有什么变化。','Compare this arrangement with two magnets that have matching poles facing each other.|같은 극끼리 마주 보는 배치와 이 배치를 비교해 보세요.|Compara este arreglo con el de dos imanes con polos iguales enfrentados.|把这种摆法和同名磁极相对的摆法作比较。'],
+ transfer:['Label the warmer object before drawing an arrow for energy transfer.|에너지 이동을 화살표로 그리기 전에 더 따뜻한 물체를 표시해 보세요.|Marca el objeto más caliente antes de dibujar la flecha de transferencia de energía.|画出能量传递箭头前，先标出温度较高的物体。','Look for a temperature difference that could favor one direction of transfer.|어느 쪽으로 열이 더 이동하게 할 온도 차가 있는지 살펴보세요.|Busca una diferencia de temperatura que favorezca un sentido de transferencia.|找一找是否有温差使热量偏向一个方向传递。'],
+ gravity:['Draw Earth as a circle. Mark the ball and the middle of the circle.|지구를 원으로 그리고 공의 위치와 원의 가운데를 표시해 보세요.|Dibuja la Tierra como un círculo y marca la pelota y el centro.|把地球画成圆，标出小球和圆心。','Draw a person on each side of the same Earth. Compare their local downward directions.|지구 양쪽에 사람을 하나씩 그리고 각자의 위치에서 아래쪽 방향을 비교해 보세요.|Dibuja a una persona en cada lado de la misma Tierra y compara sus direcciones locales hacia abajo.|在同一个地球的两侧各画一个人，比较两处各自的下方。'],
+ collision:['Think about the two forces during the same contact. Each cart pushes the other.|두 수레가 맞닿아 있는 순간 각 수레가 상대에게 주는 힘을 생각해 보세요.|Piensa en las dos fuerzas durante el mismo contacto. Cada carrito empuja al otro.|想想两车在同一次接触中各自对对方施加的力。','Draw one arrow for the push from each object and place its tip on the object receiving it.|물체마다 상대에게 주는 힘을 화살표로 그리고 힘을 받는 물체에 화살촉을 놓아 보세요.|Dibuja una flecha por cada empuje y coloca su punta en el objeto que lo recibe.|为每个物体施加的推力画箭头，把箭头指向受力物体。'],
+ energy:['As the ball falls, compare its speed at two heights.|공이 떨어질 때 높이가 다른 두 지점에서 속력을 비교해 보세요.|Compara la rapidez de la pelota a dos alturas durante la caída.|比较小球下落时在两个不同高度的速率。','Think about what changes when you lift the ball to a higher shelf.|공을 더 높은 선반 위로 옮기면 무엇이 달라지는지 생각해 보세요.|Piensa qué cambia al colocar la pelota en una repisa más alta.|想想把球举到更高的架子上会改变什么。'],
+ thermal:['Which type of transfer can cross a vacuum between the Sun and Earth?|태양과 지구 사이의 진공을 건널 수 있는 열 전달 방식은 무엇일까요?|¿Qué tipo de transferencia puede atravesar el vacío entre el Sol y la Tierra?|哪一种传热方式能够穿过太阳和地球之间的真空？','Focus on the movement of the water itself as it carries the heat.|열을 옮기는 물 자체가 움직인다는 점에 주목해 보세요.|Fíjate en el movimiento del agua que transporta el calor.|注意搬运热量的水本身在流动。'],
+ fields:['Imagine placing a tiny compass near the wire when the current is on.|전류가 흐르는 도선 옆에 작은 나침반을 놓는다고 생각해 보세요.|Imagina colocar una brújula pequeña cerca del cable con corriente.|想象把小指南针放在通电导线旁。','Look at the space between the wire and the compass. How can the needle respond across that gap?|도선과 나침반 사이가 떨어져 있어요. 그 사이로 어떤 영향이 미칠까요?|Observa el espacio entre el cable y la brújula. ¿Cómo puede reaccionar la aguja a través de ese espacio?|观察导线和指南针之间的空隙。指针怎么会隔着空隙产生反应？'],
+ circuit:['Trace a path all the way from one battery terminal to the other through the bulb.|전지의 한쪽 끝에서 전구를 지나 다른 쪽 끝까지 이어지는 길을 따라가 보세요.|Sigue el camino desde un terminal de la pila hasta el otro pasando por la bombilla.|沿着电池一端出发，经灯泡追踪到另一端。','Look for an unbroken loop through both the battery and the lamp.|전지와 전구를 모두 지나면서 끊긴 곳이 없는 경로를 찾아보세요.|Busca un recorrido continuo que pase por la pila y la lámpara.|寻找一条经过电池和灯泡且不中断的回路。']
+};
 function concept(item,alternate=false){
- const [question,correct,distractor]=alternate&&followUps[item[0][1]]?followUps[item[0][1]]:item.slice(4);
- return {question,correct,choices:shuffle([correct,distractor]),reason:item[2]};
+ const id=item[0][1];
+ const followUp=alternate&&followUps[id];
+ const [question,correct,distractor]=followUp||item.slice(4);
+ return {question,correct,choices:shuffle([correct,distractor]),reason:item[2],clue:conceptClues[id]?.[followUp?1:0]};
 }
 function calculation(item,hard,a,b,c){
  const spec=numeric[item[0][1]];
  const [givens,answer,work,other,otherAnswer,otherWork,otherUnit]=spec[3](a,b,c);
- return hard?{question:inverse[item[0][1]],givens:other,answer:otherAnswer,work:otherWork,unit:otherUnit,formula:spec[0]}:{question:spec[1],givens,answer,work,unit:spec[2],formula:spec[0]};
+ return hard?{question:inverse[item[0][1]],givens:other,answer:otherAnswer,work:otherWork,unit:otherUnit,formula:spec[0],hard}:{question:spec[1],givens,answer,work,unit:spec[2],formula:spec[0],hard};
 }
 function newSet(item,hard){
  if(!numeric[item[0][1]])return shuffle([concept(item),concept(item,true)]);
@@ -417,11 +437,18 @@ function displayModel(item,value,controls=''){
  return `<svg ${controls?'id="model"':'class="print-diagram"'} role="img" aria-label="${esc(tr('model'))}" viewBox="0 0 320 180">${g}</svg>`+
  (controls?`${controls}<figcaption id="model-output" aria-live="polite">${esc(readout)}</figcaption>`:`<p class="metric">${esc(readout)}</p>`);
 }
-function exerciseMarkup(q){
+function physicsPracticeHint(q){
+ if(q.choices)return studyHint(localized,localized(q.clue));
+ const step=q.hard
+  ? 'Put the quantity asked for on its own side of the equation. Then substitute the values you know.|구하려는 물리량이 식의 한쪽에 홀로 남도록 정리한 뒤, 알고 있는 값을 대입하세요.|Despeja la magnitud pedida. Luego sustituye los valores conocidos.|先把要求的物理量单独留在等式一边，然后代入已知值。'
+  : 'Match the given quantities to the symbols in the relationship. Check which operations to do first.|주어진 값이 관계식의 어느 기호에 해당하는지 짝지어 보세요. 어떤 연산부터 해야 하는지도 확인하세요.|Relaciona las cantidades dadas con los símbolos de la fórmula. Comprueba qué operaciones van primero.|把已知量与公式符号对应起来，检查运算顺序。';
+ return studyHint(localized,q.formula,localized(step));
+}
+function exerciseMarkup(q,withHint=false){
  return `<h3>${esc(localized(q.question))}</h3>
  ${q.choices?`<div class="choices">${q.choices.map((choice,i)=>`<button type="button" data-choice="${i}" aria-pressed="false">${esc(localized(choice))}</button>`).join('')}</div>`:
  `<p class="eq6">${esc(q.givens)}</p><form id="answer-form"><label for="response">${tr('answer')} ${q.unit?'('+esc(q.unit)+')':''}</label> <input id="response" class="answer" inputmode="decimal" autocomplete="off" required> <button class="primary" type="submit">${tr('check')}</button></form><p class="note">${tr('numbers')}</p>`}
- <p id="feedback" role="status"></p><details><summary>${tr('show')}</summary><p>${esc(result(q))}</p></details>`;
+ ${withHint?physicsPracticeHint(q):''}<p id="feedback" role="status"></p><details><summary>${tr('show')}</summary><p>${esc(result(q))}</p></details>`;
 }
 function startExercise(q,assessed){
  function mark(ok){
@@ -464,13 +491,15 @@ function whyNote(item, printing=false){
  return printing?`<h2>${title}</h2><p>${body}</p>`:`<details><summary>${title}</summary><p>${body}</p></details>`;
 }
 function panel(){
+ pausePhysicsPlayback?.();
+ pausePhysicsPlayback=undefined;
  const spec=numeric[lesson[0][1]];
  const mode=modelType(lesson), [min,max,step=1]=limits(mode);
  const q=tab===3?concept(lesson):problems[index];
  const controls=`<label for="control"><span>${localized(modelLabels[mode])}</span><output id="setting" for="control">${modelValue}</output></label><input id="control" type="range" min="${min}" max="${max}" step="${step}" value="${modelValue}" aria-describedby="model-output">`;
  const sections=[
   ()=>`<div class="spread6"><figure>${displayModel(lesson,modelValue,controls)}</figure>
-   <div class="note6"><h3>${tr('predict')}</h3><p>${esc(localized(lesson[3]))}</p><details><summary>${localized('Model assumptions|모형의 가정|Supuestos del modelo|模型假设')}</summary><p>${esc(modelAssumption(mode))}</p></details></div></div>`,
+   <div class="note6"><h3>${tr('predict')}</h3><p>${esc(localized(lesson[3]))}</p>${studyHint(localized,modelAssumption(mode),spec?.[0])}</div></div>`,
   ()=>`<div class="lesson"><p class="lead">${esc(localized(lesson[2]))}</p>${spec?`<p class="eq6">${esc(spec[0])}</p>`:''}
     <ol><li>${localized('Identify the object or system and what you can observe.|물체나 계를 정하고 관찰할 수 있는 것을 찾으세요.|Identifica el objeto o sistema y qué puedes observar.|确定物体或系统，以及可观察的量。')}</li>
     <li>${spec?localized('List the known quantities with units. Pick the relationship that connects them to the unknown.|아는 물리량과 단위를 적고, 그것을 미지수와 연결하는 관계식을 고르세요.|Anota las cantidades conocidas con sus unidades. Elige la relación que las conecta con lo que buscas.|列出已知量及单位，选择连接已知量和未知量的关系式。'):localized('Change one thing. Keep the other conditions the same so the comparison is fair.|한 번에 한 가지만 바꾸고 다른 조건은 같게 유지하세요.|Cambia una sola cosa y mantén las demás condiciones iguales.|一次只改变一个条件，其余条件保持相同。')}</li>
@@ -482,7 +511,7 @@ function panel(){
   ()=>`<div class="row"><p class="note" id="worksheet-progress">${worksheetProgress()}</p>
     ${spec?`<label for="difficulty">${tr('level')}</label> <select id="difficulty"><option value="0">${tr('basic')}</option><option value="1" ${difficulty?'selected':''}>${tr('apply')}</option></select>`:''}
     <button id="regenerate" type="button">${tr('generate')}</button><button id="print-current" type="button">${tr('print')}</button></div>
-    ${exerciseMarkup(q)}<div class="tail6"><button id="advance" type="button">${tr('next')} →</button></div>`
+    ${exerciseMarkup(q,true)}<div class="tail6"><button id="advance" type="button">${tr('next')} →</button></div>`
  ];
  $('#panel').innerHTML=`<h2 id="panel-title" class="visually-hidden">${localized(tabs[tab])}</h2>`+sections[tab]()+ (tab<4?`<div class="tail6"><button class="primary" id="next-tab" type="button">${localized(tabs[tab+1])} →</button></div>`:'');
  $('#next-tab')?.addEventListener('click',()=>changeTab(tab+1));
@@ -493,6 +522,7 @@ function panel(){
   $('#model').innerHTML=g;
   $('#model-output').textContent=readout;
  });
+ if(tab===0)pausePhysicsPlayback=addModelPlayback($('#panel figure'),localized,mode==='energy');
  if(tab>=3)startExercise(q,tab===4);
  $('#regenerate')?.addEventListener('click',()=>{newPractice();panel();$('#regenerate').focus();});
  $('#difficulty')?.addEventListener('change',event=>{difficulty=Number(event.target.value);newPractice();panel();$('#difficulty').focus();});

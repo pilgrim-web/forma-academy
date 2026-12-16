@@ -17,6 +17,91 @@ function localizeStudy(translate) {
   }
 }
 
+function studyHint(translate, clue, nextStep = '') {
+  const escapeText = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  const label = translate('Hint / clue|힌트 / 단서|Pista|提示');
+  const next = translate('Next step|다음 단계|Siguiente paso|下一步');
+  return `<details class="study-hint"><summary>${label}</summary><p>${escapeText(clue)}</p>` +
+    (nextStep ? `<details><summary>${next}</summary><p>${escapeText(nextStep)}</p></details>` : '') + '</details>';
+}
+
+function addModelPlayback(figure, translate, descending = false) {
+  const playLabel = translate('Play|재생|Reproducir|播放');
+  const pauseLabel = translate('Pause|일시정지|Pausar|暂停');
+  const controls = document.createElement('div');
+  controls.className = 'model-playback';
+  controls.innerHTML = `<button type="button" data-playback="play">${playLabel}</button>
+    <button type="button" data-playback="reset">${translate('Reset|처음으로|Reiniciar|重置')}</button>`;
+  const caption = figure.querySelector(':scope > figcaption');
+  figure.insertBefore(controls, caption);
+  const [play, reset] = controls.querySelectorAll('button');
+  let timer = null;
+  let sequence;
+  let frame = 0;
+  let applyingFrame = false;
+
+  function getSequence() {
+    const ranges = Array.from(figure.querySelectorAll('input[type="range"]'));
+    const range = ranges.find(input => Number(input.max) > Number(input.min));
+    if (range) {
+      const min = Number(range.min);
+      const step = Number(range.step) || 1;
+      const last = Math.floor((Number(range.max) - min) / step);
+      return { last, show(index) {
+        range.value = min + step * (descending ? last - index : index);
+        range.dispatchEvent(new Event('input', { bubbles: true }));
+      } };
+    }
+    const stages = [...figure.querySelectorAll('[data-stage]')];
+    return { last: stages.length - 1, show: index => stages[index].click() };
+  }
+
+  function pause() {
+    clearInterval(timer);
+    timer = null;
+    play.textContent = playLabel;
+  }
+
+  function showFrame() {
+    applyingFrame = true;
+    try {
+      sequence.show(frame);
+    } finally {
+      applyingFrame = false;
+    }
+  }
+
+  function rewind() {
+    sequence = getSequence();
+    frame = 0;
+    if (sequence.last >= 0) showFrame();
+  }
+
+  play.onclick = () => {
+    if (timer !== null) return pause();
+    if (!sequence || frame >= sequence.last) rewind();
+    if (sequence.last < 1) return;
+    play.textContent = pauseLabel;
+    timer = setInterval(() => {
+      if (!figure.isConnected) return pause();
+      frame++;
+      showFrame();
+      if (frame === sequence.last) pause();
+    }, 650);
+  };
+  reset.onclick = () => { pause(); rewind(); };
+  function stopOnManualChange() {
+    if (applyingFrame) return;
+    pause();
+    sequence = undefined;
+  }
+  figure.addEventListener('input', stopOnManualChange);
+  figure.addEventListener('click', event => {
+    if (event.target.closest('[data-stage], [data-closed]')) stopOnManualChange();
+  });
+  return pause;
+}
+
 {
   const button = document.querySelector('#download');
   const status = document.querySelector('#download-status');
