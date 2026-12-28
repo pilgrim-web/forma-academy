@@ -1,7 +1,8 @@
 'use strict';
 (() => {
   const el = id => document.getElementById(id);
-  const langs = ['en','ko','es','zh-Hans'];
+  const langs = FormaI18n.codes;
+  activity.lessons['sw-UG']=FormaI18n.translateData(activity.lessons.en);
   const storageKey = 'forma-inquiry-v1-' + activity.key;
   const validUnit=n=>Number.isInteger(n)&&n>=1&&n<=108;
   const openUnit=(start,end=108,step=1)=>visibleNumber(activity.key,'unit-',start,end,step);
@@ -154,7 +155,7 @@
     size();
     el('large').onclick=()=>{el('lesson-content').classList.toggle('big6');size();};
   }
-  const t = label => label.split('|')[langs.indexOf(state.lang)];
+  const t = label => FormaI18n.text(label,langs.indexOf(state.lang));
   const write = (id,text) => { el(id).textContent=text; };
   const button = (text, action) => {
     const b=document.createElement('button');

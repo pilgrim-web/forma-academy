@@ -1,4 +1,4 @@
-const $=s=>document.querySelector(s),T=s=>s.split('|')[L],langs=['en','ko','es','zh']
+const $=s=>document.querySelector(s),T=s=>FormaI18n.text(s,L),langs=FormaI18n.codes
 let L=1,k=0,d=1,n=100,set=[],i=0,wrong=[],checked=false,retry=false
 const topics=[
 ['Linear equations|일차방정식|Ecuaciones lineales|一元一次方程','Keep both sides equal. Subtract the constant from both sides, then divide by the coefficient of x.|등식의 양변에서 같은 상수항을 뺀 뒤 x의 계수로 양변을 나눕니다.|Resta la constante en ambos lados y divide ambos lados por el coeficiente de x.|等式两边同时减去常数项，再同时除以 x 的系数。','3x + 6 = 18','3x = 12   ⇒   x = 4'],

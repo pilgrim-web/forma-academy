@@ -4,7 +4,7 @@ function showReading(unit,lang,t,mark) {
   document.getElementById('reading-book')?.close();
   const item=activity.readers[unit];
   if(!item) return;
-  const reading=item[lang];
+  const reading=lang==='sw-UG'?FormaI18n.translateData(item.en):item[lang];
   if(!reading) return;
   const grade=4+Math.floor((unit-1)/12);
   const no=String((unit-1)%12+1).padStart(2,'0');

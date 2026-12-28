@@ -1,7 +1,7 @@
 'use strict';
 
 const query = selector => document.querySelector(selector);
-const languages = ['en', 'ko', 'es', 'zh-Hans'];
+const languages = FormaI18n.codes;
 const storageKey = 'forma-economy-classroom-edition';
 const library = 'economy-materials/';
 const sections = {
@@ -30,7 +30,7 @@ function readProgress() {
 }
 
 const saved = readProgress();
-let language = Number.isInteger(saved.language) && languages[saved.language] ? saved.language : 1;
+let selectedLanguage = Number.isInteger(saved.language) && languages[saved.language] ? saved.language : 1;
 let large = typeof saved.large === 'boolean' ? saved.large : Number(saved.font) > 20;
 const marks = saved.marks && typeof saved.marks === 'object' ? saved.marks : {};
 const drafts = saved.drafts && typeof saved.drafts === 'object' ? saved.drafts : {};
@@ -58,12 +58,12 @@ let { number, tab } = route() || {
 if(!availableWeek(number))number=firstWeek(number)||visibleNumber('economy','week-',1,18);
 function persist() {
   try {
-    localStorage.setItem(storageKey, JSON.stringify({ week: number, tab, language, large, marks, drafts }));
+    localStorage.setItem(storageKey, JSON.stringify({ week: number, tab, language:selectedLanguage, large, marks, drafts }));
     return true;
   } catch { return false; }
 }
 
-const translate = value => value.split('|')[language];
+const translate = value => FormaI18n.text(value,selectedLanguage);
 const local = value => value.split('|')[language - 1];
 const escape = value => String(value).replace(/[&<>"']/g, character => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -71,7 +71,11 @@ const escape = value => String(value).replace(/[&<>"']/g, character => ({
 const paragraph = value => '<p>' + escape(value) + '</p>';
 const heading = value => '<h2>' + escape(translate(value)) + '</h2>';
 const weekLabel = value => translate('Week {n}|{n}주차|Semana {n}|第 {n} 周').replace('{n}', value);
-const readingTitle = value => language ? local(economyTranslations[value - 1].title) : economyWeeks[value - 1].title;
+// The Swahili glossary uses the English source, including its exercises.
+const contentLanguage=()=>languages[selectedLanguage]==='sw-UG'?0:selectedLanguage;
+let language=contentLanguage();
+const localData=data=>selectedLanguage===language?data:FormaI18n.translateData(data);
+const readingTitle = value => language ? local(economyTranslations[value - 1].title) : localData(economyWeeks[value - 1].title);
 
 function lessonContent(week) {
   const copy = economyTranslations[week.number - 1];
@@ -95,7 +99,7 @@ function lessonContent(week) {
     write: language ? local(copy.write) : week.write,
     data: language ? copy.data.map((x,i)=>supplement?.analysis?.[i-2] ?? local(x)) : [data.title, data.unit, data.prompt, data.answer],
     rows: data.values.map(([label, value], i) => [language && copy.rows ? local(copy.rows[i]) : label, value]),
-    checkpoint: language ? courseCheckpoints[week.number]?.map(local) : economyCheckpoints[week.number]
+    checkpoint: language ? courseCheckpoints[week.number]?.map(local) : localData(economyCheckpoints[week.number])
   };
 }
 
@@ -366,12 +370,12 @@ function renderSidebar() {
 }
 
 function render() {
-  const week = economyWeeks[number - 1];
+  const week = localData(economyWeeks[number - 1]);
   const copy = lessonContent(week);
-  document.documentElement.lang = languages[language];
+  document.documentElement.lang = languages[selectedLanguage];
   document.title = readingTitle(number) + ' · ' + translate(moneyCourseLabel) + ' · Forma Academy';
   localizeStudy(translate);
-  query('#language').value = language;
+  query('#language').value = selectedLanguage;
   query('#language').setAttribute('aria-label', translate('Language|언어|Idioma|语言'));
   query('#outline').textContent = translate('Course outline|학습 목차|Temario|课程目录');
   query('#course-size').textContent = translate('18 weeks · 36 sessions|18주 · 36차시|18 semanas · 36 sesiones|18 周 · 36 课时');
@@ -476,7 +480,8 @@ document.addEventListener('click', event => {
 
 document.addEventListener('change', event => {
   if (event.target.id === 'language') {
-    language = Number(event.target.value);
+    selectedLanguage = Number(event.target.value);
+    language = contentLanguage();
     persist();
     render();
   }
