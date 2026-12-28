@@ -61,6 +61,7 @@ function philosophyStudio({unit,state,book,t,save,go,line,button,showPanel,two})
   line(source,period(card.period)+' · '+t(card.work),'h3');
   const excerpt=line(source,card.excerpt,'blockquote');
   excerpt.lang=/[一-龥]/.test(card.excerpt)?'zh-Hant':'en';
+  if(state.lang==='sw-UG')line(source,t(card.excerpt),'p');
   line(source,t('In our words|뜻풀이|En otras palabras|白话解读')+' · '+t(card.reading));
   line(source,t(card.context));
   link(source,t('Source edition ↗|발췌 판본 ↗|Edición consultada ↗|原文版本 ↗'),card.url);

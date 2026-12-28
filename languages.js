@@ -13,7 +13,7 @@ const FormaI18n=(()=>{
     const notice=document.createElement('small');
     notice.lang='sw-UG';
     notice.className='shell';
-    notice.textContent='Tafsiri ya Kiswahili inaendelea. Baadhi ya maelezo na mazoezi bado yako kwa Kiingereza.';
+    notice.textContent='Tafsiri ya Kiswahili imesaidiwa na teknolojia ya kutafsiri. Baadhi ya vyanzo na nyenzo za kupakua ziko katika lugha ya awali.';
     function updateNotice(){
       if(codes[control.selectedIndex]==='sw-UG')document.querySelector('header').after(notice);
       else notice.remove();
@@ -40,7 +40,9 @@ const FormaI18n=(()=>{
     const k=s.trim();
     if(Object.hasOwn(formaSwahili,k))return s.replace(k,()=>formaSwahili[k]);
     if(/^Grades? \d/.test(s))return s.replace(/^Grades?/,word=>formaSwahili[word]);
-    if(s.includes(' · '))return s.split(' · ').map(sw).join(' · ');
+    for(const separator of [' · ',' / ']){
+      if(s.includes(separator))return s.split(separator).map(sw).join(separator);
+    }
     if(/<br>|　/.test(s))return s.split(/(<br>|　)/).map(x=>x==='<br>'||x==='　'?x:sw(x)).join('');
     return s;
   }
