@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>생물학 학습실 · Forma Academy</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" data-online-only>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="study.css">
+  <link rel="stylesheet" href="explore.css">
+  <script src="courses.js" defer></script>
+  <script src="study.js" defer></script>
+  <link rel="stylesheet" href="reading.css">
+  <script src="reading.js" defer></script>
+  <script src="biology-reading.js" defer></script>
+  <script src="biology.js" defer></script>
+  <script src="explore.js" defer></script>
+</head>
+<body class="study-page explore-page">
+  <a class="skip-link" id="skip-content" href="#lesson-content">학습 내용으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="study-brand">
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
+        <nav class="course-switch" data-online-only></nav>
+      </div>
+      <div class="site-nav study-actions">
+        <button id="download" type="button" data-filename="Forma-Academy-biology.html">HTML 다운로드</button>
+        <select id="language" aria-label="언어">
+          <option lang="en" value="0">English</option>
+          <option lang="ko" value="1" selected>한국어</option>
+          <option lang="es" value="2">Español</option>
+          <option lang="zh" value="3">中文</option>
+        </select>
+        <small id="download-status" role="status"></small>
+      </div>
+    </div>
+  </header>
+  <div class="course-bar">
+    <div class="shell course-bar-inner">
+      <nav class="level-nav" id="bands"></nav>
+      <div class="row"><label for="profile" id="profile-label"></label><select id="profile"><option>A</option><option>B</option><option>C</option></select><button class="print-button" id="print"></button></div>
+    </div>
+  </div>
+  <main class="shell study-layout">
+    <aside class="study-sidebar">
+      <h2 id="outline"></h2>
+      <select id="year"></select>
+      <nav id="lessons" aria-labelledby="outline"></nav>
+    </aside>
+    <article class="study-article inquiry" tabindex="-1" id="lesson-content">
+      <noscript>브라우저에서 JavaScript를 켜고 열어 주세요.</noscript>
+      <p class="lesson-path"><span id="subject"></span> · <span id="unit-progress"></span></p>
+      <h1></h1>
+      <div class="menu6">
+        <button id="activity-tab" aria-controls="activity-panel"></button>
+        <button id="journal-tab" aria-controls="journal"></button>
+        <button id="review-tab" aria-controls="review-panel"></button>
+        <button class="reader-size" id="large"></button>
+      </div>
+      <div class="pane6">
+        <dl id="objectives">
+          <dt id="grade-label"></dt><dd id="grade-goal"></dd>
+          <dt id="unit-label"></dt><dd id="unit-goal"></dd>
+          <dt id="lesson-label"></dt><dd id="goal"></dd>
+        </dl>
+        <p id="explanation"></p>
+        <p id="scene"></p>
+        <div id="model"></div>
+        <section id="activity-panel"><p id="prompt"></p>
+          <div class="tail6"><button class="primary" id="to-journal"></button></div>
+        </section>
+        <section id="journal" hidden>
+          <div class="tools"><h2 id="record"></h2><output id="count"></output></div>
+          <div id="depth" tabindex="-1"></div>
+          <div id="questions"></div>
+          <div class="tail6"><button class="primary" id="to-review"></button></div>
+        </section>
+        <section id="review-panel" hidden>
+          <div id="checks"></div>
+          <div id="criteria"></div>
+          <div id="comparison"></div>
+        </section>
+      </div>
+      <div class="tail6"><button id="back-unit"></button><button id="next-unit"></button></div>
+      <p id="notice" role="status"></p>
+    </article>
+  <template id="sprout"><svg viewBox="0 0 320 150" aria-hidden="true"><path stroke="#9e8468" stroke-width="6" d="M10 130H310"/><path stroke="#296755" stroke-width="6" fill="none" d="M75 130V54 M220 130Q220 52 269 35"/><path fill="#43866a" d="M75 68Q42 66 43 39Q74 38 75 68 M75 55Q78 25 110 26Q105 53 75 55 M239 60Q203 52 218 20Q245 23 239 60 M256 43Q266 11 296 22Q290 47 256 43"/></svg></template>
+  </main>
+  <div class="shell progress-tools">
+    <div class="tools private">
+      <button id="summary"></button><button id="backup"></button>
+      <label><span id="restore-label"></span> <input id="restore" type="file" accept=".json"></label>
+    </div>
+    <small id="privacy"></small>
+  </div>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="credit-link" href="https://goodmindsociety.org/linkers/">Good Mind Society · Linkers Project</a>
+      <div class="footer-links">
+        <a href="support.html" data-online-only data-footer="donate">Zelle 후원</a>
+        <a href="mailto:js@goodmindsociety.com?subject=Forma%20Academy%20Feedback" data-footer="feedback">피드백</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

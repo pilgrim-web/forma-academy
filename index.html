@@ -3,33 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="그래프와 모형, 역사 사례와 통계 자료로 수학·물리·경제를 배우는 Forma Academy 학습실입니다.">
-  <title>Forma Academy — 수학·물리·경제</title>
+  <meta name="description" content="수학, 물리, 돈과 경제, 철학, 소통의 기술, 음악, 생물학을 네 언어로 배우는 Forma Academy 학습실입니다.">
+  <title>Forma Academy — 일곱 과목 학습실</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" data-online-only>
   <link rel="stylesheet" href="styles.css">
+  <script src="courses.js" defer></script>
   <script src="graph.js" defer></script>
+  <script src="home.js" defer></script>
 </head>
 <body class="home">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="./" aria-current="page"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
-      <nav class="site-nav" aria-label="주 메뉴">
-        <a href="#courses">학습 과정</a>
-        <a href="math.html">수학</a>
-        <a href="physics.html">물리</a>
-        <a href="economy.html">경제</a>
-      </nav>
+      <div class="study-brand">
+        <a class="brand" href="./" aria-current="page"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
+        <nav class="course-switch" data-online-only></nav>
+      </div>
+      <div class="site-nav">
+        <select id="home-language" aria-label="언어">
+          <option value="en">English</option><option value="ko" selected>한국어</option>
+          <option value="es">Español</option><option value="zh-Hans">中文</option>
+        </select>
+      </div>
     </div>
   </header>
   <main class="shell" id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">수학·물리·경제를<br><em>눈으로 이해해요.</em></h1>
-        <p>그래프와 모형을 직접 움직이고 역사 사례와 통계 자료를 읽으며, 배운 개념을 문제에 적용해 보세요.</p>
+        <h1 id="hero-title">수학·물리·돈과 경제를<br><em>눈으로 이해해요.</em></h1>
+        <p>일곱 과목 중 하나를 고르고 나에게 맞는 수준에서 시작하세요. 모형을 움직이고 문제를 풀며 내 속도로 배울 수 있어요.</p>
         <div class="hero-actions">
-          <a class="button primary" href="math.html">수학 시작하기 <span aria-hidden="true">→</span></a>
-          <a class="button button-quiet" href="physics.html">물리 시작하기 <span aria-hidden="true">→</span></a>
-          <a class="button button-quiet" href="economy.html">경제 시작하기 <span aria-hidden="true">→</span></a>
+          <a class="button primary" href="#courses">일곱 과목 둘러보기 <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <figure class="graph-card">
@@ -45,6 +49,7 @@
         </div>
       </figure>
     </section>
+    <section class="learn-guide"></section>
     <section id="courses" class="courses" aria-labelledby="courses-title">
       <div class="section-heading">
         <h2 id="courses-title">학습 과정</h2>
@@ -75,12 +80,56 @@
         <section class="course-card" aria-labelledby="economy-title">
           <a class="course-heading" href="economy.html">
             <span class="course-icon" aria-hidden="true">P</span>
-            <div><h3 id="economy-title">경제</h3><p>희소성, 시장과 기업, 노동, 재정과 통화정책</p></div>
+            <div><h3 id="economy-title">돈과 경제</h3><p>희소성, 시장과 기업, 노동, 재정과 통화정책</p></div>
             <span class="course-arrow" aria-hidden="true">↗</span>
           </a>
-          <div class="course-levels" aria-label="경제 수업 주차">
+          <div class="course-levels" aria-label="돈과 경제 수업 주차">
             <a href="economy.html#week-1">1–6주</a><a href="economy.html#week-7">7–12주</a><a href="economy.html#week-13">13–18주</a>
             <small>18주 · 36차시</small>
+          </div>
+        </section>
+        <section class="course-card">
+          <a class="course-heading" href="philosophy.html">
+            <span class="course-icon" aria-hidden="true">?</span>
+            <div><h3>철학</h3><p>공평함과 증거, 자유와 책임, 지식과 윤리</p></div>
+            <span class="course-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="course-levels" aria-label="학년">
+            <a href="philosophy.html#unit-1">4–6학년</a><a href="philosophy.html#unit-37">7–9학년</a><a href="philosophy.html#unit-73">10–12학년</a>
+            <small>108개 단원 · 검토본</small>
+          </div>
+        </section>
+        <section class="course-card">
+          <a class="course-heading" href="communication.html">
+            <span class="course-icon" aria-hidden="true">Aa</span>
+            <div><h3>소통의 기술</h3><p>청중, 경청, 질문, 논증과 정정</p></div>
+            <span class="course-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="course-levels" aria-label="학년">
+            <a href="communication.html#unit-1">4–6학년</a><a href="communication.html#unit-37">7–9학년</a><a href="communication.html#unit-73">10–12학년</a>
+            <small>108개 단원 · 검토본</small>
+          </div>
+        </section>
+        <section class="course-card">
+          <a class="course-heading" href="music.html">
+            <span class="course-icon" aria-hidden="true">♫</span>
+            <div><h3>음악</h3><p>리듬과 음높이, 셈여림, 변주와 형식</p></div>
+            <span class="course-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="course-levels" aria-label="학년">
+            <a href="music.html#unit-1">4–6학년</a><a href="music.html#unit-37">7–9학년</a><a href="music.html#unit-73">10–12학년</a>
+            <small>108개 단원 · 검토본</small>
+          </div>
+        </section>
+        <section class="course-card">
+          <a class="course-heading" href="biology.html">
+            <span class="course-icon" aria-hidden="true">✳</span>
+            <div><h3>생물학</h3><p>생장, 생태계, 개체 차이와 생물 다양성</p></div>
+            <span class="course-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="course-levels" aria-label="학년">
+            <a href="biology.html#unit-1">4–6학년</a><a href="biology.html#unit-37">7–9학년</a><a href="biology.html#unit-73">10–12학년</a>
+            <small>108개 단원 · 검토본</small>
           </div>
         </section>
       </div>

@@ -84,23 +84,24 @@ function attach6(){
  sample.className='lesson'
  while(split.nextSibling)sample.append(split.nextSibling)
  sample.prepend(split)
- $('.concept').insertAdjacentHTML('beforebegin','<div class="menu6">'+tabs6.map((x,i)=>'<button data-tab="'+i+'">'+T(x)+'</button>').join('')+'<button id="large6" class="reader-size" aria-label="'+T('Larger type|큰 글씨|Texto grande|大字')+'">A+</button></div><section id="explore"></section><section class="concept full" id="samples"></section><section class="card" id="quiz6"></section>')
+ renderLesson($('.concept'), '<div class="menu6">'+tabs6.map((x,i)=>'<button data-tab="'+i+'">'+T(x)+'</button>').join('')+'<button id="large6" class="reader-size" aria-label="'+T('Larger type|큰 글씨|Texto grande|大字')+'">A+</button></div><section id="explore"></section><section class="concept full" id="samples"></section><section class="card" id="quiz6"></section>', 'beforebegin')
  $('#samples').append(sample)
+ lesson.querySelector('.lead').after(mathReading(k,T,k>=84?topics[k][1]:(chapters[k]?.hint||topics[k][1])))
  article.classList.toggle('big6',reader6)
  $('#large6').setAttribute('aria-pressed',reader6)
  const panes=[$('#explore'),lesson.parentElement,$('#samples'),$('#quiz6'),$('#practice')]
  panes.forEach((el,i)=>{
  el.classList.add('pane6')
- if(i<4)el.insertAdjacentHTML('beforeend','<div class="tail6"><button class="primary" data-tab="'+(i+1)+'">'+T(tabs6[i+1])+' →</button></div>')
+ if(i<4)renderLesson(el, '<div class="tail6"><button class="primary" data-tab="'+(i+1)+'">'+T(tabs6[i+1])+' →</button></div>', 'beforeend')
  })
- function change(i){
- view6=i;panes.forEach((p,j)=>p.hidden=i!==j)
+ function change(i){end9();
+ view6=i;panes.forEach((p,j)=>p.hidden=i!==j);show9(i)
  document.querySelectorAll('.menu6 [data-tab]').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
  }
  article.querySelectorAll('[data-tab]').forEach(btn=>btn.onclick=()=>{change(+btn.dataset.tab);$('.menu6').scrollIntoView({block:'nearest'})})
  $('#large6').onclick=()=>{reader6=!reader6;article.classList.toggle('big6',reader6);$('#large6').setAttribute('aria-pressed',reader6);$('#large6').textContent=reader6?'A−':'A+'}
  $('#large6').textContent=reader6?'A−':'A+'
- change(view6);explore6();quiz6()
+ explore6();quiz6();change(view6)
 }
 function explore6(){if(k>=84)return kidsExplore();
  if(k>=3)return start7()
@@ -110,7 +111,7 @@ function explore6(){if(k>=84)return kidsExplore();
  const term=T(['What do x and 3x mean?|x와 3x는 무슨 뜻일까요?|¿Qué significan x y 3x?|x和3x是什么意思？','Why does the sign flip?|왜 부등호 방향이 바뀔까요?|¿Por qué cambia el signo?|为什么不等号反向？','What is a change?|변화량은 무엇인가요?|¿Qué es un cambio?|什么是变化量？'][k])
  const def=T(['x is the unknown number per bag. The coefficient 3 counts bags, so 3x = x + x + x. The constant 6 counts loose marbles.|미지수 x는 아직 모르는 한 봉지 속 구슬 수예요. 계수 3은 봉지 수예요. 그래서 3x는 x + x + x예요. 상수항 6은 따로 놓인 구슬 수예요.|La incógnita x cuenta las canicas por bolsa. El coeficiente 3 cuenta bolsas, así que 3x = x + x + x. La constante 6 cuenta las sueltas.|未知数x是每袋的数量，系数3是袋数。3x就是x+x+x，常数6是散珠数。','Multiplying by −1 reflects the number line around zero. For example 2 < 3, but −2 > −3. Dividing by −2 also reverses order.|2는 3보다 왼쪽에 있어요. 둘 다 −1을 곱하면 0을 기준으로 자리가 뒤집혀 −2가 −3보다 오른쪽에 와요. −2로 나눌 때도 부호가 바뀌면서 순서가 뒤집혀요.|Multiplicar por −1 refleja los puntos alrededor del cero. Si 2 < 3, entonces −2 > −3. Dividir entre −2 también invierte el orden.|乘以−1使数轴上的点关于0对称。2 < 3，但−2 > −3。除以−2也要反向。','Change means end minus start. Δy is vertical change, Δx is horizontal change. A vertical line has Δx = 0, so its slope is undefined.|변화량은 도착한 값에서 출발한 값을 뺀 수예요. Δy는 세로 변화량, Δx는 가로 변화량이에요. 수직선은 가로 변화가 0이어서 기울기를 구할 수 없어요.|Cambio significa final menos inicio. Δy es el cambio vertical y Δx el horizontal. Si Δx = 0, la pendiente no está definida.|变化量是终点值减起点值。Δy表示纵向变化，Δx表示横向变化。竖直线的Δx为零，斜率无定义。'][k])
  const input=k===0?'<div id="actions6">'+['Start|처음|Inicio|开始','Subtract 6|양쪽에서 6 빼기|Restar 6|两边减6','Divide by 3|3으로 나누기|Dividir entre 3|除以3'].map((t,i)=>'<button data-stage="'+i+'">'+T(t)+'</button>').join('')+'</div>':'<label for="slide6">'+(k===1?'x':T('Vertical change|세로 변화량|Cambio vertical|纵向变化'))+'　<output id="out6"></output></label><input type="range" id="slide6" min="'+(k===1?-7:-6)+'" max="'+(k===1?1:6)+'" step="'+(k===1?.5:1)+'" value="'+state.v+'">'+(k===1?'<div id="actions6"><button data-closed="0">&lt; 11</button><button data-closed="1">≤ 11</button></div>':'')
- $('#explore').insertAdjacentHTML('afterbegin','<h2>'+title+'</h2><p>'+scene+'</p><div class="spread6"><figure><svg role="img" viewBox="0 0 420 258"></svg>'+input+'<figcaption></figcaption></figure><div class="note6"><h3></h3><div class="eq6" aria-live="polite"></div><p></p><details><summary>'+term+'</summary>'+def+'</details></div></div>')
+ renderLesson($('#explore'), '<h2>'+title+'</h2><p>'+scene+'</p><div class="spread6"><figure><svg role="img" viewBox="0 0 420 258"></svg>'+input+'<figcaption></figcaption></figure><div class="note6"><h3></h3><div class="eq6" aria-live="polite"></div><p></p><details><summary>'+term+'</summary>'+def+'</details></div></div>', 'afterbegin')
  if(k)$('#slide6').oninput=e=>{state.v=+e.target.value;paint6()}
  document.querySelectorAll('#actions6 button').forEach(b=>b.onclick=()=>{if(!k)state.v=+b.dataset.stage;else state.closed=!!+b.dataset.closed;paint6()})
  paint6()
@@ -176,8 +177,8 @@ function paint6(){
  body=T('From A to B, move three squares right. Share the vertical change equally across three steps.|A에서 B까지 오른쪽으로 세 칸 가요. 높이 변화를 세 걸음에 똑같이 나눠 보세요.|De A a B avanza tres cuadros. Reparte el cambio vertical en tres pasos iguales.|从A向右走三格到B，把高度变化平均分成三份。')+' '+(v?T(v>0?'Rise per step|한 칸마다 올라가는 높이|Subida por paso|每格上升':'Drop per step|한 칸마다 내려가는 높이|Bajada por paso|每格下降')+' = '+String(rate).replace('-',''):T('No height change means zero slope.|높이가 변하지 않아 기울기는 0이에요.|Sin cambio vertical la pendiente es cero.|高度不变，斜率为零。'))
  hint=T('Try 6, 0 and −3. Compare the directions.|6, 0, −3으로 바꾸며 선의 방향을 비교해요.|Prueba 6, 0 y −3 y compara las direcciones.|试试6、0和−3，比较方向。')
  }
- svg.innerHTML=g;svg.setAttribute('aria-label',heading+' '+eq.replaceAll('<br>',' '))
- $('#explore h3').textContent=heading;$('.eq6').innerHTML=eq;$('.note6 p').textContent=body;$('#explore figcaption').textContent=hint
+ renderLesson(svg, g);svg.setAttribute('aria-label',heading+' '+eq.replaceAll('<br>',' '))
+ $('#explore h3').textContent=heading;renderLesson($('.eq6'), eq);$('.note6 p').textContent=body;$('#explore figcaption').textContent=hint
 }
 const special7=[
  ['f(x) = 2x² − 1','2 × a² − 1',(a,b)=>2*a*a-1,'f(a)'],
@@ -186,7 +187,7 @@ const special7=[
  ['(x + a)(x + b)','a + b',(a,b)=>a+b,'[x]'],
  ['(x − a)(x − b) = 0','max(a,b)',(a,b)=>Math.max(a,b),'max(x₁,x₂)']
 ]
-const valid7=j=>[47,76,83].includes(j)
+const valid7=j=>[47,57,76,83].includes(j)
 
 const states7={}
 function model7(j,a,b){
@@ -224,7 +225,7 @@ function start7(){
  75:'Where does the middle term come from?|가운데 항 2ab는 어느 두 조각일까요?|¿Qué dos piezas forman 2ab?|哪两块组成2ab？',
  82:'Which counters belong in the denominator?|분모에는 어느 색 구슬을 세어야 할까요?|¿Qué colores cuentan para el denominador?|分母要数哪些颜色的球？'
  })[k]||'What changes when you move the slider?|숫자를 바꾸면 무엇이 달라질까요?|¿Qué cambia al mover el control?|移动滑块会发生什么变化？')
- $('#explore').insertAdjacentHTML('afterbegin','<h2>'+head+'</h2><p id="story7"></p><div class="spread6"><figure><svg role="img" viewBox="0 0 420 258"></svg>'+controls+'<figcaption></figcaption></figure><div class="note6"><h3></h3><div class="eq6" aria-live="polite"></div><p></p><details><summary>'+T('Where does this come from?|이 식은 어떻게 나왔을까요?|¿De dónde sale?|公式从哪里来？')+'</summary><div class="math" id="bridge7"></div></details></div></div>')
+ renderLesson($('#explore'), '<h2>'+head+'</h2><p id="story7"></p><div class="spread6"><figure><svg role="img" viewBox="0 0 420 258"></svg>'+controls+'<figcaption></figcaption></figure><div class="note6"><h3></h3><div class="eq6" aria-live="polite"></div><p></p><details><summary>'+T('Where does this come from?|이 식은 어떻게 나왔을까요?|¿De dónde sale?|公式从哪里来？')+'</summary><div class="math" id="bridge7"></div></details></div></div>', 'afterbegin')
  function update(){
  let {a,b}=state
  if(ordered){$('#rangea').max=b-1;$('#rangeb').min=a+1}
@@ -238,15 +239,15 @@ function start7(){
  const trialLabel=tryB?'b = '+trialB:'a = '+nextA
  $('#story7').textContent=m.why
  $('#explore h3').textContent=m.name
- $('.eq6').innerHTML=m.formula+'<br>'+m.eq
+ renderLesson($('.eq6'), m.formula+'<br>'+m.eq)
  $('.note6 p').textContent=m.hint
- $('#bridge7').innerHTML=m.rule
+ renderLesson($('#bridge7'), m.rule)
  $('#explore figcaption').textContent=T('Change one number. Predict the result before moving it again.|한 수만 바꿔 보세요. 다음에는 결과를 먼저 예상하고 움직여 보세요.|Cambia un número y predice el siguiente resultado.|只改变一个数，先预测再验证。')
  if(prediction){
  const cap=$('#explore figcaption')
- cap.innerHTML=T('Predict before moving|움직이기 전에 예상해 보세요|Predice antes de mover|移动前先预测')+'　<b>'+trialLabel+'</b><details><summary>'+T('Check prediction|예상한 값 확인|Verificar|验证')+'</summary>'+prediction.eq+'</details>'
+ renderLesson(cap, T('Predict before moving|움직이기 전에 예상해 보세요|Predice antes de mover|移动前先预测')+'　<b>'+trialLabel+'</b><details><summary>'+T('Check prediction|예상한 값 확인|Verificar|验证')+'</summary>'+prediction.eq+'</details>')
  }
- let svg=$('#explore svg');svg.innerHTML=graph7(k,a,b,m.y);svg.setAttribute('aria-label',T(topics[k][0])+' '+m.eq)
+ let svg=$('#explore svg');renderLesson(svg, graph7(k,a,b,m.y));svg.setAttribute('aria-label',T(topics[k][0])+' '+m.eq)
  }
  for(let id of ['a','b'])if($('#range'+id))$('#range'+id).oninput=e=>{state[id]=+e.target.value;update()}
  update()
@@ -437,7 +438,7 @@ function quiz6(){
  feedback=['Δy = '+(2+a*m)+' − 2 = '+a*m+'　Δx = '+(1+a)+' − 1 = '+a+'　→　m = '+m,T('Subtract in the same order, B minus A, for both coordinates.|가로와 세로 모두 B의 값에서 A의 값을 빼야 해요. 올라가는지 내려가는지도 보세요.|Resta B menos A en ambas coordenadas.|横纵坐标都用B减A。'),T('That is the total rise. Divide it by the horizontal change.|전체 높이 변화를 찾았어요. 한 칸당 변화를 구하려면 가로 변화로 나눠요.|Divide el cambio vertical entre el horizontal.|这是总高度变化，还要除以水平变化量。')]
  }
  const q=$('#quiz6')
- q.innerHTML='<div class="row"><b>'+T('Quick check|스스로 풀어보기|Comprueba|小测')+'</b><button id="more6">'+T('New numbers|다른 숫자로|Otros números|换一题')+'</button></div><h2>'+question+'</h2><div class="eq6">'+problem+'</div><div class="choices"></div><p role="status"></p><div class="tail6"><button class="primary" id="sheet6">'+T(tabs6[4])+' →</button></div>'
+ renderLesson(q, '<div class="row"><b>'+T('Quick check|스스로 풀어보기|Comprueba|小测')+'</b><button id="more6">'+T('New numbers|다른 숫자로|Otros números|换一题')+'</button></div><h2>'+question+'</h2><div class="eq6">'+problem+'</div><div class="choices"></div><p role="status"></p><div class="tail6"><button class="primary" id="sheet6">'+T(tabs6[4])+' →</button></div>')
  $('#sheet6').onclick=()=>$('.menu6 [data-tab="4"]').click()
  $('#more6').onclick=()=>{trials[k]++;quiz6()}
  for(let j=0;j<3;j++){
@@ -448,22 +449,25 @@ function quiz6(){
  q.querySelector('.choices').append(btn)}
 }
 
-function render(){bar();hub8();
+function render(){end9();stop9();bar();hub8();
 document.documentElement.lang=langs[L];$('#lang').selectedIndex=L
 localizeStudy(T)
 $('#lang').setAttribute('aria-label', T('Language|언어|Idioma|语言'))
 $('#outline').textContent=T('Course outline|학습 목차|Temario|课程目录')
-$('#course').innerHTML=(standalone8<0?[0,1,2]:[standalone8]).map(c=>'<optgroup label="'+T(schools8[c])+'">'+years8[c].map(j=>'<option value="'+(j*12)+'" '+(j===year(k)?'selected':'')+'>'+schoolName8(j*12)+' · '+T(tracks[j])+'</option>').join('')+'</optgroup>').join('')
-$('#lessons').innerHTML=topics.map(([s],j)=>year(j)!==year(k)?'':'<button data-k="'+j+'"'+(k===j?' class="on" aria-current="true"':'')+'><span>'+ordinal(j)+'</span>'+T(s)+'</button>').join('')
+renderLesson($('#course'), (standalone8<0?[0,1,2]:[standalone8]).map(c=>'<optgroup label="'+T(schools8[c])+'">'+years8[c].map(j=>'<option value="'+(j*12)+'" '+(j===year(k)?'selected':'')+'>'+schoolName8(j*12)+' · '+T(tracks[j])+'</option>').join('')+'</optgroup>').join(''))
+renderLesson($('#lessons'), topics.map(([s],j)=>year(j)!==year(k)?'':'<button data-k="'+j+'"'+(k===j?' class="on" aria-current="true"':'')+'><span>'+ordinal(j)+'</span>'+T(s)+'</button>').join(''))
 $('#course').onchange=e=>visit(+e.target.value)
 let [title]=topics[k]
 document.title=T(title)+' · Forma Academy'
 let group=(arr,key,val)=>'<div class="choices">'+arr.map(a=>'<button data-'+key+'="'+a+'" class="'+(a==val?'on':'')+'">'+a+'</button>').join('')+'</div>'
-$('article').innerHTML=`<p class="lesson-path">${T(tracks[year(k)])} / ${T('Lesson|단원|Lección|课')} ${ordinal(k)}</p><h1>${T(title)}</h1><section class="concept"></section><section class="card" id="practice"></section><footer class="progress-note" role="status">${T('Progress stays in this browser when storage is available.|저장 공간을 사용할 수 있으면 이 브라우저에 진도가 저장됩니다.|El progreso se guarda en este navegador si es posible.|若存储可用，进度将保存在此浏览器中。')}</footer>`
-{let c=$('.concept');c.innerHTML=textbook();c.classList.add('full');}
-if(!set.length)$('#practice').innerHTML=`<h2>${T('Practice setup|연습 설정|Configurar práctica|练习设置')}</h2><div class="row"><div><label>${T('Difficulty|난이도|Dificultad|难度')}</label>${group([1,2,3,4],'d',d)}</div><div><label>${T('Problems|문제 수|Ejercicios|题量')}</label>${group([10,15,30,50,100,150,200],'n',n)}</div></div><hr><label>${T("Per page|한 쪽 문제 수|Por página|每页题数")} · ${Math.ceil(n/size)} ${T("pages|쪽|páginas|页")}</label>${group([10,15],"size",size)}<hr><div class="row"><small>${T('Fresh problems every round|매번 새로운 문제|Nuevos ejercicios en cada ronda|每轮生成新题')}</small><button class="primary" id="start">${T('Start practice|연습 시작|Empezar|开始练习')}</button></div>`
+renderLesson($('article'), `<p class="lesson-path">${T(tracks[year(k)])} / ${T('Lesson|단원|Lección|课')} ${ordinal(k)}</p><h1>${T(title)}</h1><section class="concept"></section><section class="card" id="practice"></section><footer class="progress-note" role="status">${T('Progress stays in this browser when storage is available.|저장 공간을 사용할 수 있으면 이 브라우저에 진도가 저장됩니다.|El progreso se guarda en este navegador si es posible.|若存储可用，进度将保存在此浏览器中。')}</footer>`)
+{let c=$('.concept');renderLesson(c, textbook());c.classList.add('full');}
+if(!set.length)renderLesson($('#practice'), `<h2>${T('Practice setup|연습 설정|Configurar práctica|练习设置')}</h2><div class="row"><div><label>${T('Difficulty|난이도|Dificultad|难度')}</label>${group([1,2,3,4],'d',d)}</div><div><label>${T('Problems|문제 수|Ejercicios|题量')}</label>${group([10,15,30,50,100,150,200],'n',n)}</div></div><hr><label>${T("Per page|한 쪽 문제 수|Por página|每页题数")} · ${Math.ceil(n/size)} ${T("pages|쪽|páginas|页")}</label>${group([10,15],"size",size)}<hr><div class="row"><small>${T('Fresh problems every round|매번 새로운 문제|Nuevos ejercicios en cada ronda|每轮生成新题')}</small><button class="primary" id="start">${T('Start practice|연습 시작|Empezar|开始练习')}</button></div>`)
 else draw()
 attach6()
+if(k===7)addChallenge($('#samples .lesson'),T,
+ 'A ball touches the ground at t = 0 and t = 4. Which root of t(t − 4) = 0 tells you when it lands again?|공이 땅에 닿는 시각은 0초와 4초예요. t(t − 4) = 0의 두 근 중 다시 땅에 닿는 시각은 무엇인가요?|La pelota toca el suelo en los segundos 0 y 4. ¿Cuál raíz de t(t − 4) = 0 indica cuándo vuelve a caer?|球在第0秒和第4秒接触地面。t(t − 4) = 0 的哪个根表示球再次落地？',
+ 'Both roots solve the equation. Zero is the start, so the return is at 4 seconds. What if the question asked for the launch time?|두 근 모두 식을 만족해요. 0초는 출발이므로 다시 닿는 시각은 4초예요. 출발 시각을 묻는다면요?|Ambas raíces sirven. Cero es el inicio y vuelve a los 4 segundos. ¿Y si se pregunta por el lanzamiento?|两个根都成立。0秒是起点，所以4秒时再次落地。如果问起始时间呢？')
 save()
 }
 const notes=[
@@ -588,7 +592,7 @@ function buildUnits(){
  units.forEach((u,i)=>{
  const j=i+8,t=values(u,3,5,0),domain=valid7(j)?order:pos
  const steps=[
- ['Read the question|구할 값 찾기|Lee la pregunta|读题',intro,u.q],
+ ['Read the question|구할 값 찾기|Lee la pregunta|读题',u.meaning,u.q],
  ['Identify the values|주어진 값 표시하기|Identifica los datos|标出已知量',how,t.q],
  ['Build the rule|관계식 만들기|Forma la regla|建立关系',u.meaning,u.bridge],
  ['Calculate|순서대로 계산하기|Calcula|计算','Use parentheses first, then powers, products and sums.|괄호 안을 먼저 계산하고 거듭제곱, 곱셈과 나눗셈, 덧셈과 뺄셈 순으로 풀어요.|Primero paréntesis, luego potencias, productos y sumas.|先括号，再乘方、乘除、加减。',t.sol],
@@ -600,12 +604,12 @@ function buildUnits(){
  [idx?'Undo operations|계산 순서 되돌리기|Invierte las operaciones|逆运算':'Simplify|식 정리하기|Simplifica|化简',idx?'Undo the outer operation first. Choose the positive value.|가장 바깥 계산부터 되돌려요. 더했다면 빼고 곱했다면 나눠요. 제곱을 되돌릴 때는 조건에 맞는 양수를 골라요.|Deshaz primero la operación exterior y elige el valor positivo.|先逆转最外层运算，取符合条件的正值。':how,idx?u.calc(a,b)+' = '+u.expr.replace(/[ab]/g,key=>key===v.symbol?key:key==='a'?a:b)+'<br>'+v.symbol+' = '+v.rule:'y = '+v.sub],
  ['Substitute|값을 넣어 계산하기|Sustituye|代入',steps[3][1],v.sol]],v.check]})
 
- topics.push([u.title,intro,u.q,t.q+'<br>'+t.sol])
+ topics.push([u.title,u.meaning,u.q,t.q+'<br>'+t.sol])
  notes.push(words[i][0].split("|").map(w=>w+"　"+words[i][1]).join("|"))
- chapters.push({lead:u.meaning,vocab:words[i][0].split("|").map((w,l)=>w+"　"+words[i][1]+"<br>"+how.split('|')[l]+'<br>'+domain).join("|"),hint:intro,steps,examples,tips:[['Watch out|틀리기 쉬운 부분|Cuidado|注意',u.tip,u.bridge],['Allowed values|값의 조건|Valores permitidos|取值范围','Check the sign of each input.|거꾸로 구한 값이 아래 조건에 맞는지도 살펴보세요.|Revisa los signos y las condiciones.|检查结果是否符合条件。',domain]]})
+ chapters.push({lead:u.meaning,vocab:words[i][0].split("|").map((w,l)=>w+"　"+words[i][1]+"<br>"+how.split('|')[l]+'<br>'+domain).join("|"),hint:u.tip,steps,examples,tips:[['Watch out|틀리기 쉬운 부분|Cuidado|注意',u.tip,u.bridge],['Allowed values|값의 조건|Valores permitidos|取值范围','Check the sign of each input.|거꾸로 구한 값이 아래 조건에 맞는지도 살펴보세요.|Revisa los signos y las condiciones.|检查结果是否符合条件。',domain]]})
  })
 }
-function visit(j, updateLocation=true){
+function visit(j, updateLocation=true){end9();
  if(j===k)return
  sheets[k]={code8,set,marks,answers,page,size,n,d}
  k=j
@@ -823,10 +827,10 @@ function kidsExplore(){
  let i=k-84,st=states7[k]??={a:3,b:4}
  const single=[0,1,2,6,9,10,18,29,44,45,46,68,69].includes(i)
  const ctrl=idx=>'<label for="kid'+idx+'">'+T(idx==='a'?'First number|첫 번째 수|Primer número|第一个数':'Second number|두 번째 수|Segundo número|第二个数')+'　<output></output></label><input class="range7" id="kid'+idx+'" type="range" min="1" max="'+(i===44?4:6)+'" value="'+st[idx]+'">'
- $('#explore').insertAdjacentHTML('afterbegin','<h2>'+T(kids8[i][1])+'</h2><div class="spread6"><figure><svg role="img" viewBox="0 0 420 258"></svg>'+ctrl('a')+(single?'':ctrl('b'))+'<figcaption>'+T('Move a slider and try again.|막대를 움직여 숫자를 바꿔 보세요.|Mueve el control e inténtalo otra vez.|移动滑块再试。')+'</figcaption></figure><div class="note6"><h3>'+T(kidPrompt)+'</h3><div class="eq6"></div><details><summary>'+T('Show me how|어떻게 풀까요?|Ver cómo|看方法')+'</summary><p></p></details><p>'+T(kidTip)+'</p></div></div>')
+ renderLesson($('#explore'), '<h2>'+T(kids8[i][1])+'</h2><div class="spread6"><figure><svg role="img" viewBox="0 0 420 258"></svg>'+ctrl('a')+(single?'':ctrl('b'))+'<figcaption>'+T('Move a slider and try again.|막대를 움직여 숫자를 바꿔 보세요.|Mueve el control e inténtalo otra vez.|移动滑块再试。')+'</figcaption></figure><div class="note6"><h3>'+T(kidPrompt)+'</h3><div class="eq6"></div><details><summary>'+T('Show me how|어떻게 풀까요?|Ver cómo|看方法')+'</summary><p></p></details><p>'+T(kidTip)+'</p></div></div>', 'afterbegin')
  function show(){let {a,b}=st,[q,v,s,c]=tiny8(i,a,b)
- $('#explore svg').innerHTML=art8(i,a,b);$('#explore svg').setAttribute('aria-label',T(topics[k][0])+' '+s)
- $('.eq6').innerHTML=q;$('.note6 details p').innerHTML=(L===1?koreanHints[i]+'<br>':'')+s+'<br>✓ '+c
+ renderLesson($('#explore svg'), art8(i,a,b));$('#explore svg').setAttribute('aria-label',T(topics[k][0])+' '+s)
+ renderLesson($('.eq6'), q);renderLesson($('.note6 details p'), (L===1?koreanHints[i]+'<br>':'')+s+'<br>✓ '+c)
  for(let name of ['a','b'])if($('#kid'+name))$('#kid'+name).previousElementSibling.querySelector('output').textContent=st[name]}
  for(let name of ['a','b'])if($('#kid'+name))$('#kid'+name).oninput=e=>{st[name]=+e.target.value;show()}
  show()
@@ -852,13 +856,13 @@ function pack8(j,level,count,code){
  return list
  }finally{[k,d,seed8]=old}
 }
-const paperKinds=['Teaching guide|부모용 설명서|Guía familiar|家长讲义','Worksheets|학생용 문제지|Ejercicios|练习册','Answer key|정답과 풀이|Soluciones|答案与解法']
+const paperKinds=['Teaching guide|부모용 설명서|Guía familiar|家长讲义','Worksheets|학생용 문제지|Ejercicios|练习册','Answer key|정답과 풀이|Soluciones|答案与解法','Hint book|힌트 모음|Libro de pistas|提示册']
 function paper8(){
  const c=school8(k),sel=(id,arr,v=0)=>'<select id="'+id+'">'+arr.map(([x,t])=>'<option value="'+x+'" '+(x===v?'selected':'')+'>'+t+'</option>').join('')+'</select>'
  const item=(label,field)=>'<label>'+T(label)+field+'</label>'
  const opts=[['lesson',T(topics[k][0])],['grade',schoolName8(k)+' · 12'],['all',T(schools8[c])+' · '+years8[c].length*12]]
  if(set.length)opts.unshift(['current',T('Current worksheet|화면에서 풀던 학습지|Hoja actual|当前练习')])
- dlg.innerHTML='<div class="row"><h2>PDF · '+T('Print at home|집에서 인쇄하기|Imprimir en casa|家庭打印')+'</h2><button id="close">×</button></div><div id="sheetOpts">'+item('Scope|출력 범위|Alcance|范围',sel('scope8',opts,opts[0][0]))+'<div class="row">'+item('Level|난이도|Nivel|难度',sel('level8',[1,2,3,4].map(v=>[v,v]),d))+item('Per lesson|단원당 문제|Por lección|每课题数',sel('count8',[10,15,20,30,50,100,150,200].map(v=>[v,v]),10))+item('Per page|쪽당 문제|Por página|每页题数',sel('per8',[[10,10],[15,15]],size))+'</div><div class="row">'+item('Set number|세트 번호|N.º de serie|题组编号','<input id="code8" type="number" min="1" max="999999" required value="'+(code8||fresh8())+'">')+'<button id="spin8">'+T('New numbers|새 숫자로|Cambiar números|换数字')+'</button></div><small id="summary8"></small><p>'+T('Use the same set number, level and scope for matching sheets and answers. The guide includes worked examples.|문제지와 정답지는 같은 범위·난이도·세트 번호로 받으세요. 설명서에는 예제와 풀이가 들어 있어요.|Conserva el alcance, nivel y número para emparejar hojas y claves. La guía incluye ejemplos.|练习和答案请使用相同范围、难度和编号。讲义含例题。')+'</p><div class="choices">'+paperKinds.map((s,i)=>'<button class="'+(i===1?'primary':'')+'" data-pdf="'+i+'">'+T(s)+'</button>').join('')+'</div></div><p role="status" id="paperStatus"></p><a id="again8" hidden></a>'
+ renderLesson(dlg, '<div class="row"><h2>PDF · '+T('Print at home|집에서 인쇄하기|Imprimir en casa|家庭打印')+'</h2><button id="math-close">×</button></div><div id="sheetOpts">'+item('Scope|출력 범위|Alcance|范围',sel('scope8',opts,opts[0][0]))+'<div class="row">'+item('Level|난이도|Nivel|难度',sel('level8',[1,2,3,4].map(v=>[v,v]),d))+item('Per lesson|단원당 문제|Por lección|每课题数',sel('count8',[10,15,20,30,50,100,150,200].map(v=>[v,v]),10))+item('Per page|쪽당 문제|Por página|每页题数',sel('per8',[[10,10],[15,15]],size))+'</div><div class="row">'+item('Set number|세트 번호|N.º de serie|题组编号','<input id="code8" type="number" min="1" max="999999" required value="'+(code8||fresh8())+'">')+'<button id="spin8">'+T('New numbers|새 숫자로|Cambiar números|换数字')+'</button></div><small id="summary8"></small><p>'+T('Use the same set number, level and scope for matching sheets and answers. The guide includes worked examples.|문제지와 정답지는 같은 범위·난이도·세트 번호로 받으세요. 설명서에는 예제와 풀이가 들어 있어요.|Conserva el alcance, nivel y número para emparejar hojas y claves. La guía incluye ejemplos.|练习和答案请使用相同范围、难度和编号。讲义含例题。')+'</p><div class="choices">'+paperKinds.map((s,i)=>'<button class="'+(i===1?'primary':'')+'" data-pdf="'+i+'">'+T(s)+'</button>').join('')+'</div></div><p role="status" id="paperStatus"></p><a id="again8" hidden></a>')
  showDialog()
  const update=()=>{
  let scope=$('#scope8').value,live=scope==='current',amount=live?set.length:+$('#count8').value
@@ -875,7 +879,7 @@ function paper8(){
  let list=scope==='all'?years8[c].flatMap(t=>Array.from({length:12},(_,i)=>12*t+i)):scope==='grade'?Array.from({length:12},(_,i)=>year(k)*12+i):[k]
  const status=$('#paperStatus'),panel=$('#sheetOpts'),link=$('#again8')
  panel.inert=true;link.hidden=true
- const file='Linkers-'+ids8[c]+'-'+scope+'-'+(years8[c].indexOf(year(k))+1)+'-'+ordinal(k)+'-'+['Guide','Practice','Answers'][kind]+'-'+langs[L]+'-L'+level+'-'+(scope==='current'&&!code8?'LIVE':code)+'.pdf'
+ const file='Linkers-'+ids8[c]+'-'+scope+'-'+(years8[c].indexOf(year(k))+1)+'-'+ordinal(k)+'-'+['Guide','Practice','Answers','Hints'][kind]+'-'+langs[L]+'-L'+level+'-'+(scope==='current'&&!code8?'LIVE':code)+'.pdf'
  try{
  let pdf=pdfWriter8()
  for(let i=0;i<list.length;i++){
@@ -915,6 +919,9 @@ function pdfWriter8(){
  add('trailer\n<< /Size '+offset.length+' /Root 1 0 R >>\nstartxref\n'+pos+'\n%%EOF')
  return new Blob(pieces,{type:'application/pdf'})
  }}
+}
+function worksheetPrompt(j, equation) {
+ return j===7 ? T('Find the larger root|더 큰 근을 구하세요|Halla la raíz mayor|求较大的根')+' · '+equation : equation
 }
 function plain8(s){
  return String(s).replace(/<br\s*\/?>/gi,' · ').replace(/<sup>(\d+)<\/sup>/g,(_,n)=>pow(n)).replace(/<sup>□<\/sup>/g,'^(□)').replace(/<\/?(?:small|b|strong|div|span)>/gi,'').replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('　',' ').replace(/\s+/g,' ').trim()
@@ -986,6 +993,21 @@ async function renderPaper8(pdf,j,kind,rows,per,level,code){
  for(let [t,s,f] of ch.tips)await paragraph(T(t)+'   '+T(s)+'   '+(f||''),13,false,ink)
  await flush()
  }else{
+ if(kind===3){
+ let first=true
+ for(let idx=0;idx<rows.length;idx++){
+ let cues=clues(j,rows[idx]),blocks=cues.map((v,i)=>wrap((i+1)+'   '+v,494,11)),h=blocks.reduce((m,b)=>m+15*b.length+4,0)+19
+ if(first||top+h>735){
+ if(!first)await flush()
+ first=false;begin()
+ txt(T('Cover the next clues. Uncover one line at a time.|아래 힌트를 가리고 하나씩 확인하세요.|Tapa las pistas y descubre una a la vez.|盖住后面的提示，每次只看一条。'),39,top,12,true,navy);top+=22
+ }
+ line(38,top,574,top);top+=16;txt((idx+1)+'.',38,top,11,true,navy,34)
+ blocks.forEach((b,i)=>{for(let v of b){txt(v,78,top,11,false,i===3?navy:ink,494);top+=15}top+=4})
+ }
+ if(!first)await flush()
+ canvas.width=1;return
+ }
  const step=kind===1?per:20
  for(let start=0;start<rows.length;start+=step){if(typeof dlg!=='undefined'&&!dlg.open)return;
  begin()
@@ -998,7 +1020,7 @@ async function renderPaper8(pdf,j,kind,rows,per,level,code){
  let height=(734-top)/Math.ceil(step/2)
  for(let idx=start;idx<Math.min(rows.length,start+step);idx++){
  let [q,v,sol,op]=rows[idx],col=(idx-start)%2,x=39+col*271,y=top+Math.floor((idx-start)/2)*height
- let content=kind===1?q:((op?'x '+op+' ':'')+v+'   ·   '+sol)
+ let content=kind===1?worksheetPrompt(j,q):((op?'x '+op+' ':'')+v+'   ·   '+sol)
  let size=kind===1?(kid(j)&&j<108?17:14):11
  let lines=wrap(content,234,size)
  while(lines.length*size*1.23>height-(kind===1?26:8)&&size>8){size-=.5;lines=wrap(content,234,size)}
@@ -1016,7 +1038,7 @@ const prefix8=standalone8<0?'':'linkers-'+standalone8+'-'
 setupKids()
 function basePic8(j){
  let temp=document.createElement('div'),old=labState[j]
- temp.hidden=true;temp.innerHTML='<section id="explore"></section>';document.body.prepend(temp)
+ temp.hidden=true;renderLesson(temp, '<section id="explore"></section>');document.body.prepend(temp)
  try{
  labState[j]={v:[0,-3,6][j],closed:false};explore6()
  let get=s=>temp.querySelector(s).textContent
@@ -1028,7 +1050,7 @@ function basePic8(j){
 function hub8(){
  document.body.classList.toggle('young',kid(k))
  $('#hub8').setAttribute('aria-label', T('Math courses|수학 과정|Cursos de matemáticas|数学课程'))
- $('#hub8').innerHTML=schools8.map((school,i)=>'<button data-k="'+(years8[i][0]*12)+'"'+(school8(k)===i?' class="on" aria-current="true"':'')+'>'+T(school)+'</button>').join('')
+ renderLesson($('#hub8'), schools8.map((school,i)=>'<button data-k="'+(years8[i][0]*12)+'"'+(school8(k)===i?' class="on" aria-current="true"':'')+'>'+T(school)+'</button>').join(''))
  $('#paper8').textContent='PDF · '+T('Print|인쇄|Imprimir|打印')
 }
 
@@ -1041,7 +1063,7 @@ function save(){try{localStorage.setItem(prefix8+'forma2:'+user,JSON.stringify({
 function readProgress(key){
  try{return JSON.parse(localStorage.getItem(prefix8+key))}catch{return null}
 }
-function loadProfile(name, initialLesson=-1){
+function loadProfile(name, initialLesson=-1){end9();
 last6=-1;view6=-1
 user=name
 let a=readProgress('forma2:'+user)||(!user&&readProgress('forma1'))||{}
@@ -1052,13 +1074,13 @@ else render()}
 function showDialog(){
  dlg.querySelector('h2').id='dialog-title'
  dlg.setAttribute('aria-labelledby','dialog-title')
- dlg.querySelector('#close').setAttribute('aria-label',T('Close|닫기|Cerrar|关闭'))
+ dlg.querySelector('#math-close').setAttribute('aria-label',T('Close|닫기|Cerrar|关闭'))
  if(!dlg.open)dlg.showModal()
 }
-function modal(html){dlg.innerHTML='<button style="float:right" id="close">×</button>'+html+'<p><small>'+local()+'</small></p>';showDialog()}
+function modal(html){renderLesson(dlg, '<button style="float:right" id="math-close">×</button>'+html+'<p><small>'+local()+'</small></p>');showDialog()}
 function login(create=false){
 let label=T('Sign in|로그인|Entrar|登录'),reg=T('Create profile|프로필 만들기|Crear perfil|创建资料')
-modal('<h2>'+(create?reg:label)+'</h2><form><input required maxlength="24" pattern="[A-Za-z0-9가-힣一-龥áéíóúñÁÉÍÓÚÑ_]+" placeholder="'+T('Nickname|별명 (공백 없이)|Apodo|昵称')+'"><input type=password required pattern="[0-9]{4,8}" inputmode=numeric placeholder="PIN (4~8)"><button class=primary>'+(create?reg:label)+'</button><button type=button id=switch>'+(create?label:reg)+'</button></form><p id=err></p>')
+modal('<h2>'+(create?reg:label)+'</h2><form><label>'+T('Nickname|별명|Apodo|昵称')+'<input required maxlength="24"  pattern="[A-Za-z0-9가-힣一-龥áéíóúñÁÉÍÓÚÑ_]+" placeholder="'+T('Nickname|별명 (공백 없이)|Apodo|昵称')+'"></label><label>PIN <input type=password required pattern="[0-9]{4,8}" inputmode=numeric placeholder="PIN (4~8)"></label><button class=primary>'+(create?reg:label)+'</button><button type=button id=switch>'+(create?label:reg)+'</button></form><p id=err></p>')
 $('#switch').onclick=()=>login(!create)
 $('dialog form').onsubmit=async e=>{e.preventDefault();let [a,b]=e.target.elements,name=a.value,key=prefix8+'pin:'+name
 try{let prev=localStorage.getItem(key),enc=new TextEncoder(),base=await crypto.subtle.importKey('raw',enc.encode(b.value),'PBKDF2',false,['deriveBits']),hash=String(new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',iterations:150000,salt:enc.encode(name)},base,256)))
@@ -1069,22 +1091,251 @@ let day=new Date();day.setHours(0,0,0,0);let hour=new Date();hour.setMinutes(0,0
 let starts=[hour,day,new Date(day.getFullYear(),day.getMonth(),day.getDate()-(day.getDay()+6)%7),new Date(day.getFullYear(),3*Math.floor(day.getMonth()/3),1)]
 modal('<b>'+user+'</b><h2>'+dashboard()+'</h2><small>'+T('Lessons attempted by year|학년별 풀어 본 단원|Lecciones intentadas por año|各年级已练章节')+'</small>'+overview()+T('Graded problems · edit targets|채점한 문제 수 · 목표 수정|Ejercicios corregidos · metas|已批改题数 · 修改目标')+'<form style="display:block">'+starts.map((s,j)=>{let count=events.filter(e=>e[0]>=s).length;return '<label class=row>'+T('This hour,Today,This week (Mon),This quarter|이번 한 시간,오늘,이번 주 (월요일부터),이번 분기|Esta hora,Hoy,Semana (lunes),Trimestre|本小时,今天,本周（周一起）,本季度').split(',')[j]+'<span>'+count+' / <input style="width:90px" type=number required min=1 max=99999 value="'+goals[j]+'"></span></label><progress value="'+count+'" max="'+goals[j]+'"></progress>'}).join('')+'<p>'+T('Correct overall|누적 정답|Aciertos totales|累计正确')+' '+events.filter(e=>e[1]).length+' / '+events.length+'</p><div class=row><button class=primary>'+T('Save goals|목표 저장|Guardar|保存目标')+'</button><button type=button id=resume>'+T('Study|학습하기|Estudiar|学习')+'</button><button type=button id=out>'+T('Sign out|로그아웃|Salir|退出')+'</button></div></form>')
 $('dialog form').onsubmit=e=>{e.preventDefault();goals=Array.from(dlg.querySelectorAll('input'),a=>+a.value);save();dlg.close()}}
+// Clues use only the public givens and the unfinished calculation.
+const hintLabel=()=>T('Hint|힌트|Pista|提示')
+const cueTitle=i=>T(['Notice|관찰|Observa|观察','Connect|연결|Relaciona|联系','Plan|방법|Planea|思路','Your turn|직접 계산|Ahora tú|动手算'][i])
+function clues(j,row){
+ const [raw,answer,sol]=row,q=plain8(raw),work=sol.slice(0,sol.lastIndexOf(' = ')),nums=(q.match(/-?\d+(?:\.\d+)?/g)||[]).map(Number)
+ const [a,b,c,e]=nums
+ if(j>=8&&j<84){
+  const u=units[j-8],m=['y','a','b'].indexOf(q.match(/([yab]) = \?$/)[1]),symbol=['y','a','b'][m],rule=[u.expr,u.ia,u.ib][m].toLowerCase()
+  return [T(u.meaning),T(u.tip)+'  '+plain8(u.bridge),T(target[m])+'   '+symbol+' = '+rule,sol.split('　✓')[0].split(' = ').slice(0,-1).join(' = ')+' = ?']
+ }
+ if(j<8){
+ const notes=[
+ ['Keep both sides balanced.|양쪽의 균형을 유지해요.|Mantén el equilibrio.|保持两边平衡。','Subtract the same x term on both sides.|양변에서 같은 x항을 빼요.|Resta el mismo término con x en ambos lados.|两边减去相同的含 x 项。'],
+ ['Find the boundary as if the sign were =.|등호로 바꾸어 경계값을 찾아요.|Halla el límite usando =.|先把不等号换成等号求边界。','Collect the x terms. Dividing by a negative reverses the sign.|x항을 모아요. 음수로 나누면 부등호가 뒤집혀요.|Agrupa las x. Al dividir por un negativo, invierte el signo.|合并含 x 项。除以负数时要反向。'],
+ ['Slope tells how far up for one step right.|오른쪽 한 칸당 높이 변화예요.|La pendiente indica cuánto subes por cada paso a la derecha.|斜率表示向右一步的高度变化。','Use the same point order twice.|두 좌표를 같은 순서로 빼요.|Resta en el mismo orden.|两次相减的顺序要相同。'],
+ ['The input replaces every x.|모든 x 자리에 입력값을 넣어요.|Sustituye cada x por la entrada.|每个 x 都代入输入值。','If there is a square, evaluate it before multiplying.|제곱이 있다면 계수를 곱하기 전에 입력값부터 제곱해요.|Si hay un cuadrado, calcula la potencia antes del producto.|有平方时先平方再乘系数。'],
+ ['Remove one unknown by addition.|더해서 미지수 하나를 없애요.|Suma para eliminar una incógnita.|相加消去一个未知数。','Look at the coefficient of y in the second line.|둘째 식의 y 계수를 살펴요.|Mira el coeficiente de y en la segunda línea.|看第二式中 y 的系数。'],
+ ['Equal bases let us combine exponents.|밑이 같으면 지수끼리 계산해요.|Combina exponentes de bases iguales.|同底数可合并指数。','Multiply nested exponents, add for products and subtract for division.|거듭제곱의 지수는 곱하고 곱셈이면 더하고 나눗셈이면 빼요.|Multiplica potencias anidadas, suma al multiplicar y resta al dividir.|幂的乘方乘指数，乘法加指数，除法减指数。'],
+ ['Find only the coefficient of x.|x의 계수만 찾아요.|Busca solo el coeficiente de x.|只找一次项系数。','Pair each x term with the other constant.|각 x항과 다른 괄호의 상수항을 짝지어요.|Combina cada término en x con la otra constante.|把每个含 x 项与另一常数配对。'],
+ ['A product is zero if either factor is zero.|곱이 0이면 적어도 한 인수가 0이에요.|Un factor debe valer cero.|乘积为零时至少一个因式为零。','Look for two roots with the required sum and product.|두 근의 합과 곱을 살펴요.|Busca dos raíces con esa suma y producto.|用和与积寻找两根。']
+ ][j].map(T)
+ let plan,last
+ if(j<2){
+ let eq=sol.split(' ⇒')[0],factor=eq.split('x')[0].replaceAll('−','-'),v=Number(factor==='-'?-1:factor||1),rhs=eq.split(/ [=<>] /)[1]
+ plan=T('Move constants to the right.|상수항을 오른쪽으로 옮겨요.|Pasa las constantes a la derecha.|常数项移到右边。')+' '+eq
+ last=(j?'x  ?  ':'x = ')+'('+rhs+') ÷ ('+v+')'+(j&&v<0?'   < ↔ >':'')
+ }else if(j===2){plan='Δy = '+e+' − ('+b+'),  Δx = '+c+' − ('+a+')';last='m = '+work}
+ else if(j===3){plan='x ← '+q.match(/f\(([^)]+)\) = \?/)[1];last=work+' = ?'}
+ else if(j===4){const [terms,R]=sol.split(' = '),n=R.split('x')[0];plan=terms.split(' ×')[0]+' × ① + ②';last='x = ('+terms+') ÷ '+n}
+ else if(j===5){plan='(xᵃ)ᵇ = xᵃᵇ    xᵃ · xᵇ = x⁽ᵃ⁺ᵇ⁾';last='n = '+work}
+ else if(j===6){plan='(ax + b)(cx + d)  →  ad + bc';last=work+' = ?'}
+ else{let [r,t]=sol.split('⇒')[1].split('<').map(Number);plan='r + s = '+(r+t)+'    r × s = '+r*t;last='x = ('+(r+t)+' ± √('+((t-r)**2)+')) ÷ 2   '+T('Choose the larger value.|큰 값을 골라요.|Elige el mayor.|选较大值。')}
+ return [...notes,plan,last]
+ }
+ return childClue(j-84,q,work,nums)
+}
+function childClue(i,q,w,[a,b,c,d]){
+ const story=T(kids8[i][1]),dots=n=>'●'.repeat(Math.max(0,n)),count=(q.split(' · ')[0].match(/●/g)||[]).length,white=(q.match(/○/g)||[]).length
+ const rules=[
+ '● → 1','+1 →','← −1','<  >','● + ○','● − ○','10 − ●','□ = '+b+' − '+a,'1 × 10 = 10','2 + 2 + …','2 × '+a,'↔  cm',
+ '1 × 100 = 100','10 + 20','40 − 10','② − ①','× → + + …','2 × □ + R','□ + □','10¢ × '+a,'1 h = 60 min','1 m = 100 cm','A − B','△ → 3   ▢ → 4',
+ '× → + + …','□ × '+b+' = '+a,'÷ '+a,'100 + 200','500 − 100','● + ○ + …','● / (● + ○)','P = ↔ + ↕ + ↔ + ↕','A = ↔ × ↕','60 − '+b,'1 kg = 1000 g','×  →  +',
+ '1 × 1000 = 1000','0…4 ↓   5…9 ↑','('+10+' + '+(a-10)+') × '+b,'R < '+b,'× 2 / × 2','□ = '+a+' + '+c,'□ = '+a+' − '+c,'1 = 10 × 0.1','¼ ↻ = 90°','180° − ?','↔ + ↔','② − ①',
+ '÷ '+a,'+ '+a+'  + '+a+' …',a+' ÷ □,  '+b+' ÷ □',a+', '+2*a+', …   '+b+', '+2*b+', …',b+' ÷ ? = '+c,'1/2 = 2/4',c+' ÷ '+b,'1 = 10 × 0.1',b+' = 10 × '+b/10,'A = ℓ × h ÷ 2','↔ × ↕','→ + ↑',
+ '1 × '+c,'$ ÷ '+b,'1% = '+a+' ÷ 100','100% − '+c+'%','1 ÷ (1/'+c+')','×10 ÷ ×10','−'+a+' → 0','− '+a,'C = 2 × r × π','A = r × r × π','(A + B) ÷ 2','● / (● + ○)']
+ let guide='Draw what you know. Which part is missing?|아는 만큼 그려요. 어느 부분이 비었나요?|Dibuja lo que sabes. ¿Qué falta?|画出已知部分，还缺什么？'
+ if([1,2,4,5,6,7,11,13,14,22,27,28,46,66,67].includes(i))guide='Mark the start. Are you joining, taking away or finding the gap?|출발점을 표시해요. 합치나요, 덜어 내나요, 차이를 찾나요?|Marca el inicio. ¿Juntas, quitas o buscas la diferencia?|标出起点。是合并、拿走还是求差？'
+ if([9,10,16,17,18,24,25,26,35,38,39,48,49,50,51,54,58,60,61,64].includes(i))guide='Draw equal groups. Do you need the total, a group size or the leftover?|같은 묶음을 그려요. 전체, 한 묶음의 크기, 나머지 중 무엇을 구하나요?|Dibuja grupos iguales. ¿Buscas el total, el tamaño de un grupo o lo que sobra?|画出等量的组。要求总数、每组数量还是余数？'
+ if([8,12,19,20,21,33,34,36,43,55,56,62,63,65].includes(i))guide='Use the same unit for both numbers before calculating.|계산하기 전에 두 수의 단위를 맞춰요.|Usa la misma unidad antes de calcular.|先统一单位，再计算。'
+ if([29,30,40,41,42,52,53,71].includes(i))guide='The bottom counts equal parts in one whole. The top counts the parts used.|분모는 하나를 나눈 조각 수, 분자는 그중 선택한 수예요.|Abajo van las partes iguales de un entero. Arriba, las que usas.|分母表示一份整体分成几等份，分子表示取了几份。'
+ if([23,31,32,44,45,57,68,69].includes(i))guide='Sketch the shape and label each known measurement.|그림에 알고 있는 길이나 각도를 적어 봐요.|Dibuja la figura y anota las medidas conocidas.|画图并标出已知的量。'
+ if([15,47].includes(i))guide='Draw an arrow between neighbors. Label each jump.|이웃한 수를 화살표로 잇고 뛰는 크기를 적어요.|Une los vecinos con flechas y marca los saltos.|用箭头连接相邻的数，标上步长。'
+ let plan=rules[i],last=w+' = ?'
+ if(i===0)plan=Array.from({length:count},(_,idx)=>idx===0?'①':'●').join('   ')
+ if(i===1||i===2){plan=dots(a-(i===2?1:0))+(i===1?' + ○':' ⊗');last=(i===1?a+' → ?':'? ← '+a)+'  '+T(i===1?'Next number|다음 수|El siguiente|后一个数':'Previous number|바로 앞 수|El anterior|前一个数')}
+ if(i===3){plan=dots(a)+'   /   '+dots(b);last='□ > '+Math.min(a,b)}
+ if(i===4||i===10){plan=dots(a)+' + '+'○'.repeat(b);if(a+b>10&&a<=10)last='10 + ('+b+' − '+(10-a)+') = ?'}
+ if(i===5)plan=dots(a-b)+'⊗'.repeat(b)
+ if(i===6)plan=dots(a)+'○'.repeat(10-a)
+ if([7,41,42].includes(i))plan=i===7?a+' → '+b:'1/'+b+'  '+T('per piece|씩 나눈 조각|por parte|每份')
+ if([13,14,27,28].includes(i))plan=(a%10)+(i===13||i===27?' + ':' − ')+(b%10)+'  '+T('Start with the ones.|일의 자리부터 계산해요.|Empieza por las unidades.|从个位开始。')
+ if([16,24,49].includes(i))last=Array(b).fill(a).join(' + ')+' = ?'
+ if(i===22)plan=q.split(' · A −')[0]
+ if(i===37)last=Math.floor(a/10)*10+'  ↔  '+(Math.floor(a/10)+1)*10+'   '+T('Choose the nearer endpoint. Round ties up.|가까운 끝을 골라요. 가운데면 올려요.|Elige el extremo más cercano. En empate, sube.|选较近的端点，中间则进一。')
+ if(i===51)last='('+a+' × '+b+') ÷ GCD('+a+', '+b+') = ?'
+ if(i===44)last=Array(a).fill('90°').join(' + ')+' = ?'
+ if(i===46)last='2 × '+a+' cm = ?'
+ if(i===65)plan='('+a+' × 10) ÷ ('+b+' × 10)'
+ if(i===66)plan='−'+a+'   →   (+'+b+')   →   ?'
+ if(i===69)plan='A = r² × π'
+  if(i===0)last=T('Point to the last dot. What number did you say?|마지막 점을 짚을 때 무슨 수를 말했나요?|¿Qué número dijiste al tocar el último punto?|指到最后一个点时说的是几？')
+ if(i===3)last=T('Which row still has dots after you match pairs?|하나씩 짝지으면 어느 줄에 점이 남나요?|¿En qué fila sobran puntos al emparejarlos?|一一配对后哪一排还有剩余的点？')
+ if(i===4||i===10){
+ let jump=Math.min(b,Math.max(1,10-a))
+ if(b>jump)last='('+a+' + '+jump+') + '+(b-jump)+' = ?'
+ else last=a+' → '+'○'.repeat(b)+' → ?  '+T('Count on one step per circle.|동그라미 하나마다 한 칸씩 더 세어요.|Avanza un paso por círculo.|每个圈往前数一步。')
+ }
+ if(i===5)last='□ + '+b+' = '+a
+ if(i===11)plan=b+' cm + □ cm = '+a+' cm'
+ if(i===13||i===27)last='('+(a-a%10)+' + '+(b-b%10)+') + ('+a%10+' + '+b%10+') = ?'
+ if(i===14||i===28){
+ let borrow=a%10<b%10?10:0
+ plan=(a%10+borrow)+' − '+b%10+'   '+(borrow?T('Trade a ten for ten ones.|십 하나를 낱개 열 개로 풀어요.|Cambia una decena por diez unidades.|借一个十作十个一。'):T('Ones first.|일의 자리부터 계산해요.|Unidades primero.|先算个位。'))
+ last='('+(a-a%10-borrow)+' − '+(b-b%10)+') + ('+(a%10+borrow)+' − '+b%10+') = ?'
+ }
+ if(i===15||i===47)plan=b+' − '+a+' = ?'
+ if([16,24,49].includes(i)&&b===1)last=T('How many are in just one group?|한 묶음에는 몇 개가 있나요?|¿Cuántos hay en un solo grupo?|一组里有几个？')
+ if(i===18)last='□ + □ = '+a
+ if(i===25||i===61)last=b+' × □ = '+a
+ if(i===29||i===30||i===71)plan=T('Include both colors in the total.|두 색을 합쳐 전체를 세어요.|Cuenta ambos colores para el total.|总数包括两种颜色。')+'  '+(i===29?'● + '+white+' ○':'□ ● + '+white+' ○ = '+(count+white))
+ if(i===32&&b>1)last=Array(b).fill(a).join(' + ')+' = ?'
+ if(i===37&&a%10===0)last=T('It already ends in zero. Does it need to move?|이미 0으로 끝나요. 옮길 필요가 있을까요?|Ya termina en cero. ¿Hace falta moverlo?|个位已经是零，还要移动吗？')
+ if(i===40)plan=a+'/'+b+' = ('+a+' × 2) / ('+b+' × 2)'
+ if(i===44&&a===1)last=T('How many degrees in one right angle?|직각 하나는 몇 도일까요?|¿Cuántos grados tiene un ángulo recto?|一个直角是多少度？')
+ if(i===50)last=T('Test factors of the smaller number, largest first.|작은 수의 약수를 큰 것부터 시험해요.|Prueba los divisores del menor, de mayor a menor.|从大到小试较小数的因数。')+'  '+Math.min(a,b)+' ÷ □'
+ if(i===52)plan=b+' ÷ □ = '+c
+ if(i===59)plan='→ '+c+'    ↑ '+q.match(/\d+/g).at(-1)
+ if(i===69)last='('+a+' × '+a+') × π = □π'
+ if(i===64)plan=T('How many pieces in one whole?|한 판은 몇 조각인가요?|¿Cuántas piezas hay en un entero?|一个整体分成几份？')+'   1 ÷ (1/'+c+')'
+ if(i===67)plan=T('Subtract on both sides.|양쪽에서 똑같이 빼요.|Resta en ambos lados.|两边同时减。')+'  −'+a
+
+  const prompts=[
+ 'Where will you start so no dot is counted twice?|어느 점부터 세면 두 번 세지 않을까요?|¿Dónde empezarás para no contar dos veces?|从哪一点开始才不会重复数？',
+ 'Which number comes next?|바로 다음 수는 무엇일까요?|¿Qué número sigue?|下一个数是什么？',
+ 'Which number comes just before this one?|이 수 바로 앞은 얼마인가요?|¿Qué número va justo antes?|前一个数是什么？',
+ 'Which row stretches farther if both start together?|같은 곳에서 시작하면 어느 줄이 더 길까요?|Si empiezan juntas, ¿qué fila llega más lejos?|从同一处开始，哪排更长？',
+ 'When the groups join, will you have more or fewer?|두 묶음을 합치면 더 많아질까요, 줄어들까요?|Al juntar los grupos, ¿tendrás más o menos?|合在一起会变多还是变少？',
+ 'How many did you have before giving some away?|나누어 주기 전에는 몇 개였나요?|¿Cuántos tenías antes de regalar algunos?|送出去前有几个？',
+ 'Hold up the first number on your fingers. Which fingers are still down?|첫 수만큼 손가락을 펴요. 어느 손가락이 접혀 있나요?|Levanta tantos dedos como indica el primer número. ¿Cuáles quedan doblados?|伸出第一个数那么多的手指。哪些还弯着？',
+ 'Which number is the total?|어느 수가 전체인가요?|¿Qué número es el total?|哪个数是总数？',
+ 'Which number counts bundles of ten?|어느 수가 열 개짜리 묶음 수인가요?|¿Qué número indica las decenas?|哪个数表示有几个十？',
+ 'How many shoes make one pair?|신발 한 켤레는 몇 짝인가요?|¿Cuántos zapatos forman un par?|一双鞋有几只？',
+ 'Are the two groups the same size?|두 묶음의 개수가 같은가요?|¿Los grupos tienen la misma cantidad?|两组一样多吗？',
+ 'Which ribbon is longer?|어느 리본이 더 긴가요?|¿Cuál cinta es más larga?|哪条丝带更长？']
+ const first=i<12?T(prompts[i]):null
+ if(i===4)guide='Say the first number. Count on once for each dot in the second group.|첫 수를 말한 다음 두 번째 묶음의 점을 하나씩 짚으며 이어 세어요.|Di el primer número y sigue contando un paso por cada punto del segundo grupo.|先说第一个数，再逐个接着数第二组的点。'
+ if(i===0)guide='Move left to right. Cover each dot after counting it.|왼쪽부터 오른쪽으로 세고 센 점을 가려요.|Ve de izquierda a derecha y tapa los puntos que ya contaste.|从左往右数，遮住数过的点。'
+ return i<12?[first,T(guide),plan,last]:[T(guide),story,plan,last]
+
+}
+// Keep cue depth and active input time with the individual worksheet row.
+let activeRow=null,startedAt=0
+function record9(row){return row[4]??={depth:0,ms:0,tries:0}}
+function end9(){
+ if(!activeRow)return
+ record9(activeRow).ms+=Math.min(90000,Math.round(performance.now()-startedAt))
+ activeRow=null
+}
+function begin9(row){end9();if(!document.hidden){activeRow=row;startedAt=performance.now()}}
+function addHelp(cell,j,input){
+ const row=set[j],btn=document.createElement('button')
+ btn.className='clue9';btn.type='button';btn.setAttribute('aria-expanded','false')
+ btn.setAttribute('aria-label',hintLabel()+' '+(j+1));btn.title=hintLabel()
+ btn.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9Z M9 20h6 M11 23h2"/></svg><span></span>'
+ cell.insertBefore(btn,cell.querySelector(':scope > small'))
+ let panel,depth=0
+ const badge=()=>btn.lastChild.textContent=row[4]?.depth||hintLabel()
+ badge()
+ cell.onfocusin=()=>{if(!(j in marks))begin9(row)}
+ cell.onfocusout=e=>{if(!cell.contains(e.relatedTarget)&&activeRow===row)end9()}
+ function close(){panel?.remove();panel=null;btn.setAttribute('aria-expanded','false')}
+ function open(n){
+ depth=n
+ const r=record9(row);r.depth=Math.max(n,r.depth);badge();save()
+ if(!panel){panel=document.createElement('div');panel.className='help9';cell.append(panel)}
+ btn.setAttribute('aria-expanded','true')
+ panel.innerHTML='<div><button class="prior9">‹</button><strong></strong><button class="more9"></button></div><p aria-live="polite"></p>'
+ const prev=panel.querySelector('.prior9'),next=panel.querySelector('.more9')
+ next.setAttribute('aria-label',n===4?T('Try now|직접 풀기|Inténtalo|试一试'):T('Next hint|다음 힌트|Siguiente pista|下一提示')+' '+(n+1));prev.disabled=n===1;prev.setAttribute('aria-label',T('Previous hint|이전 힌트|Pista anterior|上一提示'))
+ panel.querySelector('strong').textContent=n+'/4  ·  '+cueTitle(n-1)
+ panel.querySelector('p').textContent=clues(k,row)[n-1]
+ next.textContent=n===4?T('Try|풀기|Probar|试试'):hintLabel()+' '+(n+1)
+ prev.onclick=()=>{open(n-1);panel.querySelector(n===2?'.more9':'.prior9').focus({preventScroll:true})}
+ next.onclick=()=>{if(n<4){open(n+1);panel.querySelector('.more9').focus({preventScroll:true})}else{close();(input.disabled?btn:input).focus()}}
+ }
+ btn.onclick=()=>panel?close():open(depth||row[4]?.depth||1)
+ cell.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel){close();btn.focus()}})
+}
+// One pass per tab. No frame loop, timers or external assets.
+let motion9=[]
+function stop9(){for(let a of motion9)a.cancel();motion9=[]}
+function mathFlow(){
+ let ch=k?chapters[k]:linearContent(),[title,q,work]=ch.examples[0]
+ let parts=[q,...work.map(z=>z.at(-1))].map(plain8)
+ if(k>=84){
+ let [p,v,s]=tiny8(k-84,3,4)
+ parts=[plain8(p),plain8(clues(k,[p,v,s])[2]),plain8(s)]
+ }else if(k>=8){
+ const u=units[k-8],t=values(u,3,5,0)
+ parts=[plain8(concrete(u,3,5,t.answer,0)),'y = '+u.expr,'y = '+t.sub,'y = '+t.answer]
+ }
+ return [...new Set(parts)].filter(Boolean)
+}
+function show9(tab){
+ stop9()
+ if(tab>1)return
+ const reduced=typeof Element.prototype.animate!=='function'||matchMedia('(prefers-reduced-motion: reduce)').matches
+ function move(el,from,to,delay,duration=380){
+ if(!reduced)motion9.push(el.animate([from,to],{delay,duration,easing:'ease-out',fill:'backwards'}))
+ }
+ if(tab===1){
+ const lesson=$('.lead').parentElement,old=lesson.querySelector('.flow9')
+ const flow=old||document.createElement('div')
+ flow.className='flow9';flow.replaceChildren()
+ if(!old)lesson.querySelector('.lead').after(flow)
+ for(let [n,v] of mathFlow().entries()){
+ const chip=document.createElement('span');chip.textContent=v;flow.append(chip)
+ move(chip,{opacity:0,transform:'translateX(-9px)'},{opacity:1,transform:'none'},n*540,420)
+ }
+ return
+ }
+ const svg=$('#explore svg')
+ if(!svg||reduced)return
+ const all=[...svg.querySelectorAll('line,rect,circle,path,polygon,polyline,text')].filter(el=>!el.closest('defs'))
+ const nodes=all.filter(el=>el.localName!=='text'),texts=all.filter(el=>el.localName==='text')
+ const i=k-84,grid=[16,24,25,26,32,48,49,54,56,61,65].includes(i)||[31,44,52,58,77].includes(k)
+ const slices=[29,40,41,42,52,53,64].includes(i)||[53,54,75,76].includes(k)
+ let step=Math.max(1,Math.ceil(nodes.length/70))
+ for(let [n,el] of nodes.entries()){
+ const type=el.localName,delay=760*n/Math.max(1,nodes.length)
+ if(step>1&&type==='line'&&n%step)continue
+ if(type==='circle'||type==='rect'||type==='polygon'){
+ el.style.transformBox='fill-box'
+ el.style.transformOrigin=type==='rect'?(slices?'left center':'center bottom'):'center'
+ let start=type==='rect'?(slices?'scaleX(.02)':'scaleY(.03)'):'scale(.15)'
+ let at=delay
+ if(grid)at=Math.min(800,Math.max(0,Number(el.getAttribute(type==='rect'?'y':'cy'))*3))
+ if([4,7].includes(i)&&type==='circle'){let right=el.getAttribute('fill')==='#007467';start='translateX('+(right?22:-22)+'px)';at=right?480:70}
+ if([2,5].includes(i)&&type==='circle')at=0
+ if([0,1,3,6,9,10,18,23].includes(i))at=delay
+ if([45,46,59].includes(k)&&type==='rect')at=0
+ move(el,{opacity:.05,transform:start},{opacity:1,transform:'none'},at)
+ }else if(el.hasAttribute('stroke-dasharray')&&el.getAttribute('stroke-dasharray')){
+ move(el,{opacity:0},{opacity:1},delay)
+ }else if(el.getAttribute('stroke')&&el.getAttribute('stroke')!=='none'){
+ el.setAttribute('pathLength','1')
+ move(el,{strokeDasharray:'1 1',strokeDashoffset:'1'},{strokeDasharray:'1 1',strokeDashoffset:'0'},type==='polyline'?390:delay,type==='polyline'?850:340)
+ }
+ }
+ for(let t of texts)move(t,{opacity:0},{opacity:1},Number(t.getAttribute('y'))>230?980:640,290)
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){end9();stop9();save()}})
+window.addEventListener('pagehide',()=>{end9();save()})
+
 function draw(){
 let el=$('#practice'),start=page*size,total=Math.ceil(set.length/size),count=Object.keys(marks).length,miss=set.filter((q,j)=>marks[j]===false)
-el.innerHTML='<div class=row><b>'+T('Page|페이지|Página|页')+' '+(page+1)+' / '+total+' · '+T('Graded|채점 완료|Corregidos|已批改')+' '+count+' / '+set.length+'</b><button id=reset>'+T('New set|새 세트|Nueva serie|新题组')+'</button></div><progress value="'+count+'" max="'+set.length+'"></progress><small>'+(k>=84?T(kids8[k-84][1]):k>=8?T(intro)+'　'+(valid7(k)?order:pos)+'<div class=math>'+units[k-8].q+'</div>':T(['Solve for x|x 구하기|Halla x|求 x','Choose the sign and enter the boundary|부등호 선택 후 경계값 입력|Elige signo e indica límite|选符号并填边界值','Slope m|기울기 m|Pendiente m|斜率 m','Function value|함숫값|Valor|函数值','Solve for x|x 구하기|Halla x|求 x','Exponent n|지수 n|Exponente n|指数 n','Coefficient of x|x의 계수|Coeficiente de x|一次项系数','Larger root|더 큰 근|Raíz mayor|较大的根'][k]))+'</small><div class=grid></div>'
+renderLesson(el, '<div class=row><b>'+T('Page|페이지|Página|页')+' '+(page+1)+' / '+total+' · '+T('Graded|채점 완료|Corregidos|已批改')+' '+count+' / '+set.length+'</b><button id=reset>'+T('New set|새 세트|Nueva serie|新题组')+'</button></div><progress value="'+count+'" max="'+set.length+'"></progress><small>'+(k>=84?T(kids8[k-84][1]):k>=8?T(intro)+'　'+(valid7(k)?order:pos)+'<div class=math>'+units[k-8].q+'</div>':T(['Solve for x|x 구하기|Halla x|求 x','Choose the sign and enter the boundary|부등호 선택 후 경계값 입력|Elige signo e indica límite|选符号并填边界值','Slope m|기울기 m|Pendiente m|斜率 m','Function value|함숫값|Valor|函数值','Solve for x|x 구하기|Halla x|求 x','Exponent n|지수 n|Exponente n|指数 n','Coefficient of x|x의 계수|Coeficiente de x|一次项系数','Larger root|더 큰 근|Raíz mayor|较大的根'][k]))+'</small><div class=grid></div>')
 set.slice(start,start+size).forEach(([q,x,s,v],idx)=>{let j=start+idx,a=answers[j]||[],cell=document.createElement('div'),done=j in marks
-cell.className='cell';cell.innerHTML='<i>'+String(j+1).padStart(2,'0')+'</i><div class=math>'+q+'</div>'+(v?'<select aria-label="x '+(j+1)+'"><option value="<">x &lt;</option><option value=">">x &gt;</option></select>':'')+'<input aria-label="'+(j+1)+'" maxlength=12 autocomplete=off>'+(done?marks[j]?'<b style="color:green">✓</b>':'<small style="color:#a33">✗ '+s+'</small>':'')
-let input=cell.querySelector('input'),sel=cell.querySelector('select');input.value=a[0]??'';input.disabled=done;if(sel){sel.value=a[1]||'<';sel.disabled=done}
-cell.oninput=()=>{answers[j]=[input.value,sel?.value];save()};cell.onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();let all=[...el.querySelectorAll('input')];all.slice(idx+1).find(t=>!t.disabled)?.focus()}}
-$('.grid').append(cell)})
-el.insertAdjacentHTML('beforeend','<div class=row><button id=prev '+(!page?'disabled':'')+'>‹ '+T('Back|이전|Anterior|上一页')+'</button><button class=primary id=grade>'+T('Check page|이 쪽 채점|Corregir página|批改本页')+'</button><button id=next '+(page+1===total?'disabled':'')+'>'+T('Next|다음|Siguiente|下一页')+' ›</button></div><div class=choices>'+Array.from({length:total},(_,j)=>'<button data-page="'+j+'" class="'+(page==j?'on':'')+'">'+(j+1)+'</button>').join('')+'</div>'+(count===set.length?'<hr><h2>'+T('Correct|정답|Aciertos|正确')+' '+(count-miss.length)+' / '+count+'</h2><button id="'+(miss.length?'review':'start')+'">'+(miss.length?T('Retry mistakes|오답 다시 풀기|Revisar errores|重练错题'):T('Again|다시 풀기|Repetir|再练'))+'</button>':''))}
+cell.className='cell';renderLesson(cell, '<i>'+String(j+1).padStart(2,'0')+'</i><div class=math>'+worksheetPrompt(k,q)+'</div>'+(v?'<select aria-label="x '+(j+1)+'"><option value="<">x &lt;</option><option value=">">x &gt;</option></select>':'')+'<input aria-label="'+(j+1)+'" maxlength=12 autocomplete=off>'+(done?marks[j]?'<b style="color:green">✓</b>':'<small style="color:#a33">✗ '+s+'</small>':''))
+let input=cell.querySelector('input'),sel=cell.querySelector('select');const prompt=cell.querySelector('.math')
+prompt.id='worksheet-question-'+j
+input.setAttribute('aria-label',T('Answer|답|Respuesta|答案')+' '+(j+1))
+input.setAttribute('aria-describedby',prompt.id)
+if(sel)sel.setAttribute('aria-describedby',prompt.id)
+input.value=a[0]??'';input.disabled=done;if(sel){sel.value=a[1]||'<';sel.disabled=done}
+cell.oninput=()=>{answers[j]=[input.value,sel?.value];save()};cell.onkeydown=e=>{if(e.key=='Enter'&&e.target===input){e.preventDefault();let all=[...el.querySelectorAll('input')];all.slice(idx+1).find(t=>!t.disabled)?.focus()}}
+addHelp(cell,j,input);$('.grid').append(cell)})
+renderLesson(el, '<div class=row><button id=prev '+(!page?'disabled':'')+'>‹ '+T('Back|이전|Anterior|上一页')+'</button><button class=primary id=grade>'+T('Check page|이 쪽 채점|Corregir página|批改本页')+'</button><button id=next '+(page+1===total?'disabled':'')+'>'+T('Next|다음|Siguiente|下一页')+' ›</button></div><div class=choices>'+Array.from({length:total},(_,j)=>'<button data-page="'+j+'" class="'+(page==j?'on':'')+'">'+(j+1)+'</button>').join('')+'</div>'+(count===set.length?'<hr><h2>'+T('Correct|정답|Aciertos|正确')+' '+(count-miss.length)+' / '+count+'</h2><button id="'+(miss.length?'review':'start')+'">'+(miss.length?T('Retry mistakes|오답 다시 풀기|Revisar errores|重练错题'):T('Again|다시 풀기|Repetir|再练'))+'</button>':''), 'beforeend')}
 $('#lang').onchange=e=>{L=e.target.selectedIndex;render()}
 document.onclick=e=>{
 let btn=e.target.closest('button');if(!btn)return
 let z=btn.dataset,id=btn.id;if(id==='paper8')return paper8()
 if(btn.closest('.menu6,#explore,#quiz6,.tail6'))return
 if(id=='skip')return $('#practice').scrollIntoView();if(id=='dash')return user?panel():login()
-if(id=='close'||id=='resume')return dlg.close()
+if(id=='math-close'||id=='resume')return dlg.close()
 if(id=='out'){dlg.close();return loadProfile('')}
 if(z.k!=null){visit(+z.k);$('#lesson-content').focus({preventScroll:true});return}
 if(id=='reset'){if(set.length&&Object.keys(marks).length<set.length&&!confirm(T('Discard this sheet?|이 학습지를 지울까요?|¿Descartar hoja?|放弃本组？')))return
@@ -1093,11 +1344,12 @@ else if(z.d)d=+z.d
 else if(z.n)n=+z.n
 else if(z.size)size=+z.size
 else if(id=='start'||id=='review'){if(id=='review')code8=0,set=set.filter((q,j)=>marks[j]===false);else{code8=fresh8();set=pack8(k,d,n,code8)}answers={};marks={};page=0}
-else if(id=='grade'){let first
+else if(id=='grade'){end9();let first
 for(let j=page*size;j<Math.min(set.length,(page+1)*size);j++){if(j in marks)continue
 let [val='',op]=answers[j]||[],v=val.trim().replace('−','-')
 if(!/^[+-]?[0-9]+$/.test(v)){first??=j;continue}
-marks[j]=+v===set[j][1]&&(!set[j][3]||op===set[j][3]);events.push([Date.now(),marks[j],k])}
+marks[j]=+v===set[j][1]&&(!set[j][3]||op===set[j][3]);let r=record9(set[j]);r.tries++;r.review=!marks[j]||r.depth>0
+events.push([Date.now(),marks[j],k,{hintLevel:r.depth,attempt:r.tries,activeMs:r.ms,independent:!!marks[j]&&!r.depth&&r.tries===1,review:r.review,level:d,series:code8,index:j}])}
 render();if(first!=null){let inp=$('.grid').querySelectorAll('input')[first%size];inp.setCustomValidity(T('Enter an integer|정수를 입력하세요|Escribe un entero|请输入整数'));inp.reportValidity();inp.oninput=()=>inp.setCustomValidity('')}return}
 else if(z.page!=null)page=+z.page
 else if(id=='next')page++
@@ -1111,3 +1363,8 @@ window.addEventListener('hashchange',()=>{
 })
 loadProfile('',linkedLesson())
 if(!location.hash)history.replaceState(null,'','#lesson-'+k)
+
+$('#progress-export').onclick=()=>exportProgress('math',{
+  unit:k+1, graded:set.filter((_,i)=>typeof marks[i]==='boolean').length,
+  correct:set.filter((_,i)=>marks[i]===true).length
+})

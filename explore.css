@@ -1,0 +1,103 @@
+#subject,#count,#notice { color:var(--accent) }
+#goal,#privacy { color:var(--muted) }
+#scene { font-size:18px }
+#model { padding:clamp(14px,2vw,24px);border:1px solid var(--line);border-radius:var(--radius);background:var(--tint) }
+#model:empty,#prompt:empty { display:none }
+#journal h2 { font-size:20px;margin:0 }
+.tools,.share { display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px }
+.share { display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:6px }
+.share button,.beats button { min-width:44px }
+.share i { display:block;height:9px;border-radius:4px;background:var(--accent);max-width:100% }
+#model output { font-variant-numeric:tabular-nums;font-weight:bold }
+.inquiry textarea { width:100%;display:block;min-height:84px;resize:vertical;border-radius:8px;border:1px solid #9a9bae;font:inherit;margin:6px 0 12px;padding:10px }
+.inquiry label { display:block;font-weight:600;margin-top:16px }
+.inquiry summary { color:var(--accent);cursor:pointer }
+#notice { margin-bottom:0 }
+#model svg { width:100% }
+.beats { display:flex;gap:10px;margin:14px 0;flex-wrap:wrap }
+.beats button { flex:1;font-size:22px }
+.beats .pulse { outline:3px solid var(--accent) }
+.print-copy { display:none;white-space:pre-wrap }
+
+@media print {
+
+  .inquiry button,.site-header,.inquiry textarea,#privacy,#notice,#offline-tools {display:none}
+  .print-copy {display:block;min-height:56px;border-bottom:1px solid}
+  .inquiry label,.print-copy,#model {break-inside:avoid}
+  .share {display:flex}
+}
+
+.inquiry .pane6 { overflow-wrap:anywhere }
+.inquiry #goal { margin-top:0 }
+.inquiry #scene,.inquiry textarea,.inquiry #questions label { font-size:var(--reading-size) }
+.inquiry #journal,.inquiry #review-panel { margin-top:22px }
+.inquiry #prompt { font-weight:650 }
+.inquiry #comparison p { white-space:pre-wrap }
+.inquiry #large { margin-inline-start:auto }
+.inquiry #model meter { width:60%;height:1.3rem }
+.inquiry #model details { margin-top:1em }
+.explore-page .course-bar-inner { flex-wrap:wrap }
+.explore-page .private label,.explore-page .private input { max-width:100%;min-width:0 }
+.explore-page .private input { width:100% }
+.explore-page #lessons { position:relative }
+@media print {
+  .explore-page .study-layout { display:block }
+  .explore-page .study-sidebar,.explore-page .course-bar,.inquiry .menu6,.inquiry .tail6,.inquiry #comparison { display:none }
+  .inquiry #journal,.inquiry #review-panel { display:block !important }
+  .inquiry .pane6 { border:0;padding:0 }
+}
+#objectives { display:grid;grid-template-columns:fit-content(30%) 1fr;gap:.55em 1.15em;margin:0 0 1.1em;padding:0 0 1em;border-bottom:1px solid var(--line) }
+#objectives dt { font-weight:700;color:var(--accent);word-break:keep-all }
+#objectives dd { margin:0 }
+#objectives #goal { color:var(--ink);font-weight:650 }
+#depth:not(:empty),#checks fieldset { background:var(--tint);padding:1em;border-radius:12px;line-height:1.8 }
+#depth p { margin:.3em 0 }
+#checks fieldset { min-width:0;border:1px solid var(--line);margin:1.5em 0 }
+#checks legend { font-weight:700;max-width:100%;padding:0 .3em }
+#checks button { margin:4px;max-width:100%;overflow-wrap:anywhere;font-size:1em }
+#checks button[aria-pressed=true] { background:var(--accent);color:white }
+#checks output { display:block;margin-top:.65em }
+#checks output:empty,#explanation:empty { display:none }
+@media(max-width:600px){ #objectives { grid-template-columns:1fr;gap:.2em } #objectives dd { margin-bottom:.6em } }
+@media print{ #checks button { display:inline-block } #journal { break-before:auto } }
+
+#reading-open {margin:0 0 1.1rem;white-space:normal;height:auto;text-align:left;line-height:1.6;padding:.7em 1em;color:var(--accent)}
+#reading-book {padding:0;width:min(46rem,96vw);max-width:96vw;max-height:92dvh;border:none;border-radius:16px;background:#fffdf8;color:#242941;overscroll-behavior:contain}
+#reading-book::backdrop {background:#14142a96}
+#reading-book nav {display:flex;flex-wrap:wrap;gap:3px;align-items:center;justify-content:space-between;padding:8px;position:sticky;top:0;background:#f2eff9}
+#reading-book button {padding:7px;min-height:42px;font-size:14px}
+#reading-book section {padding:clamp(16px,5vw,52px);font-size:18px;line-height:1.85;overflow-wrap:anywhere}
+#reading-book header,#reading-book footer {font-size:.78em;font-weight:bold;color:#65519a;white-space:pre-wrap}
+#reading-book h2 {font-size:1.45em;line-height:1.4;margin:.65em 0}
+#reading-book p {margin:0 0 .85em;font-size:inherit;line-height:inherit}
+#reading-book footer {text-align:right}
+#reading-book aside a {display:block;font-size:.75em;color:#514082;text-decoration:underline}
+@media print {
+  #reading-open,body:has(#reading-book[open]) > :not(#reading-book),#reading-book nav {display:none!important}
+  #reading-book[open] {display:block!important;position:static!important;overflow:visible;max-height:none;max-width:none;height:auto;width:100%;margin:0;border-radius:0;background:white}
+  #reading-book::backdrop {display:none}
+  #reading-book section,#reading-book section[hidden] {display:block!important;padding:0;break-after:page;font-size:var(--page-type,11pt);line-height:1.64}
+  #reading-book section:last-of-type {break-after:auto}
+  #reading-book header {border-bottom:1px solid #c7c3da;padding-bottom:.55em}
+  #reading-book footer {border-top:1px solid #c7c3da;padding-top:.5em;margin-top:1.2em}
+}
+#reading-book.measure-book section {display:block!important;width:121mm;box-sizing:border-box;padding:0;font-size:var(--page-type,11pt);line-height:1.64}
+#reading-book.measure-book header {border-bottom:1px solid #c7c3da;padding-bottom:.55em}
+#reading-book.measure-book footer {border-top:1px solid #c7c3da;padding-top:.5em;margin-top:1.2em}
+
+/* Philosophy: sources, concept map, private journal and self-assessment. */
+.phil-tools { margin-block:.85rem; overflow-wrap:anywhere }
+.phil-tools details {border:1px solid var(--line);border-radius:var(--radius);padding:.85em 1em;margin:.6rem 0}
+.phil-tools summary {font-weight:650}
+.phil-tools h3 {font-size:1.02em;margin:1em 0 .45em}
+.phil-tools blockquote {font:1.16em/1.6 Georgia,serif; margin:.8em 0;padding:.7em 1em;border-inline-start:4px solid var(--accent);background:var(--tint)}
+.phil-tools button,.phil-tools select {white-space:normal;height:auto;max-width:100%;min-height:42px;text-align:start;line-height:1.4;padding:.6em .8em}
+#phil-quick,.phil-levels {display:flex;flex-wrap:wrap;gap:.5rem}
+.phil-tools button[aria-current=true],.phil-levels small {background:var(--tint);color:var(--accent)}
+.phil-flow,.phil-skill {display:flex;align-items:center;gap:.5em;flex-wrap:wrap;margin-block:.7em}
+.phil-flow span {background:var(--tint);padding:.65em;border-radius:10px;flex:1 1 8em}
+.phil-flow span:not(:last-child)::after {content:' →';color:var(--accent)}
+.phil-skill label {flex:1 1 16em;margin:0}
+.phil-levels small {font-size:.8em;padding:.2em .5em;border-radius:5px}
+#phil-growth small {display:block;margin:.3em 0 .7em}
+@media print {#phil-quick{display:none}.phil-tools details:not([open]){display:none}}

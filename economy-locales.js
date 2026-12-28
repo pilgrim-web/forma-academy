@@ -4,13 +4,36 @@ const economyTranslations = [
     title: '희소성과 생존|Escasez y supervivencia|稀缺与生存',
     case: '메소포타미아의 곡물 장부|Registros de grano de Mesopotamia|美索不达米亚的谷物账册',
     question: '흉년에는 곡물을 누구에게 우선 배분해야 할까요?|¿Quién debería recibir el grano si la cosecha no alcanza?|歉收时，应优先把谷物分给谁？',
-    reading: '메소포타미아 점토판의 표시는 보리와 에머밀의 반입·배분 기록으로 해석됩니다. 장부에 수량이 있어도 누가 충분히 먹었는지는 알 수 없습니다. 곡물을 당장 먹거나 씨앗으로 남기거나 비축해야 할 때 기회비용은 선택 때문에 포기한 최선의 대안의 가치입니다.|Las marcas de una tablilla mesopotámica se interpretan como registros de entregas y reparto de cebada y trigo emmer. Las cantidades no revelan quién comió lo suficiente. Si se decide consumir, sembrar o almacenar grano, el costo de oportunidad es el valor de la mejor alternativa sacrificada.|美索不达米亚泥板上的记号被解释为大麦和二粒小麦的交付及分配记录。账上有数量，仍无法判断谁吃得够。谷物可以用来食用、播种或储备；一种选择的机会成本是所放弃的最佳替代用途的价值。',
-    lab: '곡물 120자루를 식량 65, 종자 25, 비축 30으로 나눕니다. 누수로 15자루를 잃었습니다. 식량과 종자 배정을 유지하면 비축량은 얼마인가요? 기회비용도 하나 설명하세요.|Se reparten 120 sacos: 65 para alimento, 25 para semilla y 30 de reserva. Una filtración destruye 15. Si no cambia el reparto de alimento y semilla, ¿qué reserva queda? Indica un costo de oportunidad.|120 袋谷物分为口粮 65 袋、种子 25 袋和储备 30 袋。漏水损失 15 袋。口粮和种子不变时，储备还剩多少？说明一个机会成本。',
-    solution: '비축량은 15자루입니다. 현재의 식량과 종자를 지키는 대신 다음 부족에 대비할 곡물 15자루를 포기합니다.|Quedan 15 sacos de reserva. Mantener el alimento y la semilla actuales sacrifica 15 sacos de protección frente a una escasez posterior.|储备剩 15 袋。保持现有口粮和种子，要放弃 15 袋用于应对未来短缺的谷物。',
+    reading: '기원전 약 3100~2900년 메소포타미아 점토판에는 보리와 에머밀을 나타내는 것으로 보이는 기호가 남아 있습니다. 메트로폴리탄 미술관은 곡물의 반입과 배분을 기록했을 가능성이 높다고 해석합니다. 초기 기록에는 동사가 없어 그 뜻을 단정하기 어렵고, 장부만으로 어느 가구에 식량이 충분했는지 알 수 없습니다.|Las marcas de una tablilla mesopotámica se interpretan como registros de entregas y reparto de cebada y trigo emmer. Las cantidades no revelan quién comió lo suficiente. Si se decide consumir, sembrar o almacenar grano, el costo de oportunidad es el valor de la mejor alternativa sacrificada.|美索不达米亚泥板上的记号被解释为大麦和二粒小麦的交付及分配记录。账上有数量，仍无法判断谁吃得够。谷物可以用来食用、播种或储备；一种选择的机会成本是所放弃的最佳替代用途的价值。',
+    lab: '곡물 120자루 가운데 식량에 65자루, 종자에 25자루, 비축에 30자루를 배정합니다. 누수로 15자루를 잃었습니다. 식량과 종자 배정량을 유지하면 비축량은 얼마인가요? 식량에서 한 자루를 비축으로 옮기는 것이 유일한 대안이라면, 식량 배정량을 유지할 때 어떤 편익을 포기하나요?|Se reparten 120 sacos: 65 para alimento, 25 para semilla y 30 de reserva. Una filtración destruye 15. Si no cambia el reparto de alimento y semilla, ¿qué reserva queda? Indica un costo de oportunidad.|120 袋谷物分为口粮 65 袋、种子 25 袋和储备 30 袋。漏水损失 15 袋。口粮和种子不变时，储备还剩多少？说明一个机会成本。',
+    solution: '비축량은 15자루입니다(120 − 15 − 65 − 25). 식량 배정량을 유지하면 곡물 한 자루를 더 비축해 미래의 식량 부족 위험을 줄일 기회를 포기합니다.|Quedan 15 sacos de reserva. Mantener el alimento y la semilla actuales sacrifica 15 sacos de protección frente a una escasez posterior.|储备剩 15 袋。保持现有口粮和种子，要放弃 15 袋用于应对未来短缺的谷物。',
     quiz: '곡물 한 자루를 더 비축할 때 기회비용은 무엇인가요?|¿Cuál es el costo de guardar otro saco?|再储备一袋粮食的机会成本是什么？',
     choices: ['이미 비축한 자루의 수|El número de sacos ya almacenados|已经储备的袋数','가능한 모든 용도의 합|La suma de todos los usos posibles|所有可能用途的总和','포기한 최선의 대안의 가치|El valor de la mejor alternativa sacrificada|放弃的最佳替代用途的价值'],
     write: '점토판만으로 곡물이 공평하게 배분됐다고 판단할 수 있나요? 기록의 한 가지 세부 사항과 추가로 찾을 자료를 적으세요.|¿Basta la tablilla para juzgar si el reparto fue justo? Cita un detalle y señala qué otro registro buscarías.|仅凭泥板能否判断分配是否公平？引述一个细节，再说明还需要查找哪种记录。',
-    data: ['미국의 곡물용 옥수수 단수|Rendimiento del maíz para grano en EE. UU.|美国籽粒玉米单产','수확 에이커당 부셸|Bushels por acre cosechado|每收获英亩的蒲式耳数','2023→2024년 단수는 177.3→179.3, 총생산은 153.41억→148.67억 부셸입니다. 각각의 변화율이 왜 반대인지 설명하세요.|Entre 2023 y 2024 el rendimiento pasó de 177,3 a 179,3 y la producción de 15.341 a 14.867 millones de bushels. Calcula ambos cambios y explica sus sentidos opuestos.|2023 至 2024 年，单产由 177.3 升至 179.3，总产量由 153.41 亿降至 148.67 亿蒲式耳。计算两个变化率并解释其方向为何不同。','단수 약 +1.1%, 생산량 약 −3.1%입니다. 수확 면적 감소가 단수 상승을 상쇄했습니다. 이 현대 자료로 고대 수확량을 추정할 수는 없습니다.|Rendimiento ≈ +1,1 % y producción ≈ −3,1 %. Cayó la superficie cosechada. La comparación moderna no estima las cosechas antiguas.|单产约 +1.1%，总产量约 −3.1%。收获面积减少抵消了单产上升。这组现代数据不能用来估计古代产量。']
+    data: ['미국의 곡물용 옥수수 단수|Rendimiento del maíz para grano en EE. UU.|美国籽粒玉米单产','수확 면적 1에이커당 부셸|Bushels por acre cosechado|每收获英亩的蒲式耳数','2023년에서 2024년 사이의 수확 면적, 단위면적당 수확량(단수), 총생산량 변화율을 각각 계산하세요. 수확 면적과 단수 열을 근거로, 단수가 올랐는데도 총생산량이 줄어든 이유를 설명하세요.|Entre 2023 y 2024 el rendimiento pasó de 177,3 a 179,3 y la producción de 15.341 a 14.867 millones de bushels. Calcula ambos cambios y explica sus sentidos opuestos.|2023 至 2024 年，单产由 177.3 升至 179.3，总产量由 153.41 亿降至 148.67 亿蒲式耳。计算两个变化率并解释其方向为何不同。','각 변화량을 2023년 값으로 나누고 100을 곱합니다. 수확 면적은 −4.2%, 단수는 +1.1%, 총생산량은 −3.1%입니다. 예를 들어 수확 면적은 (82,896 − 86,506) ÷ 86,506 × 100 ≈ −4.2%입니다. 총생산량 ≈ 단수 × 수확 면적입니다. 수확 면적 감소의 영향이 단수 증가의 영향보다 컸습니다.|Rendimiento ≈ +1,1 % y producción ≈ −3,1 %. Cayó la superficie cosechada. La comparación moderna no estima las cosechas antiguas.|单产约 +1.1%，总产量约 −3.1%。收获面积减少抵消了单产上升。这组现代数据不能用来估计古代产量。'],
+    korean: {
+      sourceWorkshop: {
+        intro: '출처 [1]의 메트로폴리탄 미술관 소장품 기록을 열고, 점토판 사진과 설명을 살펴보세요. 각 질문에 한 문장씩 답하세요.',
+        prompts: [
+          '관찰: 점토판 표면에서 직접 볼 수 있는 특징을 하나 적으세요.',
+          '해석: 미술관은 무엇을 기록했을 가능성이 높다고 보나요? 왜 단정할 수 없나요?',
+          '추가 증거: 어느 가구가 곡물을 충분히 받았는지 판단하려면 어떤 기록이 필요할까요? 그 기록에 어떤 정보가 있어야 하는지 설명하세요.'
+        ],
+        answer: '사진에는 기호와 둥글게 눌린 자국이 보입니다. 미술관은 곡물의 반입과 배분을 기록했을 가능성이 높다고 보지만, 초기 기록에는 동사가 없어 단정하기 어렵습니다. 가구별 배분 명부에 받은 양과 함께 가구원 수나 필요한 양을 판단할 정보가 있다면 충분했는지 살펴볼 수 있습니다.'
+      },
+      dataContext: '미국 농무부가 집계한 현대 미국의 곡물용 옥수수 자료입니다. 재배한 면적과 실제 수확한 면적은 다를 수 있습니다. 이 자료로 고대 농경지의 수확량을 추정할 수는 없습니다.',
+      economics: '희소성이란 자원이 여러 용도의 필요를 모두 충족하기에 부족한 상태입니다. 기회비용은 선택 때문에 포기한 최선의 대안의 가치입니다. 한계비용은 한 단위를 더 선택할 때 추가로 드는 비용입니다. 전체 곡물과 종자 배정량이 일정하다면 곡물 한 자루를 더 비축할 때의 한계비용은 가구가 당장 먹을 수 있었던 곡물 한 자루의 가치입니다. 한계분석에서는 이 비용과 미래의 식량 부족 위험을 줄이는 편익을 비교합니다.',
+      goals: [
+        '희소성, 기회비용, 한계비용을 정의할 수 있다.',
+        '행정 기록에 남은 정보와 가구의 관점에서 알 수 있는 정보를 구별할 수 있다.'
+      ],
+      marginalCheck: {
+        prompt: '누수 이후 비축량을 15자루에서 16자루로 늘리려 합니다. 종자 배정량과 남은 곡물의 총량을 그대로 두면, 비축량을 한 자루 늘리는 데 드는 한계비용은 무엇인가요?',
+        answer: '가구가 받는 식량이 65자루에서 64자루로 줄어듭니다. 한계비용은 가구가 지금 포기하는 식량 한 자루의 가치입니다.'
+      },
+      activity: '종이 토큰 40개를 곡물로 보고 식량에 20개, 종자에 10개, 비축에 10개를 배정합니다. 토큰 6개를 뺍니다. 한 모둠은 남은 34개를 자유롭게 배분합니다. 다른 모둠은 식량에 정확히 20개, 종자에 10개를 배정하고 나머지를 비축합니다. 두 배분 결과를 비교하고 어떤 용도에서 손실을 부담했는지 설명하세요.',
+      activityKey: '식량과 종자 배정량을 고정하면 비축량은 4개입니다(40 − 6 − 20 − 10). 자유롭게 배분한 모둠은 예를 들어 식량 18개, 종자 10개, 비축 6개로 나눌 수 있습니다. 처음 계획과 비교하면 식량은 2개, 비축은 4개 줄어듭니다.'
+    }
   },
   {
     title: '화폐, 신용과 신뢰|Dinero, crédito y confianza|货币、信用与信任',
@@ -225,3 +248,35 @@ const economyTranslations = [
     data: ['종합 프로젝트 예시: 같은 정의의 미국 실업률 비교|Ejemplo final: comparar el desempleo con la misma definición|综合项目示例：采用相同定义比较美国失业率','민간 노동력의 %, 연평균|Porcentaje de la fuerza laboral civil, promedio anual|占民用劳动力的百分比，年均值','2007→2010년과 2010→2013년의 변화를 구하세요. 서술적 주장 하나와, 인과관계 검토에 필요한 추가 자료를 적으세요.|Calcula los cambios de 2007 a 2010 y de 2010 a 2013. Escribe una afirmación descriptiva y cita una fuente adicional para investigar una causa.|计算 2007—2010 年和 2010—2013 年的变化，写一句描述性结论，并说明检验因果还需哪份资料。','5.0%p 오른 뒤 2.2%p 내렸습니다. 원인을 검토하려면 정책의 시행 시점, 비교 집단 또는 다른 설명을 검증할 자료가 필요합니다.|Sube 5,0 puntos y después baja 2,2. Para investigar causas, busca fechas de políticas, un grupo comparable o evidencia sobre explicaciones alternativas.|先升 5.0 个百分点，再降 2.2 个百分点。检验原因还需政策时间、可比组或关于其他解释的证据。']
   }
 ];
+
+// Week 1 uses the same observed quantities and classroom constraint in all editions.
+economyTranslations[0].spanish = {
+  goals:['Define escasez, costo de oportunidad y costo marginal.', 'Distingue la perspectiva de un registro administrativo de la de las familias.'],
+  economics:'Los recursos son escasos cuando no alcanzan para todos sus usos. El costo de oportunidad es el valor de la mejor alternativa descartada. El costo marginal mide lo que se sacrifica por una unidad adicional.',
+  marginalCheck:{
+    prompt:'Tras la pérdida, se propone pasar de 15 a 16 sacos de reserva sin cambiar la semilla ni el total disponible. ¿Cuál es el costo marginal?',
+    answer:'Las familias recibirían 64 sacos en vez de 65. El costo marginal es el valor que tiene para ellas ese saco de alimento al que renuncian hoy.'
+  },
+  sourceWorkshop:{
+    intro:'Examina la foto y la ficha del museo en la fuente [1]. Responde con una oración por pregunta.',
+    prompts:['¿Qué marca puedes observar directamente en la tablilla?','¿Qué cree el museo que se registró? ¿Por qué hay dudas?','¿Qué datos permitirían juzgar si cada familia recibió suficiente grano?'],
+    answer:'Se ven signos y marcas redondas. Probablemente se registraron entregas y distribuciones de grano, pero faltan verbos. Compara lo recibido por cada familia con su tamaño y sus necesidades.'
+  },
+  dataContext:'Datos modernos de EE. UU. No permiten estimar la cosecha antigua. Las comas en la tabla separan millares y el punto indica decimales.',
+  analysis:['Calcula los cambios porcentuales de superficie cosechada, rendimiento y producción entre 2023 y 2024. ¿Por qué bajó la producción si aumentó el rendimiento?', 'Divide cada cambio entre el valor de 2023 y multiplica por 100. Superficie (82896 − 86506) ÷ 86506 × 100 ≈ −4,2 %. Rendimiento +1,1 % y producción −3,1 %. En el producto superficie × rendimiento, la caída de la superficie pesa más.']
+};
+economyTranslations[0].chinese = {
+  goals:['解释稀缺性、机会成本和边际成本。','区分行政记录与家庭的视角。'],
+  economics:'当资源不能满足所有用途时，就存在稀缺性。机会成本是放弃的最佳替代方案的价值。边际成本指增加一个单位所付出的额外代价。',
+  marginalCheck:{
+    prompt:'粮食损失后，计划把储备从15袋提高到16袋。种粮和剩余总量不变，增加这一袋的边际成本是什么？',
+    answer:'家庭口粮从65袋降为64袋。边际成本是家庭今天放弃的这一袋口粮对他们的价值。'
+  },
+  sourceWorkshop:{
+    intro:'查看来源[1]的博物馆照片和说明，每题用一句话回答。',
+    prompts:['你能直接看到泥板上有什么痕迹？','博物馆推测记录了什么？为什么无法确定？','要判断每户分到的粮食是否足够，还需要哪些资料？'],
+    answer:'可以看到符号和圆形压痕。泥板可能记录粮食的收支和分配，但缺少动词，无法确定。可对照各户所得、家庭人数和实际需求。'
+  },
+  dataContext:'这是现代美国的数据，不能用来估算古代收成。',
+  analysis:['计算2023年至2024年收获面积、单产和总产量的变化率。为什么单产上升，总产量却下降？','将各项变化量除以2023年的数值再乘100。面积变化为 (82,896 − 86,506) ÷ 86,506 × 100 ≈ −4.2%，单产约 +1.1%，总产量约 −3.1%。总产量约等于面积乘单产，面积下降的影响更大。']
+};

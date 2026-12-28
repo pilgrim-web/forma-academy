@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Forma Academy · 교사용 진도 확인</title>
+<style>
+body{font:17px/1.65 system-ui;color:#1b1b2d;background:#f8f7f4;max-width:780px;margin:auto;padding:5vw}
+section{border:1px solid #dedee6;border-radius:12px;padding:20px;margin:18px 0;background:white}
+button,select,input{font:inherit;padding:8px;max-width:100%;box-sizing:border-box}
+h1,h2{line-height:1.28}strong{color:#4d3db8}
+@media print{select,input,button,header p{display:none}section{break-inside:avoid}.paper{display:block!important}}
+</style>
+<header>
+<select aria-label="Language" id="locale"><option>한국어</option><option>English</option><option>Español</option><option>中文</option></select>
+<h1></h1><p id="about"></p>
+<label for="files"></label>
+<input id="files" type="file" accept=".json" multiple>
+</header>
+<section id="guide"></section>
+<div id="items" aria-live="polite"></div>
+<button id="print"></button>
+<script>
+const id=s=>document.getElementById(s);
+const t=s=>s.split('|')[id('locale').selectedIndex];
+const titles={math:'수학|Math|Matemáticas|数学',physics:'물리|Physics|Física|物理',economy:'돈과 경제|Money & Economics|Dinero y economía|货币与经济',philosophy:'철학|Philosophy|Filosofía|哲学',music:'음악|Music|Música|音乐',communication:'소통의 기술|Art of Communication|Arte de la comunicación|沟通的艺术',biology:'생물학|Biology|Biología|生物学'};
+const states={open:'미작성|Open|Sin respuesta|未作答',attempted:'작성|Attempted|Con respuesta|已作答',revised:'수정|Revised|Revisada|已修改'};
+const metrics={
+ math:[
+  ['unit',156,'단원 번호|Unit number|Número de unidad|单元编号'],
+  ['graded',10000,'현재 학습지 채점 수|Graded on this sheet|Ejercicios corregidos en esta hoja|本页已批改'],
+  ['correct',10000,'그중 정답|Correct|Aciertos|答对']
+ ],
+ physics:[
+  ['unit',38,'단원 번호|Unit number|Número de unidad|单元编号'],
+  ['completed',38,'완료한 단원|Units completed|Unidades terminadas|已完成单元'],
+  ['passed',10000,'현재 연습에서 해결한 문항|Solved this round|Resueltos en esta ronda|本轮已解决'],
+  ['questions',10000,'현재 연습 문항 수|Questions this round|Preguntas de esta ronda|本轮题数']
+ ],
+ economy:[
+  ['week',18,'현재 주차|Current week|Semana actual|当前周次'],
+  ['drafts',18,'작성 중인 주차 수|Weeks with writing|Semanas con borrador|有草稿的周数'],
+  ['checks',18,'이번 접속에서 확인한 주차 수|Weeks checked this session|Semanas revisadas en esta sesión|本次已自测的周数']
+ ]
+};
+const records=[];
+function add(parent,tag,text){
+ const node=document.createElement(tag);node.textContent=text;parent.append(node);return node;
+}
+function render(){
+ document.documentElement.lang=['ko','en','es','zh-Hans'][id('locale').selectedIndex];
+ document.querySelector('h1').textContent=t('탐구 진도 확인|Inquiry progress|Avance de las actividades|探究进度');
+ id('about').textContent=t('작성 여부는 숙련도가 아닙니다. 신규 요약의 메모는 이 브라우저에서 같은 파일을 다시 열면 표시됩니다. 구형 요약 메모는 인쇄하세요. 실명은 쓰지 마세요.|Writing is not mastery. Reopen the same new report here to see local notes. Print notes on older reports. Avoid real names.|Escribir no demuestra dominio. Abre el mismo informe nuevo aquí para ver notas locales. Imprime las notas de informes anteriores. Evita nombres reales.|作答不代表掌握。在此重新打开同一新版摘要可查看本地备注。旧版备注请打印。请勿填写真名。');
+ document.querySelector('label').textContent=t('요약 가져오기|Import summaries|Importar resúmenes|导入摘要');
+ id('print').textContent=t('인쇄|Print|Imprimir|打印');
+ const guide=id('guide');guide.replaceChildren();
+ add(guide,'strong',t('철학 · 5학년 · 공평한 분배|Philosophy · Grade 5 · Fair shares|Filosofía · 5.º grado · Reparto justo|哲学 · 五年级 · 公平分配'));
+ add(guide,'p',t('한 가지 답으로 채점하지 마세요. 학생이 분배 기준을 설명하고, 다른 관점의 이유를 제시하고, 조건이 바뀌면 그 기준을 다시 살피는지 관찰하세요.|Do not score one distribution as correct. Listen for a rule, a reason for an alternative and a reconsideration when circumstances change.|Evita imponer un reparto correcto. Observa si explica su criterio, defiende otro punto de vista y reconsidera su regla al cambiar las condiciones.|不指定唯一分法。观察学生能否解释分配标准，说明另一种观点的理由，并在条件改变后重新考虑。'));
+ add(guide,'p',t('다시 묻기 — 새로 받은 수와 최종 합계 중 무엇을 같게 하려고 했나요? 말로 답하거나 실물로 보여 줘도 됩니다.|Ask again — Did you try to equalize the new pencils or the final totals? Accept a spoken answer or a demonstration.|Vuelve a preguntar — ¿Intentaste igualar los lápices nuevos o el total final? Acepta una explicación oral o una demostración.|追问：想让新分到的数量一样，还是最后的总数一样？允许口头回答或用实物演示。'));
+ id('items').replaceChildren();
+ records.forEach((r,i)=>{
+  const row=add(id('items'),'section','');
+  if(!r)return add(row,'p',t('읽을 수 없는 요약|Invalid summary|Resumen no válido|摘要无效')+' #'+(i+1));
+  add(row,'strong','#'+(i+1)+' · '+t(titles[r.course])+' · '+r.language);
+  if(metrics[r.course]){
+    for(const [key,,text] of metrics[r.course])add(row,'p',t(text)+' · '+r.values[key]);
+  }else if(r.units){
+    for(const u of r.units){
+      add(row,'p',t('학년|Grade|Grado|年级')+' '+(4+Math.floor((u.id-1)/12))+' · '+String(1+(u.id-1)%12).padStart(2,'0')+' · '+u.responses.map(x=>t(states[x])).join(' / ')+' · '+t('재도전|Retries|Reintentos|重试')+' '+u.retries+(u.review||u.responses.includes('open')?' · '+t('재검토|Review|Revisar|复查'):''));
+      if(u.growth){
+        const {pages,notes,skills}=u.growth;
+        const titles=t('개념,근거,논리,관점,반론,수정,글쓰기|Concept,Evidence,Logic,Perspective,Objection,Revision,Writing|Concepto,Evidencia,Lógica,Perspectiva,Objeción,Revisión,Escritura|概念,依据,逻辑,视角,反驳,修正,写作').split(',');
+        const levels=t('미점검,연습 중,도움을 받아 가능,스스로 가능|Not reviewed,Practicing,With help,Independently|Sin revisar,En práctica,Con ayuda,Por mi cuenta|未自评,练习中,需要帮助,独立完成').split(',');
+        const counts=(u.id>=37?t('열어 본 쪽|Pages opened|Páginas abiertas|打开页数')+' '+pages+'/5 · ':'')+t('노트|Notes|Notas|笔记')+' '+notes+'/5';
+        add(row,'small',counts+' · '+t('학생 자기 점검|Student self-assessment|Autoevaluación|学生自评')+' · '+skills.map((v,j)=>titles[j]+' '+levels[v+1]).join(' / '));
+      }
+    }
+  }else r.responses.forEach((s,j)=>add(row,'p',(j+1)+' · '+t(states[s])));
+  const label=add(row,'label',t('별칭과 다음 지도 내용|Alias and next step|Alias y siguiente paso|代号及下一步'));
+  const note=add(label,'input','');const key=r.reportId&&'forma-teacher-2.1-'+r.course+'-'+r.reportId;
+  try{if(key)r.note ||= localStorage.getItem(key)||'';}catch{}
+  note.value=r.note;
+  const paper=add(row,'p',r.note);
+  paper.className='paper';paper.style.display='none';
+  note.oninput=()=>{r.note=paper.textContent=note.value;try{if(key)localStorage.setItem(key,r.note)}catch{alert(t('인쇄로 보관하세요|Print to keep your note|Imprime la nota|请打印保存'))}};
+ });
+}
+id('files').onchange=async e=>{
+ const incoming=[];
+ for(const f of e.target.files){
+  try{
+   if(f.size>65536)throw Error();
+   const data=JSON.parse(await f.text());
+   const {course,language,version,responses}=data;
+   const reportId=typeof data.reportId==='string'&&/^[0-9a-f]{32}$/.test(data.reportId)?data.reportId:null;
+   if(typeof course!=='string'||!Object.hasOwn(titles,course)||version!=='2.1'||!['ko','en','es','zh-Hans'].includes(language))throw Error();
+   if(metrics[course]){
+    const values={};
+    for(const [key,max] of metrics[course]){
+      const value=data[key];
+      if(!Number.isInteger(value)||value<(key==='unit'||key==='week'?1:0)||value>max)throw Error();
+      values[key]=value;
+    }
+    if(values.correct>values.graded||values.passed>values.questions)throw Error();
+    incoming.push({reportId,course,language,values,note:''});
+    continue;
+   }
+   if(!Array.isArray(responses)||responses.length!==3||!responses.every(x=>typeof x==='string'&&Object.hasOwn(states,x)))throw Error();
+   const units=data.units;
+   if(units!==undefined&&(!Array.isArray(units)||!units.length||units.length>108||new Set(units.map(u=>u.id)).size!==units.length||!units.every(u=>
+    Number.isInteger(u.id)&&u.id>=1&&u.id<=108&&Number.isSafeInteger(u.retries)&&u.retries>=0&&typeof u.review==='boolean'&&Array.isArray(u.responses)&&u.responses.length===3&&u.responses.every(x=>typeof x==='string'&&Object.hasOwn(states,x)))))throw Error();
+   for(const {growth:g} of units||[]){
+     if(g!==undefined&&(course!=='philosophy'||!g||![g.pages,g.notes].every(n=>Number.isInteger(n)&&n>=0&&n<=5)||
+       !Array.isArray(g.skills)||g.skills.length!==7||!g.skills.every(n=>[-1,0,1,2].includes(n))))throw Error();
+   }
+   incoming.push({reportId,course,language,responses,units,note:''});
+  }catch{incoming.push(null)}
+ }
+ records.push(...incoming);
+ e.target.value='';
+ render();
+};
+id('locale').onchange=render;
+id('print').onclick=()=>window.print();
+
+render();
+</script>
+</html>

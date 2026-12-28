@@ -16,6 +16,9 @@
 .economy-page .data-table caption { text-align: start; padding: 0 0 6px; color: var(--muted); }
 .economy-page .data-table th, .economy-page .data-table td { border-top: 1px solid var(--line); padding: 5px 4px; text-align: start; }
 .economy-page .data-table td:last-child { text-align: end; font-variant-numeric: tabular-nums; }
+.economy-page .harvest-table thead th:not(:first-child),
+.economy-page .harvest-table td { text-align: end; font-variant-numeric: tabular-nums; }
+.economy-page .harvest-table td { white-space: nowrap; }
 .economy-page .chart-cell { width: 42%; }
 .economy-page .bar-track { position: relative; height: 15px; background: var(--tint); border-radius: 3px; }
 .economy-page .bar-track i { position: absolute; inset: 3px auto 3px var(--left); width: var(--width); border-radius: 2px; background: var(--accent); }

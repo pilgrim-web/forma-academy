@@ -3,12 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="희소성부터 현대 경제 정책까지, 역사와 통계로 공부하는 Forma Academy의 18주 경제 수업입니다.">
+  <meta name="description" content="희소성부터 현대 경제 정책까지, 역사와 통계로 공부하는 Forma Academy의 18주 ‘돈과 경제’ 수업입니다.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <title>경제 학습실 · Forma Academy</title>
+  <title>돈과 경제 학습실 · Forma Academy</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" data-online-only>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="study.css">
   <link rel="stylesheet" href="economy.css">
+  <script src="courses.js" defer></script>
+  <script src="purify.js" defer></script>
+  <script src="render.js" defer></script>
   <script src="study.js" defer></script>
   <script src="economy-data.js" defer></script>
   <script src="economy-locales.js" defer></script>
@@ -20,11 +24,7 @@
     <div class="shell header-inner">
       <div class="study-brand">
         <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
-        <nav class="subject-nav" aria-label="과목" data-online-only>
-          <a href="math.html" data-subject="math">수학</a>
-          <a href="physics.html" data-subject="physics">물리</a>
-          <a href="economy.html" aria-current="page" data-subject="economy">경제</a>
-        </nav>
+        <nav class="course-switch" data-online-only></nav>
       </div>
       <div class="site-nav study-actions">
         <button id="download" type="button" data-filename="Forma-Academy-Economy.html">HTML 다운로드</button>
@@ -40,7 +40,7 @@
   </header>
   <div class="course-bar">
     <div class="shell course-bar-inner">
-      <nav id="economy-levels" class="level-nav" aria-label="경제 수업 주차"></nav>
+      <nav id="economy-levels" class="level-nav" aria-label="돈과 경제 수업 주차"></nav>
       <button class="button button-quiet print-button" id="materials" type="button">자료 · PDF</button>
     </div>
   </div>
@@ -54,12 +54,13 @@
       <noscript>이 학습실을 사용하려면 JavaScript를 켜 주세요.</noscript>
     </article>
   </main>
+  <div class="shell progress-tools"><button id="progress-export" type="button">진도 요약 저장</button></div>
   <footer class="site-footer">
     <div class="shell footer-inner">
       <a class="credit-link" href="https://goodmindsociety.org/linkers/">Good Mind Society · Linkers Project</a>
       <div class="footer-links">
         <a href="support.html" data-online-only data-footer="donate">Zelle 후원</a>
-        <a href="mailto:js@goodmindsociety.com?subject=Forma%20Academy%20Economics%20Feedback" data-footer="feedback">피드백</a>
+        <a href="mailto:js@goodmindsociety.com?subject=Forma%20Academy%20Money%20%26%20Economics%20Feedback" data-footer="feedback">피드백</a>
       </div>
     </div>
   </footer>

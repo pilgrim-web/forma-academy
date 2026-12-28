@@ -452,7 +452,7 @@ function startExercise(q,assessed){
 function sidebar(){
  const list=content.filter(item=>+item[0][0]===band);
  $('#sidebar-caption').textContent=tr('solved')+' '+list.filter(item=>done.includes(item[0][1])).length+' / '+list.length;
- $('#lessons').innerHTML=list.map((item,i)=>`<button type="button" data-lesson="${item[0][1]}"${item===lesson?' class="on" aria-current="true"':''}><span>${String(i+1).padStart(2,'0')}</span>${esc(localized(item[1]))}${done.includes(item[0][1])?' ✓':''}</button>`).join('');
+ renderLesson($('#lessons'), list.map((item,i)=>`<button type="button" data-lesson="${item[0][1]}"${item===lesson?' class="on" aria-current="true"':''}><span>${String(i+1).padStart(2,'0')}</span>${esc(localized(item[1]))}${done.includes(item[0][1])?' ✓':''}</button>`).join(''));
 }
 
 function worksheetProgress(){return `${tr('exercise')} ${index+1} / ${problems.length} · ✓ ${passed.size}`;}
@@ -484,13 +484,14 @@ function panel(){
     <button id="regenerate" type="button">${tr('generate')}</button><button id="print-current" type="button">${tr('print')}</button></div>
     ${exerciseMarkup(q)}<div class="tail6"><button id="advance" type="button">${tr('next')} →</button></div>`
  ];
- $('#panel').innerHTML=`<h2 id="panel-title" class="visually-hidden">${localized(tabs[tab])}</h2>`+sections[tab]()+ (tab<4?`<div class="tail6"><button class="primary" id="next-tab" type="button">${localized(tabs[tab+1])} →</button></div>`:'');
+ renderLesson($('#panel'), `<h2 id="panel-title" class="visually-hidden">${localized(tabs[tab])}</h2>`+sections[tab]()+ (tab<4?`<div class="tail6"><button class="primary" id="next-tab" type="button">${localized(tabs[tab+1])} →</button></div>`:''));
+ if(tab===1) $('#panel .lesson .lead').after(physicsReading(lesson[0][1],localized));
  $('#next-tab')?.addEventListener('click',()=>changeTab(tab+1));
  $('#control')?.addEventListener('input',event=>{
   modelValue=Number(event.target.value);
   const {g,readout}=visual(lesson,modelValue);
   $('#setting').value=modelValue;
-  $('#model').innerHTML=g;
+  renderLesson($('#model'), g);
   $('#model-output').textContent=readout;
  });
  if(tab>=3)startExercise(q,tab===4);
@@ -501,6 +502,17 @@ function panel(){
 }
 function modelAssumption(mode){
  const notes={
+  shadow:'One source, two materials. A real screen may show a partial shadow.|광원 하나와 재료 두 종류만 비교해요. 실제 화면에는 반그림자도 생겨요.|Una fuente y dos materiales. Puede haber penumbra en una pantalla real.|只比较一个光源和两种材料，实际还可能有半影。',
+  balance:'Only horizontal forces on one object are shown. Zero net force allows steady motion.|물체 하나에 작용하는 수평 힘만 그렸어요. 알짜힘이 0이어도 일정한 속도로 움직일 수 있어요.|Solo fuerzas horizontales sobre un cuerpo. Una fuerza neta nula permite velocidad constante.|只画同一物体的水平力。合力为零也可保持匀速直线运动。',
+  collision:'These arrows act on different objects. Equal force need not mean equal acceleration.|화살표는 서로 다른 물체에 작용해요. 힘의 크기가 같아도 질량이 다르면 가속도 크기가 달라요.|Las fuerzas actúan en cuerpos distintos. Con masas distintas cambia la aceleración.|两力作用于不同物体，质量不同则加速度大小不同。',
+  magnet:'Compare facing poles at a fixed gap. Arrows show direction only.|간격을 고정하고 마주 보는 극을 비교해요. 화살표는 방향만 알려 줘요.|Compara polos a distancia fija. Las flechas solo indican dirección.|间距固定，箭头只表示方向。',
+  coil:'One fixed coil. Switching current shows the field change, not a calibrated strength.|같은 코일에서 전류를 켜고 꺼요. 자기장의 변화만 보이며 실제 세기를 재지는 않아요.|Una bobina fija. Se muestra el cambio del campo sin medir su intensidad.|线圈固定，只显示磁场变化，未测量强度。',
+  gravity:'Treat Earth as a sphere. Compare directions at equal heights.|지구를 구로 보고 같은 높이에서 방향을 비교해요.|Supón una Tierra esférica y compara direcciones a igual altura.|把地球视为球体，在等高处比较方向。',
+  flux:'A point charge stays at the center. Doubling radius quadruples area while field strength falls to a quarter.|중심의 점전하를 고정해요. 반지름이 두 배면 면적은 네 배, 전기장 세기는 4분의 1이에요.|Carga puntual central fija. Duplicar el radio cuadruplica el área y reduce el campo a la cuarta parte.|点电荷固定在球心，半径加倍，面积变为四倍，场强降至四分之一。',
+  circuit:'Assume a working bulb and battery. What if a wire breaks with the switch closed?|전구와 전지가 정상이라고 가정해요. 스위치가 닫혀도 전선이 끊어지면 어떻게 될까요?|Supón que foco y pila funcionan. ¿Y si se corta un cable con el interruptor cerrado?|假设灯泡和电池正常。开关闭合但导线断开会怎样？',
+  rotation:'A perpendicular 10 N force acts on a rigid arm. Tilting it changes the torque.|단단한 막대에 10 N의 힘이 수직으로 작용해요. 힘의 각도가 달라지면 돌림힘도 달라져요.|Fuerza perpendicular de 10 N sobre un brazo rígido. Inclinarla cambia el torque.|10 N 的力垂直作用在刚性杆上，改变角度会改变力矩。',
+  curve:'Force along the path grows by 2 N per meter from zero. Work equals the triangular area.|힘은 0부터 1 m마다 진행 방향으로 2 N씩 증가해요. 삼각형 넓이가 일이에요.|La fuerza parte de cero y aumenta 2 N por metro. El área triangular da el trabajo.|沿位移方向的力从零开始每米增加2 N。三角形面积表示功。',
+  rc:'Initially uncharged, constant source. One time constant gives about 63% of the final voltage.|처음 전하량이 0이고 전원 전압이 일정해요. 시간 상수 한 배 뒤에는 최종 전압의 약 63%예요.|Carga inicial nula y fuente constante. En una constante de tiempo se alcanza cerca del 63% del voltaje final.|初始电荷为零，电源电压恒定。经过一个时间常数达到最终电压的约63%。',
   graph:'The cart moves at constant speed for 5 s. The slope of distance versus time is its speed.|수레는 5초 동안 일정한 속력으로 움직여요. 거리–시간 그래프의 기울기가 속력이에요.|El carrito mantiene una rapidez constante durante 5 s. La pendiente de distancia frente a tiempo es la rapidez.|小车以恒定速率运动 5 秒。路程—时间图的斜率是速率。',
   kinematics:'The initial velocity is +2 m/s. Acceleration stays constant for 5 s and equals the slope of the velocity graph.|처음 속도는 +2 m/s예요. 5초 동안 가속도가 일정하고 속도–시간 그래프의 기울기와 같아요.|La velocidad inicial es +2 m/s. La aceleración es constante durante 5 s y coincide con la pendiente de la gráfica de velocidad.|初速度为 +2 m/s。加速度在 5 秒内不变，等于速度图的斜率。',
   ohm:'The resistor stays at 2 Ω. Change the voltage across it and read the current.|저항값은 2 Ω로 일정해요. 저항 양단의 전압을 바꾸고 흐르는 전류를 읽어 보세요.|La resistencia permanece en 2 Ω. Cambia la tensión en sus terminales y lee la corriente.|电阻保持 2 Ω。改变两端电压并读出电流。',
@@ -541,17 +553,20 @@ function render(){
  $('#library-print').textContent='PDF · '+localized('Print|인쇄|Imprimir|打印');
  $('#outline').textContent=localized('Course outline|학습 목차|Temario|课程目录');
  $('#physics-levels').setAttribute('aria-label',localized('Physics courses|물리 과정|Cursos de física|物理课程'));
- $('#physics-levels').innerHTML=levels.map((name,i)=>`<button type="button" data-lesson="${content.find(item=>+item[0][0]===i)[0][1]}"${i===band?' class="on" aria-current="true"':''}>${esc(localized(name).split(' · ')[0])}</button>`).join('');
+ renderLesson($('#physics-levels'), levels.map((name,i)=>`<button type="button" data-lesson="${content.find(item=>+item[0][0]===i)[0][1]}"${i===band?' class="on" aria-current="true"':''}>${esc(localized(name).split(' · ')[0])}</button>`).join(''));
  sidebar();
  const article=$('#lesson-content');
  article.classList.toggle('big6',large);
- article.innerHTML=`<p class="lesson-path">${esc(localized(levels[band]))} / ${esc(headerTitle(lesson))}</p><h1>${esc(localized(lesson[1]))}</h1>
+ renderLesson(article, `<p class="lesson-path">${esc(localized(levels[band]))} / ${esc(headerTitle(lesson))}</p><h1>${esc(localized(lesson[1]))}</h1>
   <div class="menu6" role="group" aria-label="${tr('lessons')}">${tabs.map((name,i)=>`<button type="button" data-tab="${i}" aria-pressed="${i===tab}">${esc(localized(name))}</button>`).join('')}<button type="button" class="reader-size" id="large" aria-pressed="${large}" aria-label="${localized('Larger type|큰 글씨|Texto grande|大字')}">${large?'A−':'A+'}</button></div>
   <section class="pane6" id="panel" aria-labelledby="panel-title" tabindex="-1"></section>
-  <details class="progress-note"><summary>${tr('sources')}</summary><p>${tr('scope')}</p>${sourceLinks()}</details>`;
+  <details class="progress-note"><summary>${tr('sources')}</summary><p>${tr('scope')}</p>${sourceLinks()}</details>`);
  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>changeTab(+b.dataset.tab));
  $('#large').onclick=event=>{large=!large;article.classList.toggle('big6',large);event.currentTarget.textContent=large?'A−':'A+';event.currentTarget.setAttribute('aria-pressed',large);keep();};
  panel();
+ if(lesson[0][1]==='speed')addChallenge(article,localized,
+ 'Mia travels 12 m in 3 s. Leo travels 18 m in 6 s. Does traveling farther mean moving faster?|미아는 3초에 12m, 레오는 6초에 18m를 갔어요. 멀리 간 사람이 더 빠를까요?|Mía recorre 12 m en 3 s y Leo 18 m en 6 s. ¿Recorrer más distancia significa ir más rápido?|米娅3秒走了12米，里奥6秒走了18米。走得远就一定更快吗？',
+ 'Compare distance per second. Mia averages 4 m/s and Leo 3 m/s. How far would each go in 6 s at those rates?|1초당 거리로 맞추면 평균 속력은 미아가 4m/s, 레오가 3m/s예요. 이 속력으로 6초 동안 각자 얼마나 갈까요?|Compara metros por segundo. Mía promedia 4 m/s y Leo 3 m/s. ¿Cuánto recorrería cada uno en 6 s a ese ritmo?|比较每秒路程。米娅的平均速率为4米/秒，里奥为3米/秒。按这个速度，6秒各走多远？');
 }
 function sourceLinks(){
  const references={
@@ -597,16 +612,16 @@ function buildPacket(items,kinds,useActive=false){
    keys:sheet(item,'keys',answers+`<h2>${tr('predict')}</h2><p>${esc(localized(paperAnswer))}</p>`)
   };
  });
- $('#print-area').innerHTML=kinds.flatMap(kind=>pages.map(page=>page[kind])).join('');
+ renderLesson($('#print-area'), kinds.flatMap(kind=>pages.map(page=>page[kind])).join(''));
 }
 function openPrint(current=false){
  $('#print-dialog')?.remove();
  const dialog=document.createElement('dialog');
  dialog.id='print-dialog';dialog.setAttribute('aria-labelledby','print-title');
- dialog.innerHTML=`<h2 id="print-title">${tr('print')}</h2><p>${tr('scopePrint')}</p>
+ renderLesson(dialog, `<h2 id="print-title">${tr('print')}</h2><p>${tr('scopePrint')}</p>
  <form><label for="print-scope">${tr('lessons')}</label> <select id="print-scope"><option value="lesson">${tr('current')}</option><option value="band" ${current?'':'selected'}>${tr('currentBand')}</option><option value="all">${tr('all')}</option></select>
  <p class="row">${['guides','worksheets','keys'].map(k=>`<label><input type="checkbox" name="kind" value="${k}" ${current&&k==='guides'?'':'checked'}> ${tr(k)}</label>`).join('')}</p><p class="note">${tr('printHint')}</p>
- <p class="row"><button type="button" id="close-print">${tr('dismiss')}</button><button type="submit" class="primary">${tr('print')}</button></p></form>`;
+ <p class="row"><button type="button" id="close-print">${tr('dismiss')}</button><button type="submit" class="primary">${tr('print')}</button></p></form>`);
  document.body.append(dialog);
  dialog.querySelector('#close-print').onclick=()=>dialog.close();
  const boxes=Array.from(dialog.querySelectorAll('[name=kind]'));
@@ -638,3 +653,9 @@ window.addEventListener('hashchange',()=>{
 });
 pick(linkedLesson()||lesson,false);
 if(!location.hash)history.replaceState(null,'','#lesson-'+lesson[0][1]);
+
+$('#progress-export').onclick=()=>exportProgress('physics',{
+  unit:content.indexOf(lesson)+1,
+  completed:content.filter(item=>done.includes(item[0][1])).length,
+  passed:passed.size, questions:problems.length
+});

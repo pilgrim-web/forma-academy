@@ -71,16 +71,24 @@ const readingTitle = value => language ? local(economyTranslations[value - 1].ti
 function lessonContent(week) {
   const copy = economyTranslations[week.number - 1];
   const data = week.data;
+  const supplement = [undefined,copy.korean,copy.spanish,copy.chinese][language];
   return {
     question: language ? local(copy.question) : week.inquiry,
     caseName: language ? local(copy.case) : week.case,
     reading: language ? local(copy.reading) : week.people,
+    economics: supplement?.economics,
+    goals: language ? supplement?.goals : week.goals,
     lab: language ? local(copy.lab) : week.lab,
     solution: language ? local(copy.solution) : week.key,
+    marginalCheck: language ? supplement?.marginalCheck : week.marginalCheck,
+    activity: supplement?.activity,
+    activityKey: supplement?.activityKey,
+    sourceWorkshop: supplement?.sourceWorkshop,
+    dataContext: supplement?.dataContext,
     quiz: language ? local(copy.quiz) : week.quiz.prompt,
     options: language ? copy.choices.map(local) : week.quiz.choices,
     write: language ? local(copy.write) : week.write,
-    data: language ? copy.data.map(local) : [data.title, data.unit, data.prompt, data.answer],
+    data: language ? copy.data.map((x,i)=>supplement?.analysis?.[i-2] ?? local(x)) : [data.title, data.unit, data.prompt, data.answer],
     rows: data.values.map(([label, value], i) => [language && copy.rows ? local(copy.rows[i]) : label, value]),
     checkpoint: language ? courseCheckpoints[week.number]?.map(local) : economyCheckpoints[week.number]
   };
@@ -109,8 +117,11 @@ function original(label, content) {
 }
 
 function lesson(week, copy) {
-  const goals = language ? paragraph(copy.reading) :
-    heading('Learning goals|학습 목표|Objetivos|学习目标') + '<ul>' + week.goals.map(goal => '<li>' + escape(goal) + '</li>').join('') + '</ul>';
+  const goals = copy.goals ?
+    heading('Learning goals|학습 목표|Objetivos|学习目标') + '<ul>' + copy.goals.map(goal => '<li>' + escape(goal) + '</li>').join('') + '</ul>' :
+    heading('Learning goals|학습 목표|Objetivos|学习目标') +
+    paragraph(translate('Use evidence from the case to answer the inquiry.|사례의 사실을 근거로 핵심 질문에 답하세요.|Responde la pregunta con evidencia del caso.|用案例中的事实回答探究问题。')) +
+    paragraph(copy.data[2]) + paragraph(copy.reading);
   const first = translate('Open with the weekly question (5 min). Read the case and sources (15 min), discuss the economic choices (20 min), and use the figure to write a conclusion (20 min).|핵심 질문(5분), 사례와 출처 읽기(15분), 경제적 선택 토론(20분), 그림을 활용한 결론 쓰기(20분).|Pregunta inicial (5 min), lectura del caso y las fuentes (15 min), debate de las decisiones (20 min) y conclusión apoyada en la figura (20 min).|提出每周问题（5 分钟），阅读案例和来源（15 分钟），讨论经济选择（20 分钟），用图表写结论（20 分钟）。');
   const second = translate('Review the model (8 min), examine a source (12 min), complete the group activity (12 min), analyze the data (18 min), and check understanding (10 min).|모형 복습(8분), 출처 검토(12분), 모둠 활동(12분), 자료 분석(18분), 이해 확인(10분).|Repaso del modelo (8 min), análisis de una fuente (12 min), actividad en grupo (12 min), análisis de datos (18 min) y evaluación breve (10 min).|复习模型（8 分钟），分析一项来源（12 分钟），小组活动（12 分钟），分析数据（18 分钟），理解检查（10 分钟）。');
   return '<section>' + heading('Inquiry question|핵심 질문|Pregunta de investigación|探究问题') + '<p class="eq6 inquiry">' + escape(copy.question) + '</p>' +
@@ -137,6 +148,22 @@ function dataFigure(rows, unit, note) {
   return '<figure><table class="data-table"><caption>' + escape(unit) + '</caption><tbody>' + body +
     '</tbody></table><figcaption>' + escape(translate('Zero-based bars|막대의 기준은 0입니다|Barras con origen en cero|柱形以零为基准')) +
     ' · ' + sourceButton(note) + '</figcaption></figure>';
+}
+
+function harvestTable(data) {
+  const labels = language===2 ? ['Año','Superficie cosechada (miles de acres)','Rendimiento (bu/acre)','Producción (miles de bu)'] :
+    language===3 ? ['年份','收获面积（千英亩）','单产（蒲式耳/英亩）','总产量（千蒲式耳）'] : language ?
+    ['연도', '수확 면적 (천 에이커)', '단수 (부셸/에이커)', '총생산량 (천 부셸)'] :
+    ['Year', 'Harvested area (1,000 acres)', 'Yield (bu/acre)', 'Output (1,000 bu)'];
+  const rows = data.values.map(([year, yieldPerAcre], i) => {
+    const [area, output] = data.areaAndOutput[i];
+    return '<tr><th scope="row">' + escape(year) + '</th><td>' + area.toLocaleString('en-US') +
+      '</td><td>' + escape(yieldPerAcre) + '</td><td>' + output.toLocaleString('en-US') + '</td></tr>';
+  }).join('');
+  return '<table class="data-table harvest-table"><caption>' +
+    escape(translate('U.S. corn for grain · USDA January 2025|곡물용 옥수수 미국 합계 · USDA 2025년 1월|Maíz para grano en EE. UU. · USDA enero de 2025|美国籽粒玉米 · USDA 2025年1月')) +
+    '</caption><thead><tr>' + labels.map(label => '<th scope="col">' + escape(label) + '</th>').join('') +
+    '</tr></thead><tbody>' + rows + '</tbody></table>';
 }
 
 const supplySchedules = [
@@ -203,26 +230,38 @@ function sourceList(week) {
     escape(note) + '</small></li>').join('') + '</ol>';
 }
 
-function fullReading(week) {
+function fullReading(week, showWorkshop = true) {
   const text = week.read.map(([value, notes]) => '<p>' + escape(value) + notes.map(sourceButton).join('') + '</p>').join('');
   const e = week.exp;
   return text + paragraph(week.people) + '<h3>' + escape(e.title) + '</h3>' + paragraph(e.reading1) +
-    paragraph(e.reading2) + '<h3>Source workshop</h3>' + paragraph(e.source_task) +
+    paragraph(e.reading2) + (showWorkshop ? '<h3>Source workshop</h3>' + paragraph(e.source_task) +
+      (e.source_prompts ? workshopPrompts(e.source_prompts) : '') : '') +
     '<h3>Classroom model</h3>' + '<table class="data-table"><caption>' + escape(e.fig_title) + '</caption><tbody>' +
     e.series.map(([label, value]) => '<tr><th scope="row">' + escape(label) + '</th><td>' + escape(value) + '</td></tr>').join('') +
     '</tbody></table>' + paragraph(e.takeaway);
 }
 
+function workshopPrompts(prompts) {
+  return '<ol>' + prompts.map(prompt => '<li>' + escape(prompt) + '</li>').join('') + '</ol>';
+}
+
 function reader(week, copy) {
   const [title, unit, prompt, answer] = copy.data;
   const notes = [...new Set(week.read.flatMap(([, sources]) => sources))];
-  const historical = language ? '<p>' + escape(copy.reading) + notes.map(sourceButton).join('') + '</p>' + original(
-    'Full reading in English|영어 원문 전체 읽기|Lectura completa en inglés|英语全文', fullReading(week)) : fullReading(week);
+  const historical = language ? '<p>' + escape(copy.reading) + notes.map(sourceButton).join('') + '</p>' +
+    (copy.economics ? paragraph(copy.economics) : '') + original(
+    'Full reading in English|영어 원문 전체 읽기|Lectura completa en inglés|英语全文', fullReading(week, !copy.sourceWorkshop)) : fullReading(week);
+  const dataContext = language ? copy.dataContext : week.data.reading;
   return '<section>' + heading('Historical case and economic explanation|역사 사례와 경제 원리|Caso histórico y explicación económica|历史案例与经济解释') +
     historical + '</section>' +
+    (copy.sourceWorkshop ? '<section>' + heading('Source workshop|점토판 자료 활동|Análisis de fuentes|史料研习') +
+      '<p>' + escape(copy.sourceWorkshop.intro) + ' ' + sourceButton(1) + '</p>' +
+      workshopPrompts(copy.sourceWorkshop.prompts) + '</section>' : '') +
     (week.number === 3 ? '<section>' + heading('Classroom model|수업 모형|Modelo de clase|课堂模型') + supplyFigure() + '</section>' : '') +
     '<section><p class="lesson-path">' + escape(translate('Observed data|관측 자료|Datos observados|观测数据')) + '</p><h2>' + escape(title) + '</h2>' +
-    (language ? '' : paragraph(week.data.reading)) + dataFigure(copy.rows, unit, week.data.note) +
+    (dataContext ? paragraph(dataContext) : '') +
+    (week.data.areaAndOutput && (!language || copy.dataContext) ? harvestTable(week.data) : '') +
+    dataFigure(copy.rows, unit, week.data.note) +
     heading('Check the data|자료 분석|Analiza los datos|分析数据') + paragraph(prompt) +
     solution('Check the calculation|계산 확인|Revisa el cálculo|核对计算', answer) + '</section>' +
     '<details><summary>' + escape(translate('References and source notes|참고문헌과 출처|Referencias y notas|参考资料和说明')) +
@@ -230,13 +269,14 @@ function reader(week, copy) {
 }
 
 function practice(week, copy) {
-  const extension = '<h3>Class activity</h3>' + paragraph(week.exp.activity) +
+  const extension = (copy.activity ? '' : '<h3>Class activity</h3>' + paragraph(week.exp.activity)) +
     '<h3>Apply it to a new problem</h3>' + paragraph(week.exp.problem) +
     '<details><summary>Check the second solution</summary>' + paragraph(week.exp.answer) + '</details>' +
     '<h3>University extension</h3>' + paragraph(week.ext);
   return '<section>' + heading('Economic exercise|경제 문제|Ejercicio económico|经济练习') + paragraph(copy.lab) +
     (week.number === 3 ? supplyFigure() : '') +
     solution('Check the worked solution|풀이 확인|Revisa la solución|核对解答', copy.solution) + '</section>' +
+    (copy.activity ? '<section>' + heading('Class activity|모둠 활동|Actividad en grupo|小组活动') + paragraph(copy.activity) + '</section>' : '') +
     (language ? original('Supplementary activities in English|추가 활동 영어 원문|Actividades adicionales en inglés|补充活动英语原文', extension) : extension) +
     nextTab('assessment', 'Check understanding|이해 확인|Comprobar comprensión|检查理解');
 }
@@ -247,19 +287,26 @@ function assessment(week, copy) {
       i + '"' + (choices[number] === i ? ' checked' : '') + '>' + escape(value) + '</label>').join('') +
     '</fieldset><div class="tail6"><button class="primary" type="submit">' + escape(translate('Check answer|정답 확인|Revisar respuesta|核对答案')) +
     '</button></div><p id="quiz-feedback" class="feedback" role="status">' + escape(checked[number] ? quizFeedback(week, choices[number]) : '') + '</p></form></section>' +
+    (copy.marginalCheck ? '<section>' + heading('Marginal cost check|한계비용 확인|Comprueba el costo marginal|边际成本小测') +
+    paragraph(copy.marginalCheck.prompt) + solution('Check answer|정답 확인|Revisar respuesta|核对答案', copy.marginalCheck.answer) + '</section>' : '') +
     '<section>' + heading('Written response|서술 답안|Respuesta escrita|书面回答') + '<p id="writing-prompt">' + escape(copy.write) +
-    '</p><textarea id="draft" aria-label="' + escape(translate('Written response|서술 답안|Respuesta escrita|书面回答')) +
+    '</p><p>' + escape(translate('Cite one detail from the case or graph. Explain how it supports your claim and what it leaves uncertain.|사례나 그래프에서 근거 하나를 인용하세요. 주장과 어떻게 연결되는지, 무엇은 아직 알 수 없는지 쓰세요.|Cita un detalle del caso o la gráfica. Explica cómo apoya tu idea y qué queda por saber.|引用案例或图表中的一个细节，说明它如何支持论点，以及哪些问题仍不确定。')) + '</p><textarea id="draft"  aria-label="' + escape(translate('Written response|서술 답안|Respuesta escrita|书面回答')) +
     '" aria-describedby="writing-prompt">' + escape(drafts[number] || '') + '</textarea><p class="feedback" id="draft-status" role="status"></p></section>' +
     (copy.checkpoint ? '<section>' + heading('Course checkpoint|중간 점검|Control de progreso|阶段检查') + paragraph(copy.checkpoint[0]) + '</section>' : '');
 }
 
 function teacher(week, copy) {
-  const guidance = '<h3>Workshop and discussion notes</h3>' + paragraph(week.exp.source_key) + paragraph(week.exp.activity_key) +
+  const guidance = '<h3>Workshop and discussion notes</h3>' + (copy.sourceWorkshop ? '' : paragraph(week.exp.source_key)) +
+    (copy.activityKey ? '' : paragraph(week.exp.activity_key)) +
     '<h3>Written response scoring</h3>' + paragraph(week.rubric) + '<h3>University extension</h3>' + paragraph(week.ext);
   return '<section>' + heading('Worked solution and answer key|풀이와 정답|Solución y claves|解答与答案') +
-    paragraph(copy.solution) + paragraph(copy.options[week.quiz.answer]) + '</section><section>' +
+    paragraph(copy.solution) + paragraph(copy.options[week.quiz.answer]) +
+    (copy.marginalCheck ? paragraph(copy.marginalCheck.answer) : '') + '</section>' +
+    (copy.activityKey ? '<section>' + heading('Class activity solution|모둠 활동 풀이|Solución de la actividad|小组活动答案') + paragraph(copy.activityKey) + '</section>' : '') + '<section>' +
     heading('Data exercise solution|자료 분석 정답|Solución del análisis de datos|数据分析答案') + paragraph(copy.data[3]) +
-    '</section>' + (copy.checkpoint ? '<section>' + heading('Checkpoint key|중간 점검 정답|Clave del control|阶段检查答案') +
+    '</section>' + (copy.sourceWorkshop ? '<section>' + heading('Source workshop solution|점토판 자료 활동 풀이|Solución del análisis|史料研习答案') +
+    paragraph(copy.sourceWorkshop.answer) + '</section>' : '') +
+    (copy.checkpoint ? '<section>' + heading('Checkpoint key|중간 점검 정답|Clave del control|阶段检查答案') +
     paragraph(copy.checkpoint[1]) + '</section>' : '') +
     (language ? original('Teaching notes and rubric in English|수업 안내와 채점 기준 영어 원문|Notas y rúbrica en inglés|教学说明与评分标准英语原文', guidance) : guidance) +
     '<p class="progress-note">' + escape(translate('California Economics standard reference|캘리포니아 경제 교육과정 참고 기준|Referencia curricular de economía de California|加州经济课程参考标准')) +
@@ -294,15 +341,15 @@ function hash() {
 
 function renderSidebar() {
   const first = Math.floor((number - 1) / 6) * 6 + 1;
-  query('#economy-levels').innerHTML = [1, 7, 13].map(start => {
+  renderLesson(query('#economy-levels'), [1, 7, 13].map(start => {
     const label = translate('Weeks {a}–{b}|{a}–{b}주|Semanas {a}–{b}|第 {a}–{b} 周').replace('{a}', start).replace('{b}', start + 5);
     return '<button type="button" data-week="' + start + '"' + (first === start ? ' class="on" aria-current="true"' : '') + '>' + escape(label) + '</button>';
-  }).join('');
+  }).join(''));
   const lessons = query('#lessons');
-  lessons.innerHTML = economyWeeks.slice(first - 1, first + 5).map(week =>
+  renderLesson(lessons, economyWeeks.slice(first - 1, first + 5).map(week =>
     '<button type="button" data-week="' + week.number + '"' + (week.number === number ? ' class="on" aria-current="true"' : '') +
     '><span>' + String(week.number).padStart(2, '0') + '</span>' + escape(readingTitle(week.number)) +
-    (marks[week.number] ? ' ✓' : '') + '</button>').join('');
+    (marks[week.number] ? ' ✓' : '') + '</button>').join(''));
   if (lessons.scrollWidth > lessons.clientWidth) {
     const active = lessons.querySelector('.on');
     lessons.scrollLeft += active.getBoundingClientRect().left - lessons.getBoundingClientRect().left;
@@ -313,18 +360,18 @@ function render() {
   const week = economyWeeks[number - 1];
   const copy = lessonContent(week);
   document.documentElement.lang = languages[language];
-  document.title = readingTitle(number) + ' · Forma Academy';
+  document.title = readingTitle(number) + ' · ' + translate(moneyCourseLabel) + ' · Forma Academy';
   localizeStudy(translate);
   query('#language').value = language;
   query('#language').setAttribute('aria-label', translate('Language|언어|Idioma|语言'));
   query('#outline').textContent = translate('Course outline|학습 목차|Temario|课程目录');
   query('#course-size').textContent = translate('18 weeks · 36 sessions|18주 · 36차시|18 semanas · 36 sesiones|18 周 · 36 课时');
-  query('#economy-levels').setAttribute('aria-label', translate('Course weeks|경제 수업 주차|Semanas del curso|课程周次'));
+  query('#economy-levels').setAttribute('aria-label', translate('Course weeks|돈과 경제 수업 주차|Semanas del curso|课程周次'));
   query('#materials').textContent = translate('Materials · PDF|자료 · PDF|Materiales · PDF|资料 · PDF');
   renderSidebar();
   const article = query('#lesson-content');
   article.classList.toggle('big6', large);
-  article.innerHTML = '<p class="lesson-path">' + escape(weekLabel(number)) + ' / ' + escape(translate(branches[week.branch])) + '</p>' +
+  renderLesson(article, '<p class="lesson-path">' + escape(weekLabel(number)) + ' / ' + escape(translate(branches[week.branch])) + '</p>' +
     '<h1 tabindex="-1">' + escape(readingTitle(number)) + '</h1><p class="case-name">' + escape(copy.caseName) + '</p>' +
     '<div class="menu6" role="group" aria-label="' + escape(translate('Lesson sections|수업 메뉴|Secciones de la clase|课程栏目')) + '">' +
     Object.entries(sections).map(([key, label]) => '<button type="button" data-tab="' + key + '" aria-pressed="' +
@@ -333,7 +380,10 @@ function render() {
       escape(translate('Larger type|큰 글씨|Texto grande|大字')) + '">' + (large ? 'A−' : 'A+') + '</button></div>' +
     '<div class="pane6" id="lesson-panel">' + views[tab](week, copy) + '</div>' + relatedLessons() +
     '<div class="row lesson-pager"><div>' + (number > 1 ? weekButton(number - 1, translate('← Previous week|← 이전 주|← Semana anterior|← 上一周')) : '') +
-    '</div><div>' + (number < economyWeeks.length ? weekButton(number + 1, translate('Next week →|다음 주 →|Siguiente semana →|下一周 →')) : '') + '</div></div>';
+    '</div><div>' + (number < economyWeeks.length ? weekButton(number + 1, translate('Next week →|다음 주 →|Siguiente semana →|下一周 →')) : '') + '</div></div>');
+  if(number===1 && tab==='lesson')addChallenge(query('#lesson-panel'),translate,
+    'A school has room for one garden. Students prefer vegetables, then flowers, then grass. What is the opportunity cost of choosing vegetables?|학교에 텃밭 한 곳을 만들 수 있어요. 학생들은 채소, 꽃, 잔디 순으로 선호해요. 채소를 선택할 때의 기회비용은 무엇인가요?|Solo cabe un jardín. Se prefieren verduras, luego flores y por último césped. ¿Cuál es el costo de oportunidad de elegir verduras?|学校只有一块地，大家依次喜欢蔬菜、花和草坪。选择蔬菜的机会成本是什么？',
+    'It is the value of the best alternative forgone, the flowers. Do not add all the options. What if flowers cannot grow here?|포기한 대안 중 가장 좋은 꽃밭의 가치예요. 모든 대안을 더하지 않아요. 꽃을 기를 수 없다면 어떻게 달라질까요?|Es el valor de la mejor opción descartada, las flores. No sumes todas las opciones. ¿Y si no pudieran crecer flores?|是放弃的最佳选择，也就是种花的价值，不是所有选项之和。如果花种不活呢？');
   drawSupply();
 }
 
@@ -348,9 +398,9 @@ function closeButton() {
 function openReference(note) {
   const [title, url, description] = economyWeeks[number - 1].sources[note - 1];
   const dialog = query('#references-dialog');
-  dialog.innerHTML = '<div class="dialog-top"><h2 id="references-title">' +
+  renderLesson(dialog, '<div class="dialog-top"><h2 id="references-title">' +
     escape(translate('Source|출처|Fuente|来源')) + ' ' + note + '</h2>' + closeButton() +
-    '</div><div lang="en">' + paragraph(description) + '<a href="' + escape(url) + '">' + escape(title) + '</a></div>';
+    '</div><div lang="en">' + paragraph(description) + '<a href="' + escape(url) + '">' + escape(title) + '</a></div>');
   dialog.showModal();
 }
 
@@ -371,14 +421,14 @@ function openMaterials() {
     ['Forma-Economy-Source-and-Statistics-Review.md', 'Source and statistics review (Markdown)|출처·통계 검토 요약 (Markdown)|Revisión de fuentes y estadísticas (Markdown)|来源与统计审查（Markdown）'],
     ['Source-Register.csv', 'Source register (CSV)|전체 출처 목록 (CSV)|Registro de fuentes (CSV)|来源清单（CSV）']
   ];
-  dialog.innerHTML = '<div class="dialog-top"><h2 id="materials-title">' + escape(translate('Course materials|수업 자료|Materiales del curso|课程资料')) +
-    '</h2>' + closeButton() + '</div>' + (location.protocol === 'file:' ? '' :
+  renderLesson(dialog, '<div class="dialog-top"><h2 id="materials-title">' + escape(translate('Course materials|수업 자료|Materiales del curso|课程资料')) +
+    '</h2>' + closeButton() + '</div>' + (document.documentElement.dataset.standalone || location.protocol === 'file:' ? '' :
     paragraph(translate('English editions|영어 원본 자료|Ediciones en inglés|英语原版资料')) + '<p>' +
     materialLink(pdfPath(number), weekLabel(number) + ' · ' + translate('Print packet (PDF)|인쇄용 자료 (PDF)|Material imprimible (PDF)|打印资料（PDF）')) +
     '</p><ul class="materials-list">' + courseFiles.map(([path, label]) => '<li>' + materialLink(path, translate(label)) + '</li>').join('') +
     '</ul><details><summary>' + escape(translate('All 18 weekly PDFs|18주 PDF 전체 목록|Los 18 PDF semanales|全部 18 周 PDF')) +
     '</summary><ul class="chapter-files">' + economyWeeks.map(week => '<li>' + materialLink(pdfPath(week.number), weekLabel(week.number)) + '</li>').join('') +
-    '</ul></details>') + '<div class="tail6">' + action(translate('Print this screen|현재 화면 인쇄|Imprimir esta pantalla|打印当前页面'), 'print', true) + '</div>';
+    '</ul></details>') + '<div class="tail6">' + action(translate('Print this screen|현재 화면 인쇄|Imprimir esta pantalla|打印当前页面'), 'print', true) + '</div>');
   dialog.showModal();
 }
 
@@ -455,3 +505,9 @@ window.addEventListener('hashchange', () => {
 
 render();
 if (!location.hash) history.replaceState(null, '', hash());
+
+query('#progress-export').onclick=()=>exportProgress('economy',{
+  week:number,
+  drafts:economyWeeks.filter(w=>String(drafts[w.number]||'').trim()).length,
+  checks:economyWeeks.filter(w=>checked[w.number]===true).length
+});

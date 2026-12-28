@@ -14,7 +14,7 @@ const economyWeeks = [
         ]
       ],
       [
-        "Scarcity means that available resources cannot satisfy every competing use. A storehouse that keeps grain for next year reduces the risk of a future shortage, while a hungry household may need grain immediately. The opportunity cost of storing another sack is the value of the best use given up. Marginal analysis compares the benefit and cost of the next sack, which can change as a reserve grows.",
+        "Scarcity means that available resources cannot satisfy every competing use. A storehouse that keeps grain for next year reduces the risk of a future shortage, while a hungry household may need grain now. Opportunity cost is the value of the best alternative forgone. Marginal cost is the additional cost of choosing one more unit. With the total supply and seed allocation fixed, moving one more sack into the reserve costs households the value of one sack of food now. Marginal analysis weighs that cost against the added protection from a future shortage.",
         []
       ]
     ],
@@ -31,18 +31,22 @@ const economyWeeks = [
       ],
       [
         "USDA National Agricultural Statistics Service. Crop Production 2024 Summary, January 2025.",
-        "https://release.nass.usda.gov/reports/cropan25.pdf",
-        "National corn-for-grain table for 2022–24. Values are from this release vintage."
+        "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/nk324887m/qn59s0097/cropan25.pdf#page=9",
+        "Pages 9–10, United States row for corn harvested for grain, 2022–24. Area and production are reported in thousands."
       ]
     ],
     "people": "Administrators could allocate a reserve, while households depended on access to it. A farmer with seed and a household whose crop failed face different consequences from the same rule. The tablet documents administration more directly than consent.",
-    "lab": "A class model has 120 sacks. The plan gives 65 to households, 25 to seed, and 30 to reserves. A storage leak destroys 15 sacks. Keep household food and seed fixed. How large is the remaining reserve? State one opportunity cost of this plan.",
+    "lab": "A class model has 120 sacks. The plan gives 65 to households, 25 to seed, and 30 to reserves. A storage leak destroys 15 sacks. Keep household food and seed fixed. How large is the remaining reserve? If the only alternative is to shift one sack from food to the reserve, what benefit do you give up by keeping the food allocation fixed?",
     "figure": [
       "Food 65",
       "Seed 25",
       "Reserve 30 → 15"
     ],
-    "key": "The reserve falls to 15 sacks. The community loses 15 sacks of protection against a later shortage. A different allocation would distribute the immediate cost differently.",
+    "key": "The reserve falls to 15 sacks (120 − 15 − 65 − 25). Keeping the food allocation fixed gives up the protection that one additional reserve sack would offer against a later shortage.",
+    "marginalCheck": {
+      "prompt": "After the loss, the class considers raising the reserve from 15 to 16 sacks. Seed and the remaining total stay fixed. What is the marginal cost of adding that sack?",
+      "answer": "Households receive 64 sacks instead of 65. The marginal cost is the value to households of the one sack of food they give up now."
+    },
     "quiz": {
       "prompt": "Which is the opportunity cost of putting one more sack in the reserve?",
       "choices": [
@@ -64,13 +68,18 @@ const economyWeeks = [
       "title": "How a reserve changes who bears risk",
       "reading1": "A grain reserve is a claim on the future. Imagine a farmer worried about seed and a parent worried about tonight’s meal. Both concerns are rational because the two households face different time horizons and have different ways to absorb a shortfall. If administrators allocate supplies in equal shares, equal treatment can still leave households with unequal reserves because their starting stocks differ. A rule based on household size or urgent need produces a different outcome and requires better information.",
       "reading2": "A written account also changes bargaining. A household can point to a recorded delivery, while an administrator can compare current stock with promises already made. The surviving tablet establishes that some movements of grain mattered enough to record. It gives much less direct evidence about exceptions, gifts, informal transfers, or the views of people receiving grain. Historical judgment starts by respecting the difference between recordkeeping and lived experience.",
-      "source_task": "Look at the Met tablet record [1]. Write one statement about the object description and one inference about administration. Then identify a person the object cannot speak for.",
-      "source_key": "The museum identifies signs associated with grains and cautiously interprets the tablet as a record of movement or distribution. An administrative need is a reasonable inference. The object does not directly report recipients’ preferences or the fairness of an allocation.",
-      "activity": "Use forty paper counters to represent grain. In round one allocate 20 to food, 10 to seed, and 10 to reserves. Announce a loss of six counters. Give half the class authority to reallocate; require the other half to follow a minimum-food rule. Compare results on the board.",
-      "activity_key": "Under the minimum-food rule, if food must remain 20 and seed remains 10, reserves fall to four. The open group can distribute the six-unit adjustment differently. Ask which group gets to define what counts as a cost.",
+      "source_task": "Open the Met tablet record [1]. Look at the photograph and read the object description. Write one response for each prompt.",
+      "source_prompts": [
+        "Observation: Describe one feature you can see on the clay.",
+        "Interpretation: What does the museum think the tablet probably recorded, and why is it uncertain?",
+        "More evidence: Name a record you would seek to learn which households received enough grain. Explain what it would need to show."
+      ],
+      "source_key": "The photograph shows marks and round impressions. The museum thinks they probably record grain deliveries and distributions, but early texts lack verbs. A household-level distribution list would help if it recorded who received how much and enough about household size or needs to judge adequacy.",
+      "activity": "Use 40 paper counters to represent grain. Start with 20 for food, 10 for seed, and 10 for reserves. Remove 6 counters. One group divides the remaining 34 freely. The other must keep exactly 20 for food and 10 for seed and put the rest in reserve. Compare the allocations and explain who bears the loss under each rule.",
+      "activity_key": "The fixed-allocation group has 4 in reserve (40 − 6 − 20 − 10). The open group could choose 18 for food, 10 for seed, and 6 for reserves. In that example, households give up 2 for food and the reserve loses 4 relative to the original plan.",
       "problem": "A household will receive 12, 9, or 6 sacks under three proposed rules. Find each shortfall if it needs 10 sacks. Which rules meet its need?",
       "answer": "The first rule has no shortfall and leaves two sacks above need. The second leaves a shortfall of one and the third a shortfall of four. This comparison says nothing about the other households.",
-      "fig_title": "Funding alternatives · modeled sacks delivered",
+      "fig_title": "Allocation rules · sacks delivered in the model",
       "series": [
         [
           "Rule A",
@@ -85,10 +94,10 @@ const economyWeeks = [
           6.0
         ]
       ],
-      "takeaway": "Opportunity cost is the best forgone use. A goal, such as meeting minimum needs, is what allows a class to judge a particular allocation."
+      "takeaway": "Opportunity cost is the value of the best alternative forgone. A goal, such as meeting minimum needs, gives the class a basis for comparing allocations."
     },
     "data": {
-      "title": "U.S. corn for grain: yield per harvested acre",
+      "title": "U.S. corn for grain",
       "kind": "Official estimate",
       "unit": "bushels per acre",
       "values": [
@@ -105,13 +114,18 @@ const economyWeeks = [
           "179.3"
         ]
       ],
-      "reading": "Read the USDA U.S. row for corn for grain. Yield rose from 177.3 to 179.3 bushels per acre while total output fell from 15.341 to 14.867 billion bushels (rounded). Harvested acreage fell. This is a modern comparison, with no inference about ancient crop yields.",
-      "prompt": "Calculate the percentage changes in yield and output from 2023 to 2024. Why can the changes point in opposite directions?",
-      "answer": "Yield increased about 1.1%; output fell about 3.1%. Output ≈ yield × harvested area. A decline in area can outweigh higher yield per acre.",
+      "areaAndOutput": [
+        [78705, 13650531],
+        [86506, 15340520],
+        [82896, 14866744]
+      ],
+      "reading": "The USDA table describes modern U.S. corn harvested for grain. Harvested area can differ from planted area. These data do not tell us what ancient farms yielded.",
+      "prompt": "Calculate the percentage changes in harvested area, yield, and output from 2023 to 2024. Use the area and yield columns to explain why output fell as yield rose.",
+      "answer": "Divide each change by its 2023 value and multiply by 100. Harvested area: −4.2%; yield: +1.1%; output: −3.1%. For example, (82,896 − 86,506) ÷ 86,506 × 100 ≈ −4.2%. Output ≈ yield × harvested area. The drop in harvested area outweighed the rise in yield.",
       "source": [
         "USDA National Agricultural Statistics Service. Crop Production 2024 Summary, January 2025.",
-        "https://release.nass.usda.gov/reports/cropan25.pdf",
-        "National corn-for-grain table for 2022–24. Values are from this release vintage."
+        "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/nk324887m/qn59s0097/cropan25.pdf#page=9",
+        "Pages 9–10, United States row for corn harvested for grain, 2022–24. Area and production are reported in thousands."
       ],
       "note": 3
     }

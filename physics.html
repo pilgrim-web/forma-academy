@@ -6,10 +6,17 @@
   <meta name="description" content="Forma Academy 물리 학습실. 초등부터 고등 심화까지 모형, 예제와 학습지로 38개 단원을 공부할 수 있습니다.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <title>물리 학습실 · Forma Academy</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" data-online-only>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="study.css">
   <link rel="stylesheet" href="physics.css">
+  <script src="courses.js" defer></script>
+  <script src="purify.js" defer></script>
+  <script src="render.js" defer></script>
   <script src="study.js" defer></script>
+  <link rel="stylesheet" href="reading.css">
+  <script src="reading.js" defer></script>
+  <script src="physics-reading.js" defer></script>
   <script src="physics.js" defer></script>
 </head>
 <body class="study-page physics-page">
@@ -18,11 +25,7 @@
     <div class="shell header-inner">
       <div class="study-brand">
         <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a>
-        <nav class="subject-nav" aria-label="과목" data-online-only>
-          <a href="math.html" data-subject="math">수학</a>
-          <a href="physics.html" aria-current="page" data-subject="physics">물리</a>
-          <a href="economy.html" data-subject="economy">경제</a>
-        </nav>
+        <nav class="course-switch" data-online-only></nav>
       </div>
       <div class="site-nav study-actions">
         <button id="download" type="button" data-filename="Forma-Academy-Physics.html">HTML 다운로드</button>
@@ -52,6 +55,7 @@
       <noscript>이 학습실을 사용하려면 JavaScript를 켜 주세요.</noscript>
     </article>
   </main>
+  <div class="shell progress-tools"><button id="progress-export" type="button">진도 요약 저장</button></div>
   <footer class="site-footer">
     <div class="shell footer-inner">
       <a class="credit-link" href="https://goodmindsociety.org/linkers/">Good Mind Society · Linkers Project</a>

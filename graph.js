@@ -16,7 +16,7 @@ function drawParabola() {
   const point = `(${String(vertex).replace('-', '−')}, −2)`;
   formula.textContent = `y = ${xTerm}² − 2`;
   coordinate.value = point;
-  canvas.setAttribute('aria-label', `${formula.textContent}의 그래프, 꼭짓점 ${point}`);
+  canvas.setAttribute('aria-label', `${formula.textContent} · ${({en:'Vertex',ko:'꼭짓점',es:'Vértice','zh-Hans':'顶点'})[document.documentElement.lang]} ${point}`);
 
   const unit = Math.min(width / 10, height / 7);
   const origin = { x: width / 2, y: height - 2.8 * unit };
