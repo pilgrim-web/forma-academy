@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="수학, 물리, 돈과 경제, 철학, 소통의 기술, 음악, 생물학을 네 언어로 배우는 Forma Academy 학습실입니다.">
-  <title>Forma Academy — 일곱 과목 학습실</title>
+  <meta name="description" content="네 언어로 배우는 Forma Academy 학습실입니다.">
+  <title>Forma Academy — 학습실</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" data-online-only>
   <link rel="stylesheet" href="styles.css">
+  <script src="publication.js" defer></script>
   <script src="courses.js" defer></script>
   <script src="graph.js" defer></script>
   <script src="home.js" defer></script>
@@ -30,10 +31,10 @@
   <main class="shell" id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">일곱 과목을<br><em>눈으로 이해해요.</em></h1>
-        <p>일곱 과목 중 하나를 고르고 나에게 맞는 수준에서 시작하세요. 모형을 움직이고 문제를 풀며 내 속도로 배울 수 있어요.</p>
+        <h1 id="hero-title">다양한 과목을<br><em>눈으로 이해해요.</em></h1>
+        <p>과목을 고르고 나에게 맞는 수준에서 시작하세요. 모형을 움직이고 문제를 풀며 내 속도로 배울 수 있어요.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#courses">일곱 과목 둘러보기 <span aria-hidden="true">↓</span></a>
+          <a class="button primary" href="#courses">과목 둘러보기 <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <figure class="graph-card">
@@ -54,7 +55,8 @@
       <div class="section-heading">
         <h2 id="courses-title">학습 과정</h2>
       </div>
-      <div class="course-grid">
+      <div class="course-grid"></div>
+      <template id="course-cards">
         <section class="course-card" aria-labelledby="math-title">
           <a class="course-heading" data-course="math" href="math.html">
             <span class="course-icon" aria-hidden="true">x²</span>
@@ -132,7 +134,7 @@
             <small>108개 단원 · 검토본</small>
           </div>
         </section>
-      </div>
+      </template>
     </section>
   </main>
   <footer class="site-footer">

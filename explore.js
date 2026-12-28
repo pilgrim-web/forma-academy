@@ -4,6 +4,8 @@
   const langs = ['en','ko','es','zh-Hans'];
   const storageKey = 'forma-inquiry-v1-' + activity.key;
   const validUnit=n=>Number.isInteger(n)&&n>=1&&n<=108;
+  const openUnit=(start,end=108,step=1)=>visibleNumber(activity.key,'unit-',start,end,step);
+  const resolveUnit=n=>openUnit(n)??openUnit(n,1,-1);
   const hashUnit=()=>/^#unit-[1-9]\d{0,2}$/.test(location.hash)?Number(location.hash.slice(6)):0;
   const blank=()=>({answers:['','',''],first:['','',''],shares:[0,0,0,0],beats:[1,1,0,1],empty:false,retries:0,review:false});
   let book, state, unit, failed=false, locked=false, snapshot;
@@ -57,6 +59,8 @@
     if(!validUnit(hashUnit()))history.replaceState(null,'','#unit-'+unit);
   }
   function select(n){
+    n=resolveUnit(n);
+    if(n!==hashUnit())history.replaceState(null,'','#unit-'+n);
     stop();
     panel=0;unit=book.last=n;
     state=book.rows[n] ||= blank();
@@ -77,7 +81,7 @@
   }
   function go(n){
     if(!validUnit(n)||!save()){navigation();return;}
-    history.pushState(null,'','#unit-'+n);
+    n=resolveUnit(n);history.pushState(null,'','#unit-'+n);
     select(n);el('lesson-content').focus();
   }
   const two=n=>String(n).padStart(2,'0');
@@ -106,6 +110,7 @@
     el('bands').setAttribute('aria-label',t('Grade bands|학년군|Niveles|学段'));
     el('bands').replaceChildren(...['4–6','7–9','10–12'].map((range,i)=>{
       const b=button(gradeName(range),()=>go(i*36+1));
+      b.disabled=!openUnit(i*36+1,i*36+36);
       b.classList.toggle('on',Math.floor(grade/3)===i);
       b.setAttribute('aria-pressed',String(b.classList.contains('on')));
       return b;
@@ -113,20 +118,22 @@
     const year=el('year');
     year.setAttribute('aria-label',t('Grade|학년|Grado|年级'));
     year.replaceChildren(...Array.from({length:9},(_,i)=>new Option(gradeName(4+i),12*i+1)));
+    for(const option of year.options)option.disabled=!openUnit(+option.value,+option.value+11);
     year.selectedIndex=grade;
     year.onchange=()=>go(+year.value);
     el('lessons').replaceChildren(...activity.themes.map((theme,i)=>{
       const n=grade*12+i+1;
+      if(!openUnit(n,n))return null;
       const name=n===activity.original?activity.lessons[state.lang][0]:t(theme.concepts[Math.floor(grade/3)]||theme.concepts[0]).split(' · ')[0];
       const b=button(name,()=>go(n)),num=document.createElement('span');
       num.textContent=two(i+1);b.prepend(num);
       if(n===unit){b.className='on';b.setAttribute('aria-current','page');}
       return b;
-    }));
+    }).filter(Boolean));
     const list=el('lessons'),active=list.querySelector('.on');
     if(list.scrollWidth>list.clientWidth)list.scrollLeft=active.offsetLeft-list.offsetLeft;
-    el('back-unit').disabled=unit===1;el('next-unit').disabled=unit===108;
-    el('back-unit').onclick=()=>go(unit-1);el('next-unit').onclick=()=>go(unit+1);
+    el('back-unit').disabled=!openUnit(unit-1,1,-1);el('next-unit').disabled=!openUnit(unit+1);
+    el('back-unit').onclick=()=>go(openUnit(unit-1,1,-1));el('next-unit').onclick=()=>go(openUnit(unit+1));
     write('unit-progress',gradeName(4+grade)+' · '+two((unit-1)%12+1)+' / 12');
     el('unit-progress').dataset.unit=unit;
     write('back-unit','← '+t('Previous|이전|Anterior|上一课'));
