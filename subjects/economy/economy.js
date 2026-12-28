@@ -163,7 +163,7 @@ function harvestTable(data) {
   const labels = language===2 ? ['Año','Superficie cosechada (miles de acres)','Rendimiento (bu/acre)','Producción (miles de bu)'] :
     language===3 ? ['年份','收获面积（千英亩）','单产（蒲式耳/英亩）','总产量（千蒲式耳）'] : language ?
     ['연도', '수확 면적 (천 에이커)', '단수 (부셸/에이커)', '총생산량 (천 부셸)'] :
-    ['Year', 'Harvested area (1,000 acres)', 'Yield (bu/acre)', 'Output (1,000 bu)'];
+    localData(['Year', 'Harvested area (1,000 acres)', 'Yield (bu/acre)', 'Output (1,000 bu)']);
   const rows = data.values.map(([year, yieldPerAcre], i) => {
     const [area, output] = data.areaAndOutput[i];
     return '<tr><th scope="row">' + escape(year) + '</th><td>' + area.toLocaleString('en-US') +
@@ -235,17 +235,17 @@ function drawSupply() {
 
 function sourceList(week) {
   return '<ol class="references-list">' + week.sources.map(([title, url, note]) =>
-    '<li><a lang="en" href="' + escape(url) + '">' + escape(title) + '</a><br><small lang="en">' +
-    escape(note) + '</small></li>').join('') + '</ol>';
+    '<li><a lang="en" href="' + escape(url) + '">' + escape(title) + '</a><br><small lang="' + (selectedLanguage===language ? 'en' : languages[selectedLanguage]) + '">' +
+    escape(localData(note)) + '</small></li>').join('') + '</ol>';
 }
 
 function fullReading(week, showWorkshop = true) {
   const text = week.read.map(([value, notes]) => '<p>' + escape(value) + notes.map(sourceButton).join('') + '</p>').join('');
   const e = week.exp;
   return text + paragraph(week.people) + '<h3>' + escape(e.title) + '</h3>' + paragraph(e.reading1) +
-    paragraph(e.reading2) + (showWorkshop ? '<h3>Source workshop</h3>' + paragraph(e.source_task) +
+    paragraph(e.reading2) + (showWorkshop ? '<h3>' + escape(localData('Source workshop')) + '</h3>' + paragraph(e.source_task) +
       (e.source_prompts ? workshopPrompts(e.source_prompts) : '') : '') +
-    '<h3>Classroom model</h3>' + '<table class="data-table"><caption>' + escape(e.fig_title) + '</caption><tbody>' +
+    '<h3>' + escape(localData('Classroom model')) + '</h3>' + '<table class="data-table"><caption>' + escape(e.fig_title) + '</caption><tbody>' +
     e.series.map(([label, value]) => '<tr><th scope="row">' + escape(label) + '</th><td>' + escape(value) + '</td></tr>').join('') +
     '</tbody></table>' + paragraph(e.takeaway);
 }
@@ -278,10 +278,10 @@ function reader(week, copy) {
 }
 
 function practice(week, copy) {
-  const extension = (copy.activity ? '' : '<h3>Class activity</h3>' + paragraph(week.exp.activity)) +
-    '<h3>Apply it to a new problem</h3>' + paragraph(week.exp.problem) +
-    '<details><summary>Check the second solution</summary>' + paragraph(week.exp.answer) + '</details>' +
-    '<h3>University extension</h3>' + paragraph(week.ext);
+  const extension = (copy.activity ? '' : '<h3>' + escape(localData('Class activity')) + '</h3>' + paragraph(week.exp.activity)) +
+    '<h3>' + escape(localData('Apply it to a new problem')) + '</h3>' + paragraph(week.exp.problem) +
+    '<details><summary>' + escape(localData('Check the second solution')) + '</summary>' + paragraph(week.exp.answer) + '</details>' +
+    '<h3>' + escape(localData('University extension')) + '</h3>' + paragraph(week.ext);
   return '<section>' + heading('Economic exercise|경제 문제|Ejercicio económico|经济练习') + paragraph(copy.lab) +
     (week.number === 3 ? supplyFigure() : '') +
     solution('Check the worked solution|풀이 확인|Revisa la solución|核对解答', copy.solution) + '</section>' +
@@ -305,9 +305,9 @@ function assessment(week, copy) {
 }
 
 function teacher(week, copy) {
-  const guidance = '<h3>Workshop and discussion notes</h3>' + (copy.sourceWorkshop ? '' : paragraph(week.exp.source_key)) +
+  const guidance = '<h3>' + escape(localData('Workshop and discussion notes')) + '</h3>' + (copy.sourceWorkshop ? '' : paragraph(week.exp.source_key)) +
     (copy.activityKey ? '' : paragraph(week.exp.activity_key)) +
-    '<h3>Written response scoring</h3>' + paragraph(week.rubric) + '<h3>University extension</h3>' + paragraph(week.ext);
+    '<h3>' + escape(localData('Written response scoring')) + '</h3>' + paragraph(week.rubric) + '<h3>' + escape(localData('University extension')) + '</h3>' + paragraph(week.ext);
   return '<section>' + heading('Worked solution and answer key|풀이와 정답|Solución y claves|解答与答案') +
     paragraph(copy.solution) + paragraph(copy.options[week.quiz.answer]) +
     (copy.marginalCheck ? paragraph(copy.marginalCheck.answer) : '') + '</section>' +
@@ -413,7 +413,7 @@ function openReference(note) {
   const dialog = query('#references-dialog');
   renderLesson(dialog, '<div class="dialog-top"><h2 id="references-title">' +
     escape(translate('Source|출처|Fuente|来源')) + ' ' + note + '</h2>' + closeButton() +
-    '</div><div lang="en">' + paragraph(description) + '<a href="' + escape(url) + '">' + escape(title) + '</a></div>');
+    '</div><div lang="' + (selectedLanguage===language ? 'en' : languages[selectedLanguage]) + '">' + paragraph(localData(description)) + '<a lang="en" href="' + escape(url) + '">' + escape(title) + '</a></div>');
   dialog.showModal();
 }
 
