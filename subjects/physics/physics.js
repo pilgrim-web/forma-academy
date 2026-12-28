@@ -424,9 +424,149 @@ function exerciseMarkup(q){
  `<p class="eq6">${esc(q.givens)}</p><form id="answer-form"><label for="response">${tr('answer')} ${q.unit?'('+esc(q.unit)+')':''}</label> <input id="response" class="answer" inputmode="decimal" autocomplete="off" required> <button class="primary" type="submit">${tr('check')}</button></form><p class="note">${tr('numbers')}</p>`}
  <p id="feedback" role="status"></p><details><summary>${tr('show')}</summary><p>${esc(result(q))}</p></details>`;
 }
+// A worksheet check mark records practice only. Evidence belongs to a separate attempt.
+const evidenceLabels=[
+ 'Not checked|아직 확인 전|Sin comprobar|尚未检查',
+ 'Choose a reason|근거 확인 중|Elige el motivo|选择理由',
+ 'Try an application|적용 확인 중|Prueba la aplicación|尝试应用',
+ 'First try without help|첫 시도에 스스로 해결|Primer intento sin ayuda|首次独立完成',
+ 'Solved after review|다시 살펴본 뒤 해결|Resuelto tras repasar|复习后完成',
+ 'Review this idea|개념 다시 보기|Repasa esta idea|复习概念'
+];
+const evidenceKey='forma-physics-evidence-v1';
+let evidence={};
+try{
+ const data=JSON.parse(localStorage.getItem(evidenceKey)||'{}');
+ for(const [key,row] of Object.entries(data)){
+  if(content.some(x=>x[0][1]===key)&&[0,1,2,3].includes(row.step)&&Number.isSafeInteger(row.errors)&&row.errors>=0&&typeof row.help==='boolean'&&
+    Array.isArray(row.seed)&&row.seed.length===3&&row.seed.every(n=>Number.isInteger(n)&&n>=2&&n<=8)) evidence[key]=row;
+ }
+}catch{}
+function freshEvidence(){return {step:0,errors:0,help:false,seed:[rnd(2,8),rnd(2,8),rnd(2,5)]}}
+function evidenceStatus(row){
+ if(!row)return 0;
+ if(row.step===3)return row.errors||row.help?4:3;
+ return row.retry?5:row.step;
+}
+function saveEvidence(){
+ try{localStorage.setItem(evidenceKey,JSON.stringify(evidence))}catch{}
+ sidebar();
+}
+function evidenceTask(item,row){
+ const id=item[0][1];
+ if(row.step===1){
+  const [correct,other]=physicsReasons[id];
+  return {question:'Which explanation fits your answer?|방금 고른 답을 뒷받침하는 설명은 무엇인가요?|¿Qué explicación justifica tu respuesta?|哪种解释支持你的答案？',correct,choices:shuffle([correct,other]),reason:physicsBridge[id]};
+ }
+ if(row.step===2){
+  if(!numeric[id])return concept(item,true);
+  return calculation(item,true,...row.seed);
+ }
+ return concept(item);
+}
+function addExplanation(){
+ const box=document.createElement('section');
+ box.className='physics-story';
+ const label=document.createElement('h3');
+ label.textContent=localized([
+ 'Picture it|장면을 떠올려요|Imagina la escena|想一想',
+ 'From observation to explanation|관찰에서 원리까지|De la observación al principio|从观察到原理',
+ 'Follow the reasoning|왜 그런지 따라가 볼까요?|Sigue el razonamiento|一步步推理',
+ 'Check the assumptions|조건과 한계 살펴보기|Revisa los supuestos|检查前提'
+ ][band]);
+ const text=document.createElement('p');
+ text.textContent=localized(physicsBridge[lesson[0][1]]);
+ box.append(label,text);
+ $('#panel .lesson .lead').after(box);
+}
+function evidencePanel(q){
+ const id=lesson[0][1],row=evidence[id];
+ const coach=$('#panel .physics-guide');
+ const msg=coach.querySelector('[role=status]');
+ const title=coach.querySelector('strong');
+ const stage=document.createElement('p');
+ stage.className='physics-stage';
+ $('#panel-title').after(stage);
+ const labels=['Predict|개념 판단|Predice|判断','Explain|근거 선택|Justifica|理由','Apply|다른 조건에 적용|Aplica|应用'];
+ const next=coach.querySelector('[data-lesson]');
+ function button(text,action){
+  const b=document.createElement('button');b.type='button';b.textContent=text;
+  b.className='primary';b.onclick=action;msg.after(b);return b;
+ }
+ function refresh(){panel();$('#panel').focus()}
+ function summary(){
+  if(!$('#next-tab')){
+   const practice=document.createElement('button');
+   practice.textContent=localized(tabs[4])+' →';
+   practice.onclick=()=>changeTab(4);coach.append(practice);
+  }
+  stage.textContent=localized(evidenceLabels[evidenceStatus(row)]);
+  title.textContent=localized('Prediction, reason and application checked|개념·근거·적용 세 가지를 확인했어요|Predicción, razón y aplicación comprobadas|判断、理由与应用已完成');
+  msg.textContent=localized(row.errors||row.help?'Try again without opening the solution. Explain one observation aloud first.|관찰한 사실을 먼저 말하고, 이번에는 풀이 없이 다시 해 볼까요?|Explica una observación y vuelve a probar sin ayuda.|先说出观察结果，再独立试一次。':'Explain to a friend what would change if one condition changed.|조건 하나를 바꾸면 결과가 어떻게 달라질지 친구에게 설명해 보세요.|Explica a alguien qué pasaría al cambiar una condición.|向朋友说明改变一个条件会怎样。');
+  const report=document.createElement('p');
+  report.textContent=localized('Retries needed|틀린 횟수|Errores|错误次数')+' '+row.errors+' · '+localized(row.help?'Used help|도움 사용|Con ayuda|已用帮助':'No help opened|도움 열지 않음|Sin ayuda|未用帮助');
+  stage.after(report);
+  button(localized('Check again|다시 확인하기|Repetir|重新检查'),()=>{evidence[id]=freshEvidence();saveEvidence();refresh()});
+  if(next)next.hidden=false;
+ }
+ if(row.step===3){summary();return}
+ if(next)next.hidden=true;
+ stage.textContent=(row.step+1)+' / 3 · '+localized(labels[row.step]);
+ const hint=$('#panel details');
+ $('#next-tab')?.remove();
+ const feedback=$('#feedback');
+ const help=()=>{
+  if(row.step===3||locked)return;
+  row.help=true;saveEvidence();
+ };
+ hint.addEventListener('toggle',()=>{if(hint.open)help()});
+ hint.querySelector('summary').addEventListener('click',()=>{if(!hint.open)help()});
+ coach.querySelector('button:not([data-lesson])').addEventListener('click',help);
+ if(row.step===1){
+  const context=document.createElement('p');
+  context.textContent=localized(lesson[4])+' → '+localized(lesson[5]);stage.after(context);
+ }
+ if(row.step===2)msg.textContent=localized(q.choices?'Look for what changed in this situation.|앞의 상황과 달라진 조건을 찾아봐요.|Busca qué cambió.|找出变化的条件。':'Identify the unknown and its units before calculating.|이번에는 구할 양과 단위를 먼저 정한 뒤 계산해 보세요.|Identifica la incógnita y su unidad.|先找未知量和单位。');
+ const unsure=button(localized('I need a clue|아직 모르겠어요|Necesito una pista|需要提示'),()=>{
+   help();msg.textContent=localized(row.step===2&&!q.choices?q.formula:physicsBridge[id]);
+   msg.scrollIntoView({block:'nearest'});
+ });
+ let locked=false;
+ return ok=>{
+  if(locked)return;
+  if(hint.open)help();
+  row.retry=!ok;
+  if(!ok){
+   row.errors++;
+   const detail=row.step===2
+    ? (q.choices?localized(q.reason):localized('Compare the units and isolate the requested quantity.|단위를 대조하고 구할 양만 식의 한쪽에 남겨 보세요.|Compara las unidades y despeja la incógnita.|核对单位，解出所求量。')+' '+q.formula)
+    :localized(physicsBridge[id]);
+   feedback.textContent=localized(row.step===1?'Recheck your reasoning.|근거를 다시 살펴봐요.|Revisa el motivo.|再想一想理由。':'Try once more.|다시 한 번 생각해 봐요.|Inténtalo otra vez.|再试一次。');
+   msg.textContent=detail;
+   msg.scrollIntoView({block:'nearest'});
+   if(row.errors>=2){title.textContent=localized('Pause and revisit the model|잠깐, 모형에서 다시 확인해 볼까요?|Vuelve al modelo|再看模型');}
+   if(row.errors>=2&&!q.choices){row.help=true;msg.textContent+=' → '+q.work+' = '+num(q.answer)+' '+q.unit;}
+   saveEvidence();return;
+  }
+  locked=true;row.step++;saveEvidence();
+  $('#panel').querySelectorAll('[data-choice],#answer-form button,#response').forEach(el=>el.disabled=true);
+  unsure.remove();hint.hidden=true;
+  feedback.textContent=tr('correct');
+  if(row.step===3){summary();return}
+  title.textContent=localized(evidenceLabels[row.step]);
+  msg.textContent=localized(row.step===1?'Which observation makes that answer convincing?|어떤 관찰이 답을 뒷받침하는지 골라 볼까요?|¿Qué observación apoya tu respuesta?|哪项观察支持答案？':'Now try a different question using the same idea.|이번에는 같은 원리를 다른 문제에 적용해 볼까요?|Aplica la idea a otro problema.|试着应用到另一题。');
+  button(localized(labels[row.step])+' →',refresh).focus({preventScroll:true});
+ };
+}
 function startExercise(q,assessed){
+ const respond=assessed?null:evidencePanel(q);
+ if(!assessed&&!respond)return;
  function mark(ok){
+  if(respond)return respond(ok);
   $('#feedback').textContent=tr(ok?'correct':'retry');
+  const coach=$('.physics-guide [role=status]');
+  if(coach&&!ok)coach.textContent=q.choices?localized(physicsBridge[lesson[0][1]]):localized('Check the units, then use|단위를 확인하고 이 관계식을 써 보세요|Comprueba las unidades y utiliza|先检查单位，再使用')+' · '+q.formula;
+ if(coach&&ok)coach.textContent=localized('What evidence supports your answer? If you can explain it, try the next idea.|어떤 관찰이 답을 뒷받침하나요? 설명할 수 있다면 다음 주제로 넘어가 볼까요?|¿Qué evidencia apoya tu respuesta? Si puedes explicarla, pasa al siguiente tema.|什么证据支持你的答案？能解释清楚就试试下一课。');
   if(ok&&assessed){
    passed.add(index);
    $('#worksheet-progress').textContent=worksheetProgress();
@@ -452,7 +592,7 @@ function startExercise(q,assessed){
 }
 function sidebar(){
  const list=content.filter(item=>+item[0][0]===band);
- $('#sidebar-caption').textContent=tr('solved')+' '+list.filter(item=>done.includes(item[0][1])).length+' / '+list.length;
+ $('#sidebar-caption').textContent=localized('Worksheets|학습지|Fichas|练习单')+' '+list.filter(item=>done.includes(item[0][1])).length+' / '+list.length+' · '+localized('First try|첫 시도 해결|Primer intento|首次答对')+' '+list.filter(item=>evidenceStatus(evidence[item[0][1]])===3).length;
  renderLesson($('#lessons'), list.map((item,i)=>`<button type="button" data-lesson="${item[0][1]}"${item===lesson?' class="on" aria-current="true"':''}><span>${String(i+1).padStart(2,'0')}</span>${esc(localized(item[1]))}${done.includes(item[0][1])?' ✓':''}</button>`).join(''));
 }
 
@@ -464,10 +604,64 @@ function whyNote(item, printing=false){
  const title=localized(whyHeading), body=esc(localized(entry[0]));
  return printing?`<h2>${title}</h2><p>${body}</p>`:`<details><summary>${title}</summary><p>${body}</p></details>`;
 }
+function teacherGuide(){
+ const id=lesson[0][1];
+ const [,target,reason]=physicsPaths.find(row=>row[0]===id);
+ const next=content.find(item=>item[0][1]===target);
+ const box=document.createElement('aside');
+ box.className='physics-guide';
+ const add=(tag,label)=>{
+  const node=document.createElement(tag);
+  node.textContent=localized(label);
+  box.append(node);
+  return node;
+ };
+ if(tab===0){
+  add('strong','Today’s goal · Explain why|오늘의 목표 · 이유까지 설명해 봐요|Meta de hoy · Explica por qué|今天的目标 · 说出理由');
+  add('p',lesson[4]);
+  const status=evidenceStatus(evidence[id]);
+  if(status)add('small',localized('Understanding|이해 확인|Comprensión|理解')+' · '+localized(evidenceLabels[status]));
+  if(status===5)add('p',physicsBridge[id]);
+  if(next)add('small',localized('Where this leads|다음 배움과 연결하기|Para qué sirve|接下来')+' · '+localized(reason));
+  $('#lesson-content h1').after(box);
+ }else if(tab===3||tab===4){
+  add('strong','Can you explain your answer with evidence?|답을 고른 이유를 관찰한 사실로 설명할 수 있나요?|¿Puedes justificar tu respuesta con pruebas?|能用观察到的证据解释答案吗？');
+  const feedback=add('p','Try changing one thing in the model. What stayed the same?|모형에서 한 가지만 바꿔 보세요. 무엇은 그대로였나요?|Cambia una cosa en el modelo. ¿Qué quedó igual?|只改变模型中的一个条件。什么没有变？');
+  feedback.setAttribute('role','status');
+  add('button','Revisit the model|모형 다시 보기|Volver al modelo|再看模型').onclick=()=>changeTab(0);
+  if(next){
+   const link=add('button',localized('Ready? Try|이해했다면 이어서|¿Listo? Explora|准备好了？继续')+' · '+localized(next[1])+' →');
+   link.dataset.lesson=target;
+  }
+  $('#panel').append(box);
+ }
+}
+function bumperLab(){
+ const box=document.createElement('section');
+ box.className='physics-guide';
+ const title=document.createElement('h3'),prompt=document.createElement('p'),label=document.createElement('label');
+ title.textContent=localized('Design a bumper|완충 장치 설계하기|Diseña un parachoques|设计缓冲器');
+ prompt.textContent=localized('A cart loses 12 kg·m/s of momentum. Aim for an average force of at most 30 N. Try two stopping times. Which is the shortest that works? Explain how a softer pad might help.|수레가 멈추며 운동량이 12 kg·m/s만큼 줄어요. 평균 힘의 크기를 30 N 이하로 낮춰 보세요. 정지 시간을 두 가지 이상 시험하면, 목표를 만족하는 가장 짧은 시간은 얼마인가요? 부드러운 패드가 어떻게 도움이 될지도 설명해 보세요.|El carro pierde 12 kg·m/s de momento. Busca una fuerza media de 30 N o menos. Prueba dos tiempos. ¿Cuál es el menor que sirve? ¿Cómo ayudaría una almohadilla blanda?|小车动量减少了 12 kg·m/s。让平均力不超过 30 N。试两种停止时间，找出达标的最短时间。软垫会怎样帮助你？');
+ label.textContent=localized('Stopping time (s)|정지 시간(초)|Tiempo de frenado (s)|停止时间（秒）');
+ const slider=document.createElement('input'),out=document.createElement('output');
+ Object.assign(slider,{type:'range',min:'0.1',max:'0.8',step:'0.1',value:'0.2'});
+ label.append(slider);
+ const trials=new Map();
+ slider.oninput=()=>{
+  const time=Number(slider.value),force=12/time;
+  trials.set(time,time.toFixed(1)+' s → '+force.toFixed(1)+' N '+(force<=30?localized('✓ Meets goal|✓ 목표 달성|✓ Cumple|✓ 达标'):localized('Above limit|기준 초과|Supera el límite|超标')));
+  out.textContent='12 ÷ '+time.toFixed(1)+' = '+force.toFixed(1)+' N\n'+[...trials.values()].join(' · ');
+ };
+ slider.oninput();
+ box.append(title,prompt,label,out);
+ $('#panel .worked-reading').after(box);
+}
 function panel(){
+ document.querySelector('.physics-guide')?.remove();
  const spec=numeric[lesson[0][1]];
  const mode=modelType(lesson), [min,max,step=1]=limits(mode);
- const q=tab===3?concept(lesson):problems[index];
+ const row=tab===3?(evidence[lesson[0][1]]??=freshEvidence()):null;
+ const q=row?evidenceTask(lesson,row):problems[index];
  const controls=`<label for="control"><span>${localized(modelLabels[mode])}</span><output id="setting" for="control">${modelValue}</output></label><input id="control" type="range" min="${min}" max="${max}" step="${step}" value="${modelValue}" aria-describedby="model-output">`;
  const sections=[
   ()=>`<div class="spread6"><figure>${displayModel(lesson,modelValue,controls)}</figure>
@@ -479,7 +673,7 @@ function panel(){
     ${whyNote(lesson)}
     <p class="note">${tr('standard')} · ${esc(headerTitle(lesson))}</p></div>`,
   ()=>examples(lesson).map((example,i)=>`<section><h3>${tr('example')} ${i+1}</h3><div>${questionLine(example)}</div><p class="eq6">${esc(result(example))}</p></section>`).join(''),
-  ()=>exerciseMarkup(q),
+  ()=>row.step===3?'':exerciseMarkup(q),
   ()=>`<div class="row"><p class="note" id="worksheet-progress">${worksheetProgress()}</p>
     ${spec?`<label for="difficulty">${tr('level')}</label> <select id="difficulty"><option value="0">${tr('basic')}</option><option value="1" ${difficulty?'selected':''}>${tr('apply')}</option></select>`:''}
     <button id="regenerate" type="button">${tr('generate')}</button><button id="print-current" type="button">${tr('print')}</button></div>
@@ -495,6 +689,9 @@ function panel(){
   renderLesson($('#model'), g);
   $('#model-output').textContent=readout;
  });
+ if(tab===1)addExplanation();
+ teacherGuide();
+ if(tab===1&&lesson[0][1]==='momentum')bumperLab();
  if(tab>=3)startExercise(q,tab===4);
  $('#regenerate')?.addEventListener('click',()=>{newPractice();panel();$('#regenerate').focus();});
  $('#difficulty')?.addEventListener('change',event=>{difficulty=Number(event.target.value);newPractice();panel();$('#difficulty').focus();});
@@ -540,6 +737,8 @@ function modelAssumption(mode){
  return localized(notes[mode]||'The diagram isolates one relationship. Compare the direction or value before and after a change.|그림은 한 가지 관계를 보여 줘요. 값을 바꾸기 전과 후의 방향 또는 크기를 비교하세요.|El dibujo aísla una relación. Compara el sentido o el valor antes y después de un cambio.|图示只展示一种关系。比较调整前后的方向或数值。');
 }
 function changeTab(next){
+ const row=evidence[lesson[0][1]];
+ if(tab===3&&next<3&&row&&row.step<3){row.help=true;saveEvidence()}
  tab=next;
  document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.tab===tab));
  panel();
