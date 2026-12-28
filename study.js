@@ -29,7 +29,7 @@ function localizeStudy(translate) {
     pin.dataset.onlineOnly='';
     button.before(pin);
     pin.hidden=button.hidden;
-    const message = labels => labels.split('|')[{en:0,ko:1,es:2,zh:3}[document.documentElement.lang.split('-')[0]] ?? 0];
+    const message = labels => FormaI18n.text(labels,FormaI18n.codes.indexOf(document.documentElement.lang));
     const describe = () => {
       status.textContent=message('On iPhone or iPad, save offline in Safari and bookmark this page.|iPhone·iPad는 Safari에서 오프라인 저장 후 이 페이지를 즐겨찾기에 추가하세요.|En iPhone o iPad, guarda sin conexión en Safari y agrega esta página a favoritos.|在 iPhone 或 iPad 上，请用 Safari 离线保存并收藏本页。');
     };
@@ -103,7 +103,8 @@ function localizeStudy(translate) {
           en: 'Could not download HTML.',
           ko: 'HTML을 다운로드하지 못했습니다.',
           es: 'No se pudo descargar el HTML.',
-          zh: '无法下载 HTML。'
+          zh: '无法下载 HTML。',
+          sw: 'Imeshindikana kupakua HTML.'
         };
         status.textContent = messages[document.documentElement.lang.split('-')[0]] || messages.en;
       } finally {
@@ -133,22 +134,7 @@ function addChallenge(container, translate, question, followUp) {
   container.append(section);
 }
 
-// Follow explicit language choices across classrooms, preserving existing defaults.
-document.addEventListener('DOMContentLoaded',()=>{
-  const control=document.querySelector('header select');
-  if (!control) return;
-  const languages=['en','ko','es','zh-Hans'];
-  try {
-    const initial=languages.indexOf(localStorage.getItem('forma-language'));
-    if(initial!==-1 && initial!==control.selectedIndex){
-      control.selectedIndex=initial;
-      control.dispatchEvent(new Event('change',{bubbles:true}));
-    }
-  } catch {}
-  control.addEventListener('change',()=>{
-    try {localStorage.setItem('forma-language',languages[control.selectedIndex]);}catch{}
-  });
-});
+
 
 // Reports contain only the explicitly selected progress fields. No profile,
 // free text or underlying browser storage is copied to the teacher's file.

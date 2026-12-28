@@ -93,7 +93,7 @@ id('files').onchange=async e=>{
    const data=JSON.parse(await f.text());
    const {course,language,version,responses}=data;
    const reportId=typeof data.reportId==='string'&&/^[0-9a-f]{32}$/.test(data.reportId)?data.reportId:null;
-   if(typeof course!=='string'||!Object.hasOwn(titles,course)||version!=='2.1'||!['ko','en','es','zh-Hans'].includes(language))throw Error();
+   if(typeof course!=='string'||!Object.hasOwn(titles,course)||version!=='2.1'||!['ko','en','es','zh-Hans','sw-UG'].includes(language))throw Error();
    if(metrics[course]){
     const values={};
     for(const [key,max] of metrics[course]){

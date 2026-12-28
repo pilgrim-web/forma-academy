@@ -33,10 +33,10 @@
     ['At your own pace|내 속도로 공부해요|A tu ritmo|按自己的节奏学习','Choose a course and level. Start anywhere and return to your work in the same browser.|과목과 수준을 고르고 원하는 단원부터 시작하세요. 같은 브라우저에서 이어서 공부할 수 있어요.|Elige materia y nivel. Empieza donde quieras y continúa en el mismo navegador.|选择科目和级别，从感兴趣的单元开始。在同一浏览器中接着学。'],
     ['Learning resources|다양한 자료로 익혀요|Recursos para aprender|多种学习资源','Explore models and check your reasoning with worked examples.|그래프와 모형을 움직여 보세요. 예제와 풀이로 내 생각을 확인해요.|Explora gráficas y modelos y revisa ejemplos resueltos.|操作图表和模型，再用例题解析检验思路。'],
     ['Learn offline|인터넷 없이도 배워요|Sin conexión|离线学习','Select Save offline before leaving coverage. Reopen the saved link in remote areas.|인터넷이 될 때 수업에서 ‘오프라인 저장’을 누르고 저장본을 즐겨찾기에 추가하세요. 산간이나 외딴 지역에서도 열 수 있어요.|Pulsa Guardar sin conexión y añade la copia a favoritos antes de viajar. Podrás abrirla incluso en zonas remotas.|联网时点击“离线保存”，把保存的课程加入书签。在偏远山区也能打开。'],
-    ['Four languages|네 언어로 만나요|Cuatro idiomas|四种语言','Use the top menu to study in English, Korean, Spanish or Simplified Chinese.|화면 위에서 영어, 한국어, 스페인어, 중국어 간체 중 편한 언어를 고르세요. 언어를 바꿔도 같은 단원에서 계속 배워요.|Elige inglés, coreano, español o chino simplificado arriba. Cambia de idioma sin perder tu lugar.|在顶部选择英语、韩语、西班牙语或简体中文。切换语言后仍可留在当前单元。']
+    ['Five languages|다섯 언어로 만나요|Cinco idiomas|五种语言','Use the top menu to study in English, Korean, Spanish, Simplified Chinese or Swahili.|화면 위에서 영어, 한국어, 스페인어, 중국어 간체, 스와힐리어 중 편한 언어를 고르세요. 언어를 바꿔도 같은 단원에서 계속 배워요.|Elige inglés, coreano, español, chino simplificado o suajili arriba. Cambia de idioma sin perder tu lugar.|在顶部选择英语、韩语、西班牙语、简体中文或斯瓦希里语。切换语言后仍可留在当前单元。']
   ];
   function render(){
-    const t=v=>v.split('|')[picker.selectedIndex];
+    const t=v=>FormaI18n.text(v,picker.selectedIndex);
     document.documentElement.lang=picker.value;
     document.title='Forma Academy — '+t('Courses|학습 과정|Cursos|课程');
     picker.setAttribute('aria-label',t('Language|언어|Idioma|语言'));
@@ -80,13 +80,6 @@
     document.querySelector('#coordinate').setAttribute('aria-label',t('Vertex|꼭짓점 좌표|Vértice|顶点坐标'));
     if(graph)drawParabola();
   }
-  try {
-    const lang=localStorage.getItem('forma-language');
-    if([...picker.options].some(o=>o.value===lang))picker.value=lang;
-  } catch {}
-  picker.onchange=()=>{
-    try {localStorage.setItem('forma-language',picker.value);}catch{}
-    render();
-  };
+  picker.onchange=render;
   render();
 })();
