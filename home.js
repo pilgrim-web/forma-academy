@@ -36,7 +36,7 @@
       title.textContent=t(label);p.textContent=t(body);card.append(title,p);return card;
     }));
     for(const [course,name] of Object.entries(courseNames)){
-      const link=document.querySelector('.course-heading[href="'+course+'.html"]');
+      const link=document.querySelector('.course-heading[data-course="'+course+'"]');
       link.querySelector('h3').textContent=t(name);
       link.querySelector('p').textContent=t(descriptions[course]);
     }
@@ -44,7 +44,7 @@
       document.querySelectorAll(selector).forEach(node=>node.textContent=t(value));
     }
     const h=document.getElementById('hero-title');
-    h.firstChild.textContent=t('Explore ideas.|수학·물리·돈과 경제를|Explora ideas.|动手探索，');
+    h.firstChild.textContent=t('Explore ideas.|일곱 과목을|Explora ideas.|动手探索，');
     h.querySelector('em').textContent=t('See how they work.|눈으로 이해해요.|Ponlas a prueba.|看懂原理。');
     document.querySelector('.hero-actions a').firstChild.textContent=t('Explore all seven courses|일곱 과목 둘러보기|Ver las siete materias|浏览全部七门课程')+' ';
     const levels=['Elementary|초등|Primaria|小学','Middle|중등|Secundaria|初中','High|고등|Preparatoria|高中','Advanced|고등 심화|Avanzado|高中进阶'];
