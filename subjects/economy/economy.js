@@ -37,6 +37,10 @@ const drafts = saved.drafts && typeof saved.drafts === 'object' ? saved.drafts :
 const choices = {};
 const checked = {};
 
+const availableWeek=n=>lessonVisible('economy','week-'+n);
+const firstWeek=n=>visibleNumber('economy','week-',n,Math.ceil(n/6)*6);
+const previousWeek=()=>visibleNumber('economy','week-',number-1,1,-1);
+const nextWeek=()=>visibleNumber('economy','week-',number+1,economyWeeks.length);
 function route() {
   const match = location.hash.match(/^#week-(\d{1,2})(?:-(reader|practice|assessment|teacher))?$/i);
   if (match && economyWeeks[Number(match[1]) - 1]) {
@@ -51,6 +55,7 @@ let { number, tab } = route() || {
   tab: Object.hasOwn(sections, savedTab) ? savedTab : 'lesson'
 };
 
+if(!availableWeek(number))number=firstWeek(number)||visibleNumber('economy','week-',1,18);
 function persist() {
   try {
     localStorage.setItem(storageKey, JSON.stringify({ week: number, tab, language, large, marks, drafts }));
@@ -317,7 +322,7 @@ const views = { lesson, reader, practice, assessment, teacher };
 
 function relatedLessons() {
   const paths = economyConnections.map(([path]) => path.split(' → ').map(Number));
-  const related = new Set(paths.filter(path => path.includes(number)).flat().filter(value => value !== number));
+  const related = new Set(paths.filter(path => path.includes(number)).flat().filter(value => value !== number && availableWeek(value)));
   if (!related.size) return '';
   return '<div class="source-links"><span>' + escape(translate('Related lessons|관련 주차|Clases relacionadas|相关课程')) + '</span>' +
     [...related].map(value => '<a href="#week-' + value + '" title="' + escape(readingTitle(value)) + '">' +
@@ -325,6 +330,10 @@ function relatedLessons() {
 }
 
 function navigate(next, nextTab, updateHistory = true) {
+  if(!availableWeek(next)){
+    history.replaceState(null,'',hash());
+    return;
+  }
   if (next === number && nextTab === tab) return;
   number = next;
   tab = nextTab;
@@ -341,12 +350,12 @@ function hash() {
 
 function renderSidebar() {
   const first = Math.floor((number - 1) / 6) * 6 + 1;
-  renderLesson(query('#economy-levels'), [1, 7, 13].map(start => {
+  renderLesson(query('#economy-levels'), [1, 7, 13].filter(firstWeek).map(start => {
     const label = translate('Weeks {a}–{b}|{a}–{b}주|Semanas {a}–{b}|第 {a}–{b} 周').replace('{a}', start).replace('{b}', start + 5);
-    return '<button type="button" data-week="' + start + '"' + (first === start ? ' class="on" aria-current="true"' : '') + '>' + escape(label) + '</button>';
+    return '<button type="button" data-week="' + firstWeek(start) + '"' + (first === start ? ' class="on" aria-current="true"' : '') + '>' + escape(label) + '</button>';
   }).join(''));
   const lessons = query('#lessons');
-  renderLesson(lessons, economyWeeks.slice(first - 1, first + 5).map(week =>
+  renderLesson(lessons, economyWeeks.slice(first - 1, first + 5).filter(w=>availableWeek(w.number)).map(week =>
     '<button type="button" data-week="' + week.number + '"' + (week.number === number ? ' class="on" aria-current="true"' : '') +
     '><span>' + String(week.number).padStart(2, '0') + '</span>' + escape(readingTitle(week.number)) +
     (marks[week.number] ? ' ✓' : '') + '</button>').join(''));
@@ -379,8 +388,8 @@ function render() {
     '<button type="button" class="reader-size" data-action="large" aria-pressed="' + large + '" aria-label="' +
       escape(translate('Larger type|큰 글씨|Texto grande|大字')) + '">' + (large ? 'A−' : 'A+') + '</button></div>' +
     '<div class="pane6" id="lesson-panel">' + views[tab](week, copy) + '</div>' + relatedLessons() +
-    '<div class="row lesson-pager"><div>' + (number > 1 ? weekButton(number - 1, translate('← Previous week|← 이전 주|← Semana anterior|← 上一周')) : '') +
-    '</div><div>' + (number < economyWeeks.length ? weekButton(number + 1, translate('Next week →|다음 주 →|Siguiente semana →|下一周 →')) : '') + '</div></div>');
+    '<div class="row lesson-pager"><div>' + (previousWeek() ? weekButton(previousWeek(), translate('← Previous week|← 이전 주|← Semana anterior|← 上一周')) : '') +
+    '</div><div>' + (nextWeek() ? weekButton(nextWeek(), translate('Next week →|다음 주 →|Siguiente semana →|下一周 →')) : '') + '</div></div>');
   if(number===1 && tab==='lesson')addChallenge(query('#lesson-panel'),translate,
     'A school has room for one garden. Students prefer vegetables, then flowers, then grass. What is the opportunity cost of choosing vegetables?|학교에 텃밭 한 곳을 만들 수 있어요. 학생들은 채소, 꽃, 잔디 순으로 선호해요. 채소를 선택할 때의 기회비용은 무엇인가요?|Solo cabe un jardín. Se prefieren verduras, luego flores y por último césped. ¿Cuál es el costo de oportunidad de elegir verduras?|学校只有一块地，大家依次喜欢蔬菜、花和草坪。选择蔬菜的机会成本是什么？',
     'It is the value of the best alternative forgone, the flowers. Do not add all the options. What if flowers cannot grow here?|포기한 대안 중 가장 좋은 꽃밭의 가치예요. 모든 대안을 더하지 않아요. 꽃을 기를 수 없다면 어떻게 달라질까요?|Es el valor de la mejor opción descartada, las flores. No sumes todas las opciones. ¿Y si no pudieran crecer flores?|是放弃的最佳选择，也就是种花的价值，不是所有选项之和。如果花种不活呢？');
@@ -427,7 +436,7 @@ function openMaterials() {
     materialLink(pdfPath(number), weekLabel(number) + ' · ' + translate('Print packet (PDF)|인쇄용 자료 (PDF)|Material imprimible (PDF)|打印资料（PDF）')) +
     '</p><ul class="materials-list">' + courseFiles.map(([path, label]) => '<li>' + materialLink(path, translate(label)) + '</li>').join('') +
     '</ul><details><summary>' + escape(translate('All 18 weekly PDFs|18주 PDF 전체 목록|Los 18 PDF semanales|全部 18 周 PDF')) +
-    '</summary><ul class="chapter-files">' + economyWeeks.map(week => '<li>' + materialLink(pdfPath(week.number), weekLabel(week.number)) + '</li>').join('') +
+    '</summary><ul class="chapter-files">' + economyWeeks.filter(w=>availableWeek(w.number)).map(week => '<li>' + materialLink(pdfPath(week.number), weekLabel(week.number)) + '</li>').join('') +
     '</ul></details>') + '<div class="tail6">' + action(translate('Print this screen|현재 화면 인쇄|Imprimir esta pantalla|打印当前页面'), 'print', true) + '</div>');
   dialog.showModal();
 }
@@ -504,7 +513,7 @@ window.addEventListener('hashchange', () => {
 });
 
 render();
-if (!location.hash) history.replaceState(null, '', hash());
+if (!location.hash || !availableWeek(route()?.number)) history.replaceState(null, '', hash());
 
 query('#progress-export').onclick=()=>exportProgress('economy',{
   week:number,

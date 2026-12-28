@@ -454,8 +454,8 @@ document.documentElement.lang=langs[L];$('#lang').selectedIndex=L
 localizeStudy(T)
 $('#lang').setAttribute('aria-label', T('Language|언어|Idioma|语言'))
 $('#outline').textContent=T('Course outline|학습 목차|Temario|课程目录')
-renderLesson($('#course'), (standalone8<0?[0,1,2]:[standalone8]).map(c=>'<optgroup label="'+T(schools8[c])+'">'+years8[c].map(j=>'<option value="'+(j*12)+'" '+(j===year(k)?'selected':'')+'>'+schoolName8(j*12)+' · '+T(tracks[j])+'</option>').join('')+'</optgroup>').join(''))
-renderLesson($('#lessons'), topics.map(([s],j)=>year(j)!==year(k)?'':'<button data-k="'+j+'"'+(k===j?' class="on" aria-current="true"':'')+'><span>'+ordinal(j)+'</span>'+T(s)+'</button>').join(''))
+renderLesson($('#course'), (standalone8<0?[0,1,2]:[standalone8]).map(c=>'<optgroup label="'+T(schools8[c])+'">'+years8[c].filter(j=>year(openMath(j*12))===j).map(j=>'<option value="'+(j*12)+'" '+(j===year(k)?'selected':'')+'>'+schoolName8(j*12)+' · '+T(tracks[j])+'</option>').join('')+'</optgroup>').join(''))
+renderLesson($('#lessons'), topics.map(([s],j)=>!lessonVisible("math","lesson-"+j)||year(j)!==year(k)?'':'<button data-k="'+j+'"'+(k===j?' class="on" aria-current="true"':'')+'><span>'+ordinal(j)+'</span>'+T(s)+'</button>').join(''))
 $('#course').onchange=e=>visit(+e.target.value)
 let [title]=topics[k]
 document.title=T(title)+' · Forma Academy'
@@ -609,8 +609,12 @@ function buildUnits(){
  chapters.push({lead:u.meaning,vocab:words[i][0].split("|").map((w,l)=>w+"　"+words[i][1]+"<br>"+how.split('|')[l]+'<br>'+domain).join("|"),hint:u.tip,steps,examples,tips:[['Watch out|틀리기 쉬운 부분|Cuidado|注意',u.tip,u.bridge],['Allowed values|값의 조건|Valores permitidos|取值范围','Check the sign of each input.|거꾸로 구한 값이 아래 조건에 맞는지도 살펴보세요.|Revisa los signos y las condiciones.|检查结果是否符合条件。',domain]]})
  })
 }
+function openMath(j){
+ const first=Math.floor(j/12)*12;
+ return visibleNumber('math','lesson-',j,first+11) ?? visibleNumber('math','lesson-',first,first+11) ?? visibleNumber('math','lesson-',0,topics.length-1);
+}
 function visit(j, updateLocation=true){end9();
- if(j===k)return
+ j=openMath(j);if(j===k)return
  sheets[k]={code8,set,marks,answers,page,size,n,d}
  k=j
  if(updateLocation && location.hash!=='#lesson-'+j)history.pushState(null,'','#lesson-'+j)
@@ -877,6 +881,7 @@ function paper8(){
  if(!$('#code8').reportValidity())return
  const scope=$('#scope8').value,kind=+btn.dataset.pdf,level=+$('#level8').value,per=+$('#per8').value,code=+$('#code8').value,count=+$('#count8').value
  let list=scope==='all'?years8[c].flatMap(t=>Array.from({length:12},(_,i)=>12*t+i)):scope==='grade'?Array.from({length:12},(_,i)=>year(k)*12+i):[k]
+ list=list.filter(j=>lessonVisible("math","lesson-"+j))
  const status=$('#paperStatus'),panel=$('#sheetOpts'),link=$('#again8')
  panel.inert=true;link.hidden=true
  const file='Linkers-'+ids8[c]+'-'+scope+'-'+(years8[c].indexOf(year(k))+1)+'-'+ordinal(k)+'-'+['Guide','Practice','Answers','Hints'][kind]+'-'+langs[L]+'-L'+level+'-'+(scope==='current'&&!code8?'LIVE':code)+'.pdf'
@@ -1069,6 +1074,8 @@ user=name
 let a=readProgress('forma2:'+user)||(!user&&readProgress('forma1'))||{}
 ;({code8=0,L=L,k=years8[Math.max(0,standalone8)][0]*12,d=1,n=k>=84?10:100,set=[],size=10,page=0,answers={},marks={},events=[],goals=[10,30,150,1500],sheets={}}=a)
 if(a.i){let missed=(a.wrong||[]).map(q=>q[0]);for(let j=0;j<a.i;j++){let q=set[j];marks[j]=!missed.includes(q[0]);if(marks[j])answers[j]=[q[1],q[3]]}page=Math.floor(Math.min(a.i,set.length-1)/size)}
+initialLesson=openMath(initialLesson>=0?initialLesson:k)
+if(/^#lesson-\d+$/.test(location.hash))history.replaceState(null,'','#lesson-'+initialLesson)
 if(initialLesson>=0&&initialLesson!==k)visit(initialLesson,false)
 else render()}
 function showDialog(){
@@ -1359,7 +1366,10 @@ render();if(set.length)$('#practice').scrollIntoView()
 }
 window.addEventListener('hashchange',()=>{
  const lesson=linkedLesson()
- if(lesson>=0)visit(lesson,false)
+ if(lesson>=0){
+   visit(lesson,false)
+   if(lesson!==k)history.replaceState(null,'','#lesson-'+k)
+ }
 })
 loadProfile('',linkedLesson())
 if(!location.hash)history.replaceState(null,'','#lesson-'+k)

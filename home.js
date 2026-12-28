@@ -1,9 +1,20 @@
 'use strict';
 (() => {
   const picker=document.getElementById('home-language');
+  const grid=document.querySelector('.course-grid');
+  const cards=document.getElementById('course-cards').content;
+  for(const card of [...cards.querySelectorAll('.course-card')]){
+    const key=card.querySelector('.course-heading').dataset.course;
+    if(!publishedCourses.includes(key))continue;
+    grid.append(card);
+    for(const link of card.querySelectorAll('.course-levels a')){
+      if(!lessonVisible(key,link.hash.slice(1)))link.hash='';
+    }
+  }
+  document.getElementById('course-cards').remove();
   const labels={
     '.skip-link':'Skip to content|본문으로 건너뛰기|Ir al contenido|跳到正文',
-    '.hero-copy > p':'Choose one of seven courses and a level that suits you. Explore a model, try a problem and check your reasoning at your own pace.|일곱 과목 중 하나를 고르고 나에게 맞는 수준에서 시작하세요. 모형을 움직이고 문제를 풀며 내 속도로 배울 수 있어요.|Elige una de las siete materias y tu nivel. Explora modelos, resuelve problemas y comprueba tus ideas a tu ritmo.|从七门课程中选择适合自己的科目和级别。操作模型，尝试解题，按自己的节奏检验思路。',
+    '.hero-copy > p':'Choose a course and a level that suits you. Explore a model, try a problem and check your reasoning at your own pace.|과목을 고르고 나에게 맞는 수준에서 시작하세요. 모형을 움직이고 문제를 풀며 내 속도로 배울 수 있어요.|Elige una materia y tu nivel. Explora modelos, resuelve problemas y comprueba tus ideas a tu ritmo.|选择适合自己的科目和级别。操作模型，尝试解题，按自己的节奏检验思路。',
     '.graph-caption h2':'Vertex of a parabola|이차함수의 꼭짓점|Vértice de una parábola|抛物线的顶点',
     'label[for="vertex"]':'Vertex x-coordinate|꼭짓점의 x좌표|Coordenada x del vértice|顶点的横坐标',
     '.footer-links a:first-child':'Give with Zelle|Zelle 후원|Donar con Zelle|通过 Zelle 捐赠',
@@ -20,7 +31,7 @@
   };
   const guide=[
     ['At your own pace|내 속도로 공부해요|A tu ritmo|按自己的节奏学习','Choose a course and level. Start anywhere and return to your work in the same browser.|과목과 수준을 고르고 원하는 단원부터 시작하세요. 같은 브라우저에서 이어서 공부할 수 있어요.|Elige materia y nivel. Empieza donde quieras y continúa en el mismo navegador.|选择科目和级别，从感兴趣的单元开始。在同一浏览器中接着学。'],
-    ['Learning resources|다양한 자료로 익혀요|Recursos para aprender|多种学习资源','Explore models, listen to music and check your reasoning with worked examples.|그래프와 모형을 움직이고 음악을 들어 보세요. 예제와 풀이로 내 생각을 확인해요.|Explora gráficas y modelos, escucha música y revisa ejemplos resueltos.|操作图表和模型，聆听音乐，再用例题解析检验思路。'],
+    ['Learning resources|다양한 자료로 익혀요|Recursos para aprender|多种学习资源','Explore models and check your reasoning with worked examples.|그래프와 모형을 움직여 보세요. 예제와 풀이로 내 생각을 확인해요.|Explora gráficas y modelos y revisa ejemplos resueltos.|操作图表和模型，再用例题解析检验思路。'],
     ['Learn offline|인터넷 없이도 배워요|Sin conexión|离线学习','Select Save offline before leaving coverage. Reopen the saved link in remote areas.|인터넷이 될 때 수업에서 ‘오프라인 저장’을 누르고 저장본을 즐겨찾기에 추가하세요. 산간이나 외딴 지역에서도 열 수 있어요.|Pulsa Guardar sin conexión y añade la copia a favoritos antes de viajar. Podrás abrirla incluso en zonas remotas.|联网时点击“离线保存”，把保存的课程加入书签。在偏远山区也能打开。'],
     ['Four languages|네 언어로 만나요|Cuatro idiomas|四种语言','Use the top menu to study in English, Korean, Spanish or Simplified Chinese.|화면 위에서 영어, 한국어, 스페인어, 중국어 간체 중 편한 언어를 고르세요. 언어를 바꿔도 같은 단원에서 계속 배워요.|Elige inglés, coreano, español o chino simplificado arriba. Cambia de idioma sin perder tu lugar.|在顶部选择英语、韩语、西班牙语或简体中文。切换语言后仍可留在当前单元。']
   ];
@@ -36,6 +47,7 @@
       title.textContent=t(label);p.textContent=t(body);card.append(title,p);return card;
     }));
     for(const [course,name] of Object.entries(courseNames)){
+      if(!publishedCourses.includes(course))continue;
       const link=document.querySelector('.course-heading[data-course="'+course+'"]');
       link.querySelector('h3').textContent=t(name);
       link.querySelector('p').textContent=t(descriptions[course]);
@@ -44,24 +56,26 @@
       document.querySelectorAll(selector).forEach(node=>node.textContent=t(value));
     }
     const h=document.getElementById('hero-title');
-    h.firstChild.textContent=t('Explore ideas.|일곱 과목을|Explora ideas.|动手探索，');
+    h.firstChild.textContent=t('Explore ideas.|다양한 과목을|Explora ideas.|动手探索，');
     h.querySelector('em').textContent=t('See how they work.|눈으로 이해해요.|Ponlas a prueba.|看懂原理。');
-    document.querySelector('.hero-actions a').firstChild.textContent=t('Explore all seven courses|일곱 과목 둘러보기|Ver las siete materias|浏览全部七门课程')+' ';
+    document.querySelector('.hero-actions a').firstChild.textContent=t('Explore courses|과목 둘러보기|Ver las materias|浏览课程')+' ';
     const levels=['Elementary|초등|Primaria|小学','Middle|중등|Secundaria|初中','High|고등|Preparatoria|高中','Advanced|고등 심화|Avanzado|高中进阶'];
     const counts=['156 lessons|156개 단원|156 lecciones|156课','38 lessons|38개 단원|38 lecciones|38课','18 weeks · 36 sessions|18주 · 36차시|18 semanas · 36 clases|18周 · 36课时'];
-    document.querySelectorAll('.course-levels').forEach((row,i)=>{
+    document.querySelectorAll('.course-levels').forEach(row=>{
+      const key=row.closest('section').querySelector('.course-heading').dataset.course;
+      const i=Object.keys(courseNames).indexOf(key);
       row.setAttribute('aria-label',row.closest('section').querySelector('h3').textContent);
       if(i>=3){
         row.querySelectorAll('a').forEach((a,j)=>{
           const range=['4–6','7–9','10–12'][j];
           a.textContent=t('Grades '+range+'|'+range+'학년|Grados '+range+'|'+range+'年级');
         });
-        row.querySelector('small').textContent=t('108 units · draft|108개 단원 · 검토본|108 unidades · borrador|108课草稿');
+        row.querySelector('small').textContent=t('108 units · draft|108개 단원 · 검토본|108 unidades · borrador|108课草稿').replace('108',108-publication[key].hiddenLessons.length);
         return;
       }
       if(i!==2)row.querySelectorAll('a').forEach((a,j)=>a.textContent=t(levels[j]));
       else row.querySelectorAll('a').forEach((a,j)=>a.textContent=t('Weeks ||Semanas |第')+[1,7,13][j]+'–'+[6,12,18][j]+t('|주||周'));
-      row.querySelector('small').textContent=t(counts[i]);
+      row.querySelector('small').textContent=t(counts[i]).replace(/\d+/g,n=>Number(n)-publication[key].hiddenLessons.length*(n==='36'?2:1));
     });
     document.querySelector('#coordinate').setAttribute('aria-label',t('Vertex|꼭짓점 좌표|Vértice|顶点坐标'));
     if(graph)drawParabola();

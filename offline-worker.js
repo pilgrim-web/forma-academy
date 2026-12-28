@@ -1,7 +1,8 @@
 // Only explicitly saved course documents in this deployment are available offline.
 const scope = new URL(self.registration.scope);
 const shelf = 'forma-courses-v1-' + scope.pathname;
-const courses = ['math','physics','economy','philosophy','communication','music','biology'];
+importScripts('./publication.js');
+const courses=Object.keys(publication).filter(key=>publication[key].status==='published');
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',event=>{
   const request=event.request;
