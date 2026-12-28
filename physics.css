@@ -39,3 +39,14 @@
 .physics-story h3,.physics-story p { margin:.3em 0 }
 .physics-stage { font-weight:700; color:var(--accent-hover); margin:0 0 .8em }
 .physics-guide [role=status] { line-height:1.75; white-space:pre-line }
+
+.physics-inquiry { margin:1.25em 0; padding:clamp(12px,2vw,24px); background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); line-height:1.75; overflow-wrap:anywhere }
+.physics-inquiry h3,.physics-inquiry h4 { color:var(--accent-hover); margin:0 0 .5em }
+.physics-inquiry .eq6 { white-space:pre-wrap; margin:1em 0; overflow-wrap:anywhere }
+.physics-inquiry label { display:block; margin:.6em 0; font-weight:500 }
+.physics-inquiry input:not([type=checkbox]) { display:block; width:10em; max-width:100%; margin:.5em 0; padding:.5em; border:1px solid var(--line); border-radius:6px; font:inherit }
+.physics-inquiry textarea { display:block; width:100%; box-sizing:border-box; margin:.5em 0; padding:.65em; font:inherit; resize:vertical; border:1px solid var(--line); border-radius:6px }
+.physics-inquiry small { display:block; color:var(--muted) }
+.physics-inquiry input[type=checkbox] { margin-right:.6em; accent-color:var(--accent) }
+.physics-inquiry summary { cursor:pointer; font-weight:650; color:var(--accent-hover) }
+.physics-inquiry [role=status]:not(:empty) { padding:.65em; border-left:3px solid var(--accent) }

@@ -507,6 +507,13 @@ function evidencePanel(q){
   report.textContent=localized('Retries needed|틀린 횟수|Errores|错误次数')+' '+row.errors+' · '+localized(row.help?'Used help|도움 사용|Con ayuda|已用帮助':'No help opened|도움 열지 않음|Sin ayuda|未用帮助');
   stage.after(report);
   button(localized('Check again|다시 확인하기|Repetir|重新检查'),()=>{evidence[id]=freshEvidence();saveEvidence();refresh()});
+  if(physicsCases[id]){
+   const revisit=button(localized('Explain a new case|새 상황을 설명해 보기|Explica otro caso|解释新情境'),()=>{
+    changeTab(1);
+    $('.physics-inquiry').scrollIntoView({block:'start'});
+   });
+   revisit.classList.remove('primary');
+  }
   if(next)next.hidden=false;
  }
  if(row.step===3){summary();return}
@@ -618,7 +625,17 @@ function teacherGuide(){
  };
  if(tab===0){
   add('strong','Today’s goal · Explain why|오늘의 목표 · 이유까지 설명해 봐요|Meta de hoy · Explica por qué|今天的目标 · 说出理由');
-  add('p',lesson[4]);
+  add('p',physicsCases[id]?.[0]||lesson[4]);
+  if(physicsCases[id]){
+   const recall=add('details','');
+   const summary=document.createElement('summary');
+   summary.textContent=localized('Before you start|먼저 알아둘 것|Antes de empezar|课前回顾');
+   const reminder=document.createElement('p');
+   reminder.textContent=localized(physicsRecall[physicsPrerequisites[id]]);
+   recall.append(summary,reminder);
+   const explore=add('button','Work through the case|사례로 원리 알아보기|Analizar el caso|探究案例');
+   explore.onclick=()=>{changeTab(1);$('.physics-story').scrollIntoView({block:'start'})};
+  }
   const status=evidenceStatus(evidence[id]);
   if(status)add('small',localized('Understanding|이해 확인|Comprensión|理解')+' · '+localized(evidenceLabels[status]));
   if(status===5)add('p',physicsBridge[id]);
@@ -689,7 +706,14 @@ function panel(){
   renderLesson($('#model'), g);
   $('#model-output').textContent=readout;
  });
- if(tab===1)addExplanation();
+ if(tab===1){
+  addExplanation();
+  if(physicsCases[lesson[0][1]]){
+   const block=inquiryBlock(lesson[0][1],localized);
+   $('#panel .worked-reading').after(block);
+   $('#panel .lesson > ol')?.remove();
+  }
+ }
  teacherGuide();
  if(tab===1&&lesson[0][1]==='momentum')bumperLab();
  if(tab>=3)startExercise(q,tab===4);
