@@ -1,0 +1,15 @@
+main{max-width:860px;margin:auto;padding:clamp(14px,4vw,40px);word-break:keep-all;overflow-wrap:anywhere}
+header,nav,ol{margin-bottom:20px}nav,ol{display:flex;gap:8px;flex-wrap:wrap}
+ol{list-style:none;padding:0}li{flex:1;min-width:86px;border-top:4px solid #dad8e6;padding-top:8px;font-size:14px}
+li[aria-current],li.done{border-color:var(--accent);color:var(--accent)}
+article,#award{padding:clamp(16px,4vw,36px);background:white;border-radius:16px;margin-top:16px}
+h1{font-size:clamp(25px,5vw,36px)}h2{font-size:22px;margin:0 0 12px}
+button,input,textarea{font:inherit;border:1px solid #cbc9dc;padding:10px 14px;border-radius:9px;background:white;max-width:100%}
+button{cursor:pointer;color:var(--accent);font-weight:650}button:hover,button[aria-pressed=true],article button,#print{background:var(--accent);color:white}
+textarea,input[type=number]{display:block;width:100%;margin:6px 0 16px}textarea{min-height:105px}
+.notice,small{color:#57556c;font-size:14px}blockquote,details{padding:16px;background:#f1efff;margin:16px 0;border-radius:10px;white-space:pre-line}
+summary{cursor:pointer}label{display:block;margin:15px 0}input[type=checkbox]{width:18px;height:18px}
+#paper{text-align:center;color:#16483d;border:4px double #aa8749;padding:6%;margin-top:25px;background:#fffdf6}
+#paper b{color:#826328}#paper h2{font:normal clamp(28px,5vw,48px) Georgia;margin:24px auto 8px}#paper h3{font-size:30px;margin:20px auto}#paper small{display:block;margin-top:22px}
+@page{size:A4 landscape;margin:14mm}
+@media print{body,main,#award{background:white;padding:0;max-width:none}body:has(#award:not([hidden])) main>:not(#award),#award label,#print{display:none}#paper{margin:0;padding:32px}}

@@ -472,6 +472,10 @@
     document.querySelector('h1').textContent=title;
     write('goal',goal);
     write('scene',scene);
+    if(activity.key==='biology'){
+      el('scene').parentElement.querySelector('.authored-lesson')?.remove();
+      if(state.lang==='ko')el('scene').before(authoredLesson('biology',unit));
+    }
 
     write('record',t(activity.key==='biology'?'Deeper inquiry|심화 탐구|Exploración a fondo|深入探究':'My thinking|생각 기록|Mis ideas|我的想法'));
     el('questions').replaceChildren();

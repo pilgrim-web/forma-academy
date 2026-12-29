@@ -150,3 +150,72 @@ function exportProgress(course, fields) {
   link.remove();
   setTimeout(()=>URL.revokeObjectURL(link.href),30000);
 }
+
+// Only the full Korean classroom has the separate topic course available.
+document.addEventListener('DOMContentLoaded',()=>{
+  const id=location.pathname.split('/').pop().replace(/\.html$/,'');
+  const topics=new Map([['math','일차함수'],['physics','힘과 운동'],['biology','자연선택'],['economy','생산성']]);
+  if(['math','physics'].includes(id)&&new URLSearchParams(location.search).get('read')==='1'){
+    document.querySelector('.menu6 [data-tab="1"]')?.click();
+  }
+  const main=document.querySelector('main.study-layout');
+  if(!topics.has(id)||!main||document.documentElement.dataset.standalone)return;
+  const panel=document.createElement('div');
+  panel.className='shell progress-tools';
+  const link=document.createElement('a');
+  link.href='pathways.html#'+id;
+  link.textContent=topics.get(id)+' · 주제 학습과 평가, 수료증 ↗';
+  link.target='_blank';link.rel='noopener';
+  const full=document.createElement('a');
+  full.textContent='학년별 과정 · 퀴즈와 중간·기말평가 ↗';
+  full.target='_blank';full.rel='noopener';
+  const destination=()=>{
+    let hash=location.hash.slice(1);
+    if(id==='economy')hash=hash.replace(/^(week-\d+)(.*)$/,(_,week,tab)=>week+(['-practice','-assessment'].includes(tab)?'-practice':'-reader'));
+    full.href='curriculum.html#'+id+'-unit-'+hash;
+  };
+  destination();
+  full.addEventListener('focus',destination);
+  full.addEventListener('pointerdown',destination);
+  full.addEventListener('click',destination);
+  panel.append(full,document.createTextNode('　'),link);main.after(panel);
+  const update=()=>{panel.hidden=document.documentElement.lang!=='ko'};
+  new MutationObserver(update).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  update();
+});
+
+// The Korean edition is assembled with text nodes, including in standalone HTML.
+function authoredLesson(subject,key){
+  const row=koreanTextbook[key];
+  const box=document.createElement('section');
+  box.className='authored-lesson';
+  box.dataset.unit=key;
+  const put=(parent,tag,content)=>{
+    const node=document.createElement(tag);
+    node.textContent=content;
+    parent.append(node);
+    return node;
+  };
+  const [read,activity,explain,review]=row.minutes;
+  const grade=row.grade==='K'?'K':row.grade+'학년';
+  const heading=subject==='economy'?(key.endsWith('A')?'사료로 읽는 경제':'자료로 판단하기'):row.title;
+  put(box,'small',grade+' 권장　·　'+(read+activity+explain)+'분 계획');
+  put(box,'h3',heading);
+  const plan=put(box,'details','');
+  put(plan,'summary','준비할 내용과 시간 배분');
+  put(plan,'p',row.ready);
+  put(plan,'p','읽기 '+read+'분 · 활동 '+activity+'분 · 혼자 설명하기 '+explain+'분'+(review?' · 선택 복습 '+review+'분 별도':''));
+  put(plan,'p','이 과정을 마칠 때　'+row.goal);
+  if(row.prev)put(plan,'p','앞에서 다룬 주제　'+koreanTextbook[row.prev].title);
+  if(subject==='economy')put(box,'small','본문의 가상 수치는 계산 연습용입니다. 실제 자료의 출처와 단위는 읽기에서 확인하세요.');
+  for(const text of row.body)put(box,'p',text);
+  const question=put(box,'div','');
+  question.className='authored-check';
+  put(question,'strong',({math:'직접 풀어 보기',physics:'모형 확인하기',biology:'증거로 설명하기',economy:'판단의 근거 쓰기'})[subject]);
+  put(question,'p',row.question);
+  const answer=put(question,'details','');
+  put(answer,'summary','내 생각을 먼저 말한 뒤 비교하기');
+  put(answer,'p',row.answer);
+  if(row.next)put(box,'small','다음 주제　'+koreanTextbook[row.next].title);
+  return box;
+}

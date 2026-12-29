@@ -477,7 +477,7 @@ function addExplanation(){
  const text=document.createElement('p');
  text.textContent=localized(physicsBridge[lesson[0][1]]);
  box.append(label,text);
- $('#panel .lesson .lead').after(box);
+ $('#panel .lesson .authored-lesson, #panel .lesson .lead').after(box);
 }
 function evidencePanel(q){
  const id=lesson[0][1],row=evidence[id];
@@ -697,7 +697,11 @@ function panel(){
     ${exerciseMarkup(q)}<div class="tail6"><button id="advance" type="button">${tr('next')} →</button></div>`
  ];
  renderLesson($('#panel'), `<h2 id="panel-title" class="visually-hidden">${localized(tabs[tab])}</h2>`+sections[tab]()+ (tab<4?`<div class="tail6"><button class="primary" id="next-tab" type="button">${localized(tabs[tab+1])} →</button></div>`:''));
- if(tab===1) $('#panel .lesson .lead').after(physicsReading(lesson[0][1],localized));
+ if(tab===1){
+  const lead=$('#panel .lesson .lead');
+  lead.after(physicsReading(lesson[0][1],localized));
+  if(document.documentElement.lang==='ko')lead.replaceWith(authoredLesson('physics',lesson[0][1]));
+ }
  $('#next-tab')?.addEventListener('click',()=>changeTab(tab+1));
  $('#control')?.addEventListener('input',event=>{
   modelValue=Number(event.target.value);

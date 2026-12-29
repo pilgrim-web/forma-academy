@@ -38,6 +38,7 @@
   function render(){
     const t=v=>FormaI18n.text(v,picker.selectedIndex);
     document.documentElement.lang=picker.value;
+    document.querySelector('#curriculum-entry').hidden=picker.value!=='ko'||!publishedCourses.some(key=>['math','physics','biology','economy'].includes(key));
     document.title='Forma Academy — '+t('Courses|학습 과정|Cursos|课程');
     picker.setAttribute('aria-label',t('Language|언어|Idioma|语言'));
     localizeCourses(t);

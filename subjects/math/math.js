@@ -87,6 +87,7 @@ function attach6(){
  renderLesson($('.concept'), '<div class="menu6">'+tabs6.map((x,i)=>'<button data-tab="'+i+'">'+T(x)+'</button>').join('')+'<button id="large6" class="reader-size" aria-label="'+T('Larger type|큰 글씨|Texto grande|大字')+'">A+</button></div><section id="explore"></section><section class="concept full" id="samples"></section><section class="card" id="quiz6"></section>', 'beforebegin')
  $('#samples').append(sample)
  lesson.querySelector('.lead').after(mathReading(k,T,k>=84?topics[k][1]:(chapters[k]?.hint||topics[k][1])))
+ if(document.documentElement.lang==='ko') lesson.querySelector('.lead').replaceWith(authoredLesson('math',k))
  article.classList.toggle('big6',reader6)
  $('#large6').setAttribute('aria-pressed',reader6)
  const panes=[$('#explore'),lesson.parentElement,$('#samples'),$('#quiz6'),$('#practice')]
@@ -1279,10 +1280,10 @@ function show9(tab){
  if(!reduced)motion9.push(el.animate([from,to],{delay,duration,easing:'ease-out',fill:'backwards'}))
  }
  if(tab===1){
- const lesson=$('.lead').parentElement,old=lesson.querySelector('.flow9')
+ const lesson=$('.lesson .authored-lesson, .lesson .lead').parentElement,old=lesson.querySelector('.flow9')
  const flow=old||document.createElement('div')
  flow.className='flow9';flow.replaceChildren()
- if(!old)lesson.querySelector('.lead').after(flow)
+ if(!old)lesson.querySelector('.authored-lesson, .lead').after(flow)
  for(let [n,v] of mathFlow().entries()){
  const chip=document.createElement('span');chip.textContent=v;flow.append(chip)
  move(chip,{opacity:0,transform:'translateX(-9px)'},{opacity:1,transform:'none'},n*540,420)

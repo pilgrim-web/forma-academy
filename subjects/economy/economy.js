@@ -394,6 +394,10 @@ function render() {
     '<div class="pane6" id="lesson-panel">' + views[tab](week, copy) + '</div>' + relatedLessons() +
     '<div class="row lesson-pager"><div>' + (previousWeek() ? weekButton(previousWeek(), translate('← Previous week|← 이전 주|← Semana anterior|← 上一周')) : '') +
     '</div><div>' + (nextWeek() ? weekButton(nextWeek(), translate('Next week →|다음 주 →|Siguiente semana →|下一周 →')) : '') + '</div></div>');
+  if(document.documentElement.lang==='ko' && ['reader','practice'].includes(tab)){
+    const chapter=authoredLesson('economy',number+(tab==='reader'?'A':'B'));
+    query('#lesson-panel').prepend(chapter);
+  }
   if(number===1 && tab==='lesson')addChallenge(query('#lesson-panel'),translate,
     'A school has room for one garden. Students prefer vegetables, then flowers, then grass. What is the opportunity cost of choosing vegetables?|학교에 텃밭 한 곳을 만들 수 있어요. 학생들은 채소, 꽃, 잔디 순으로 선호해요. 채소를 선택할 때의 기회비용은 무엇인가요?|Solo cabe un jardín. Se prefieren verduras, luego flores y por último césped. ¿Cuál es el costo de oportunidad de elegir verduras?|学校只有一块地，大家依次喜欢蔬菜、花和草坪。选择蔬菜的机会成本是什么？',
     'It is the value of the best alternative forgone, the flowers. Do not add all the options. What if flowers cannot grow here?|포기한 대안 중 가장 좋은 꽃밭의 가치예요. 모든 대안을 더하지 않아요. 꽃을 기를 수 없다면 어떻게 달라질까요?|Es el valor de la mejor opción descartada, las flores. No sumes todas las opciones. ¿Y si no pudieran crecer flores?|是放弃的最佳选择，也就是种花的价值，不是所有选项之和。如果花种不活呢？');
