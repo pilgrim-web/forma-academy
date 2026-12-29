@@ -21,6 +21,11 @@ const {pathToFileURL}=require('node:url');
    b.click();
    for(const opt of [...find('#grade').options]){
     type('#grade',opt.value);counts.courses++;
+    if(b.dataset.id!=='economy'){
+     if(find('#investigate').hidden)throw Error('missing investigation');
+     find('#investigate').click();
+     if(!find('article h2').textContent.startsWith('개념'))throw Error('missing concept');
+    }
     find('#steps button:last-child').click();
     if(find('form')||!find('#award').hidden)throw Error('early final');
     const len=find('#steps').childElementCount;
@@ -30,7 +35,8 @@ const {pathToFileURL}=require('node:url');
      if(find('form').checkValidity())throw Error('empty');
      for(const c of document.querySelectorAll('.resource input'))c.click();
      type('form select','스스로 응답');
-     type('textarea','첫 풀이');
+     if(find('textarea[form]'))type('textarea[form]','자료 관찰');
+     type('form textarea','첫 풀이');
      find('form > button').click();
      if(i===0){
       find('form > button:last-child').click();type('textarea','다시 도전');find('form > button').click();
@@ -43,7 +49,7 @@ const {pathToFileURL}=require('node:url');
   }
   return counts;
  });
- console.log(counts);assert.deepEqual(counts,{courses:42,activities:202,lessons:338});
+ console.log(counts);assert.deepEqual(counts,{courses:42,activities:280,lessons:338});
  await page.fill('#name','예시 학습자');
  await page.evaluate(()=>{window.print=()=>{}});
  await page.click('#print');

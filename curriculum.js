@@ -40,6 +40,7 @@
  const title=()=>academyCourses[id].label+' · '+(grade==='K'?'K':grade+'학년')+' · '+course.title;
  const visible=link=>!publication[id].hiddenLessons.includes(link.anchor.replace(/-(reader|practice)$/,''));
  function name(s,i){
+  if(s.phase)return s.phase+' · '+s.title;
   if(s.kind!=='Q')return stages[s.kind];
   if(id==='economy'&&!s.links.length)return s.lesson.split(' · ')[0];
   if(id==='economy')return s.links[0].topic.split(' ')[0].slice(0,-1)+'주 · '+s.links[0].topic.split(' ').slice(1).join(' ');
@@ -62,6 +63,13 @@
   $('#grade').value=grade;
   for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',b.dataset.id===id);
   $('h1').textContent=course.title;$('#goal').textContent=id==='economy'&&grade!=='12'?(grade==='5'?'한정된 돈으로 선택하고 포기한 것과 얻은 것을 설명해요.':'기간과 단위를 통일해 예산과 거래량을 비교합니다.'):methods[id][0];
+  const added=course.steps.findIndex(s=>s.phase==='개념');
+  const jump=$('#investigate');
+  jump.hidden=added<0;
+  if(added>=0){
+   jump.textContent='새 단원 · '+course.steps[added].title+' →';
+   jump.onclick=()=>go(added);
+  }
   document.title=title()+' | Forma Academy';
   history.replaceState(null,'','#'+key);
   render();
@@ -87,7 +95,7 @@
    state.date??=new Date().toLocaleDateString('ko-KR');
    $('#date').textContent=state.date;$('#course').textContent=title();
    $('#name').value=state.name||'';$('#student').textContent=state.name||'';
-   $('#evidence').textContent=evidence()+' · 퀴즈 '+(done-2)+'회 및 중간·기말 수행 과제 완료';
+   $('#evidence').textContent=evidence()+' · 퀴즈와 탐구 '+(done-2)+'회 및 중간·기말 수행 과제 완료';
   }
   article.replaceChildren();
   add(article,'small',academyCourses[id].label+'　/　'+stages[step.kind]+'　·　'+(i+1)+' / '+course.steps.length);
@@ -101,6 +109,13 @@
   }
   if(step.lesson){
    add(article,'p',step.lesson);
+   if(step.phase==='탐구'){
+    const record=({math:'그림이나 표에서 내가 발견한 규칙',physics:'예상과 실제 관찰 또는 모형의 결과',biology:'관찰하거나 자료에서 읽은 사실'})[id];
+    if(!item.submitted&&!item.complete){
+     const input=field(article,record,item.observation,v=>item.observation=v);
+     input.setAttribute('form','task-form');
+    }else add(article,'p',record+'　'+item.observation);
+   }
    const links=step.links.filter(visible);
    if(links.length)add(article,'h3',id==='economy'?'A 사료 읽기 → B 새 자료 적용':'함께 공부할 수업');
    if(links.length)add(article,'small','수업을 연 뒤 아래 문제를 종이나 말로 먼저 풀어 보세요. 막히면 풀이를 확인하고, 다른 점을 고쳐 보세요.');
@@ -118,7 +133,7 @@
      tick.onchange=()=>item.work[l.anchor]=tick.checked;input.prepend(tick);
     }
    });
-   add(article,'h3','직접 해 보기 · 퀴즈');
+   add(article,'h3',step.phase==='탐구'?'탐구 결과 설명하기':'직접 해 보기 · 퀴즈');
   }else{
    const missing=state.items.findIndex((x,j)=>j<i&&!x.complete);
    if(missing>=0){
@@ -143,7 +158,7 @@
    const next=state.items.findIndex((x,j)=>j>i&&!x.complete);
    const fallback=next<0?state.items.findIndex(x=>!x.complete):next;
    add(article,'br');
-   button(article,fallback<0?'수료증 보기':'남은 학습으로',()=>fallback<0?$('#name').focus():go(fallback)).className='action';
+   button(article,fallback<0?'수료증 보기':step.phase==='개념'&&!state.items[i+1].complete?'탐구로 이어가기':'남은 학습으로',()=>fallback<0?$('#name').focus():go(fallback)).className='action';
    return;
   }
   const form=add(article,'form');form.id='task-form';
@@ -213,6 +228,7 @@
     const section=add(page,'section');
     add(section,'h2',name(s,i));
     if(s.lesson)add(section,'p',s.lesson);
+    if(s.phase==='탐구')add(section,'p','관찰·계산 기록').className='lines';
     for(const l of s.links.filter(visible))add(section,'p',l.topic+' · '+l.task).className='lines';
     add(section,'p',stages[s.kind]+'　'+s.prompt).className='lines';
     add(section,'p','□ 스스로 응답　□ 도움을 받아 응답　□ 해설 후 연습');
@@ -223,6 +239,7 @@
   state.items.forEach((x,i)=>{
    const s=course.steps[i];add(page,'h2',name(s,i)+' · '+(x.complete?'자기점검 완료':'미완료'));
    for(const l of s.links.filter(visible))add(page,'p',(x.work[l.anchor]?'✓ ':'□ ')+l.topic+' · '+l.task);
+   if(x.observation)add(page,'p','탐구 기록　'+x.observation);
    if(!x.answer&&!x.submitted)return;
    add(page,'p',s.prompt);
    for(const a of [...x.history,x])add(page,'p',(a.mode||'초안')+'　'+a.answer+'\n자기점검　'+(a.review||'미작성'));

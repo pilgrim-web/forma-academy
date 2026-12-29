@@ -30,3 +30,5 @@ article button{margin:6px 6px 0 0}#award{margin-top:18px}
 .resource p{margin:6px 0}.resource details{font-size:15px;padding:8px 12px;margin:8px 0;background:#f6f6f9}.resource label{font-size:15px}
 label.missing:has(input:invalid){outline:2px solid #af3c24;outline-offset:3px}
 @media print{#record h2{break-after:avoid}#record .lines{break-inside:avoid;padding-bottom:64px;border-bottom:1px solid #777}#record section+section{break-before:page}}
+
+#investigate{width:100%;margin-bottom:12px;font-size:15px;background:#e2f7ec;color:#144e3e;border-color:#a9d7c5;text-align:left}

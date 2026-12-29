@@ -31,7 +31,7 @@ def timing(subject, grade, item):
 
 bridges = rows('continuity',3)
 report=['# 3.0 한국어 학년별 시수와 연결 검토','',
-'아래는 원고와 활동을 기준으로 편성한 **계획 분**이다. 수업 관찰이나 성취도 측정값이 아니다. K는 유치 입문, 9·10학년 물리는 선택, 12학년 과학·수학은 심화 주제다. 한 학년 전체나 공식 이수 시수 충족을 뜻하지 않는다.','',
+'수학·물리·생물은 학년마다 개념과 탐구 각 1블록을 추가했다. 블록에는 설명 읽기, 직접 수행, 근거 기록과 자기점검이 포함된다. 여러 날 관찰하는 경우 실제 관찰 시간만 센다. 아래는 원고와 활동을 기준으로 편성한 **계획 분**이다. 수업 관찰이나 성취도 측정값이 아니다. K는 유치 입문, 9·10학년 물리는 선택, 12학년 과학·수학은 심화 주제다. 한 학년 전체나 공식 이수 시수 충족을 뜻하지 않는다.','',
 '기존 단원 한 개를 수업 블록 하나로 세며, 본문과 연결한 적용 문제를 다시 별도 차시로 더하지 않는다. 기존 단원이 없는 신규 입문·연결 수업은 묶음당 한 블록으로 산정했다. 일반 블록은 K~2 20분, 3~5학년 30분이다. 6~8학년은 자료 해석·풀이 35분 또는 물리 탐구 40분, 고등은 45분 또는 물리 탐구 50분을 둔다. 실제 장기 관찰의 대기 시간은 제외한다.','',
 '퀴즈는 독립 설명 시간 안에 포함한다. 중간·기말은 각각 K~2 10분, 3~5학년 15분, 중등 25분, 고등 35분을 추가했다. 고등 경제는 기존 A 60분과 B 60분 계획에 맞춰 9·18주 B의 자료 분석과 이해 확인을 중간·기말로 대체한다. 해당 평가 28분씩은 B 활동 18분과 설명 10분에 포함한다. 과제는 선택 복습이며 합계에서 제외한다.','',
 '**깊이 검토 기준**　선수 활동을 스스로 할 수 있는지, 개념의 원인을 사례로 설명하는지, 자료가 달라져도 독립적으로 적용하는지, 결론의 범위를 말하는지 확인한다. 아래의 부족한 부분은 원고와 과제의 대응을 검토한 편집 판단이다. 새 학년 첫 활동이 어렵다면 앞 과정의 도착 과제부터 다시 해 본다. 같은 주제의 반복은 그림·계산·모형·논증 중 요구하는 수행이 실제로 달라지는지 검토한다.','']
@@ -62,8 +62,8 @@ for subject,data in routes.items():
                     question=link['task']
                     sequence.append(key)
                 else:
-                    key='연결'
-                    title=step['lesson'].split(' · ')[0][:28]
+                    key=step.get('phase','연결')
+                    title=step.get('title') or step['lesson'].split(' · ')[0][:28]
                     question=step['prompt']
                 minutes=timing(subject,number,key)
                 summary.append(minutes)
@@ -78,8 +78,9 @@ for subject,data in routes.items():
         assess=0 if subject=='economy' and number==12 else 2*(10 if number<=2 else 15 if number<=5 else 25 if number<=8 else 35)
         total=read+act+explain+assess
         report.append(f'|{grade}|{len(summary)}|{read}|{act}|{explain}|{assess}|{total}분 ({total//60}시간 {total%60}분)|{home}|')
-        depth.append(f'|{grade}|{ready}|{exit_task}|{gap}|')
-    report+=['','|학년|진입 확인|다음 과정으로 가기 전 보여 줄 수행|깊이와 연속성 검토|','|---|---|---|---|']+depth+['']
+        extension=next((s['title'] for s in course['steps'] if s.get('phase')=='탐구'),'기존 과정')
+        depth.append(f'|{grade}|{ready}|{exit_task}|{gap}|{extension}|')
+    report+=['','|학년|진입 확인|다음 과정으로 가기 전 보여 줄 수행|보강 전 진단과 확인할 점|추가 단원|','|---|---|---|---|---|']+depth+['']
     assert not text,text
     assert len(set(tuple(v['body']) for v in lessons.values()))==len(lessons)
     print(subject,len(lessons))

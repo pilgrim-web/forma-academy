@@ -79,6 +79,24 @@
       row.querySelector('small').textContent=t(counts[i]).replace(/\d+/g,n=>Number(n)-publication[key].hiddenLessons.length*(n==='36'?2:1));
     });
     document.querySelector('#coordinate').setAttribute('aria-label',t('Vertex|꼭짓점 좌표|Vértice|顶点坐标'));
+    const korean=picker.value==='ko';
+    document.querySelector('#how').hidden=document.querySelector('#help-link').hidden=!korean;
+    document.querySelector('.eyebrow').textContent=korean?'5개 언어　·　과목별 오프라인 학습':'FORMA　/　OPEN CLASSROOM';
+    if(korean){
+      h.firstChild.textContent='직접 발견하고,';
+      h.querySelector('em').textContent='내 말로 설명해요.';
+      document.querySelector('.hero-copy > p').textContent='그래프를 움직이고, 실험을 예측하고, 자료에서 근거를 찾아보세요. 가입 없이 내 수준에 맞는 수업부터 시작할 수 있어요.';
+      document.querySelector('.graph-caption h2').textContent='슬라이더를 옮기면 꼭짓점은 어디로 갈까요?';
+      const intro=[
+        ['내 수준에서 시작','학년별 첫 질문으로 준비된 내용을 확인하세요. 낯선 개념은 앞 단원에서 다시 만날 수 있어요.'],
+        ['직접 해 보는 수업','수식과 그래프를 연결하고 실험 자료에서 예상과 다른 결과가 나온 이유를 탐구해요.'],
+        ['풀이와 내 답 비교','먼저 혼자 풀고 해설을 열어 보세요. 첫 답과 다시 푼 답을 구분해 성장 과정을 돌아봐요.'],
+        ['배움을 남기는 방법','한국어 학년별 과정의 퀴즈와 중간·기말 과제, 자기점검을 마치면 수료증을 인쇄할 수 있어요.']
+      ];
+      document.querySelectorAll('.learn-guide div').forEach((el,j)=>{
+        el.querySelector('h2').textContent=intro[j][0];el.querySelector('p').textContent=intro[j][1];
+      });
+    }
     if(graph)drawParabola();
   }
   picker.onchange=render;
