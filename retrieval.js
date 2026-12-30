@@ -39,6 +39,7 @@ function refreshRoomPractice(){
  const active=document.querySelector('#lessons button.on');
  const unit=document.querySelector('#unit-progress')?.dataset.unit;
  const current=unit?'unit-'+unit:room==='economy'?'week-'+document.querySelector('#lessons [data-week].on')?.dataset.week:'lesson-'+(active?.dataset.k??active?.dataset.lesson);
+ renderApplication(room,current);
  const token=current+'-'+language;
  if(card.dataset.state===token)return;
  card.dataset.state=token;
