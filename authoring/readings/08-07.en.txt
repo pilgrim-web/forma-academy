@@ -1,0 +1,20 @@
+Bias Behind an Anonymous Score
+Who Wrote the Scoring Rules?
+At tryouts, the judges saw numbers instead of names. They didn’t know which player they were scoring. But the team captain had already decided how much each skill would count. The captain’s friend was fast. The newcomer was more accurate.
+Hiding names protects players when the judges apply the scoring rules. What about the earlier moment when someone chose the rules? Think about which information stays hidden at each stage.
+
+How Rules Shape Scores
+Friend's speed score is 9, accuracy is 6. Rookie's speed is 6, accuracy is 9. Simply adding them together gives 15 for both. If you double the speed score, you get 24 and 21; if you double the accuracy, you get 15 and 24.
+You don't have to change the values—just the order has flipped. Checking whether the math is correct is different from justifying how much weight to give to any one skill. Depending on the role a player plays in the game, there might be a solid reason for doubling one metric over the other.
+
+Suspicion and Proof
+A conflict of interest exists when a personal relationship or private gain could affect a decision someone has been trusted to make. That possibility is worth investigating. On its own it doesn’t prove anyone actually changed the scores.
+Suppose the captain proposed the scoring system three months before seeing the roster, based it on last year’s games and had several coaches review it. That would ease some concerns. Doubling the weight of one category after seeing the early scores, without explaining why, would call for a closer look.
+
+Is Advance Notice Enough?
+If the standards are made public before the game, players won’t learn the rules until after they’ve seen the results—so that could prevent that from happening. But if someone has known their opponent’s strengths for a long time, they could still use that information before the list is released. Just announcing the standards beforehand doesn’t eliminate all bias.
+There’s also another kind of risk. If the game format changes and accuracy becomes more important, and if a once-set standard can never be changed, then outdated standards will remain. That’s why we need a way to record the reasons for changes and who approved them.
+
+The Records Worth Keeping
+The ideas that “they gave points to a side, so they favored a friend” and “they scored based on numbers, so it was fair” may seem opposite, but both are making judgments based on a single piece of information and then drawing conclusions about the whole process. Neither conclusion may yet be sufficient.
+Pick a date for the draft table, the role needed in the game, and which change records to request first. Even if the data favors one argument, check whether it can immediately prove the opposing side’s claim. If you set clear boundaries for when you’ll hold off on a decision, the next step in the investigation becomes clear.

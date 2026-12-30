@@ -1,0 +1,22 @@
+Lo que una computadora prestada no resuelve
+Una conexión que no aparece en el mapa
+La escuela les prestó computadoras a todos los participantes del concurso de programación. En la lista del encargado de la entrega, el número de personas que solicitó y el que recibió coincide. Pero al llegar la fecha límite, solo llegaron algunos trabajos. El comité estudiantil planteó que hay dificultades en hogares sin conexión a internet.
+¿Es lo mismo decir que todos los equipos ya fueron entregados y que el apoyo fue suficiente? ¿O solo porque no llegaron los trabajos, podemos afirmar que el problema fue internet? Ambas afirmaciones necesitan revisar el proceso intermedio.
+
+Las preguntas de Sen y Nussbaum
+Amartya Sen se enfocó en comparar qué oportunidades reales tienen las personas para vivir, y qué actividades están bloqueadas para cada estudiante.
+Nussbaum, por otro lado, propuso de forma concreta qué habilidades esenciales debe garantizar la sociedad para que las personas puedan vivir una vida humana.
+Si aplicamos esta diferencia en el aula, surgen dos tipos de tareas. Una es investigar qué actividades están impedidas para cada estudiante, y la otra es decidir qué actividades al menos debe poder hacer cada estudiante.
+El número de la primera investigación no basta para dar la respuesta de la segunda decisión.
+
+De las instrucciones a la entrega
+Hay cinco pasos: recibir el manual, escribir el código, verificar la ejecución, enviarlo y corregir errores. Si el programa y el manual ya están guardados en el dispositivo, los tres primeros pasos se pueden hacer sin conexión. Si solo se necesita internet por un momento para enviarlo, se puede organizar el horario de entrega en la escuela.
+Por otro lado, si cada vez que se ejecuta el programa el servidor remoto devuelve el resultado, solo tener un canal de envío no basta para practicar. Incluso si se da el mismo portátil, el diseño del software cambia la posibilidad de aprender.
+
+¿Por qué podría bastar con prestar equipos?
+El director dice que es mejor tener más equipos con un presupuesto limitado en lugar de ofrecer internet a todas las familias. Si se puede mover archivos y hay tiempo para arreglos dentro de la escuela, esta afirmación tiene fuerza. No hay razón para reducir el número de participantes solo por exigir un solo método.
+La junta estudiantil replica que si solo hay una oportunidad para enviar el trabajo, no todos tienen la misma posibilidad de revisar errores y reenviar. Los estudiantes que pueden enviar varias veces y los que se quedan con un solo fracaso enfrentan riesgos diferentes, aunque tengan el mismo equipo.
+
+¿Cómo reconocemos el éxito?
+Imaginemos un grupo de estudiantes que entrega una tarea una vez, y otro grupo que puede entregarla dos veces. Si analizamos cuántas veces entregaron correctamente y cuántas veces lograron corregir un error y luego reentregaron, veremos mejor en qué momento el segundo intento empieza a tener efecto. Si los resultados entre grupos son diferentes, también hay que anotar esas diferencias.
+¿Cuál de estos dos enfoques es más útil para el aprendizaje: uno que garantice solo una entrega, o uno que permita intentar de nuevo tras cometer un error? Aprovechando que el segundo grupo consume más recursos, incluyendo apoyo adicional, podríamos explicar por qué ese enfoque podría ser más beneficioso.

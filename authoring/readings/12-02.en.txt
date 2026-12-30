@@ -1,0 +1,20 @@
+What Does It Mean for Humidity to Double?
+Two Proposals with the Same Ratio
+The research lab observed models under various conditions, ranging from 30% to 70% relative humidity. Two locations requested the data. The first requested data from 30% to 60% relative humidity, and the second from 40% to 80%. Both locations report a doubling. Here, temperature and load are assumed to be constant.
+The first request falls within the observed range, while the second is outside it. Both cases show an exact doubling ratio that explains this difference. In a statistical analysis where the baseline value is removed, how far can the reader really go?
+
+Between the Data Points and Beyond Them
+Interpolation is estimating a value between two measured points. Extrapolation is extending a relationship beyond the original range. For example, if humidity levels of 50 and 70 correspond to drops of 2 and 4, respectively, the linear interpolation at 60 would be 3. Extending that same line further gives 5 at 80.
+This assumes both values follow a linear relationship. If no actual measurement was taken at 60, then 3 is not an observed value—only a calculated one. But if you suspect a curve in the middle, you need data on both sides, and any change occurring beyond the boundary must be constrained by only one side of the data.
+
+Goodman’s Challenge
+Philosopher Nelson Goodman asked whether there's only one rule that fits all the cases he's ever observed. The strange color of his own color terms—specifically, the green emerald observed up to a certain point and the blue emerald observed for the first time after that—allowed him to group them under a single classification. The problem is that, based only on existing observations, it's hard to decide which classification to apply to the future.
+If we apply this model, the relationship stays linear until 70, then sharply bends after that—and still remains consistent with all prior data. Why should we trust the straight-line portion more? Simply because the graph is easy to draw is one reason, but there's also an independent reason related to how the material actually works.
+
+Start with the Strongest Objection
+A committee member who’s careful about interpolation challenges the designer. Past tests and a completely identical environment won’t ever repeat. If every difference demands a new test, you can’t apply the research elsewhere, and costs still pile up while you wait. This counterargument makes you think not just about lack of evidence, but also about the cost of gathering more.
+The key to a good response lies in picking the observation where the two explanations diverge most. If both explanations predict the same outcome between 50 and 50, it might make more sense to investigate when changes first appear near the boundary—rather than repeating the test a hundred times. Just keep in mind that one measurement error can’t be ruled out.
+
+What the Report Should Qualify
+The review panel can present both estimates side by side, even if it declines to assign the same level of confidence to estimates 60 and 80. For each number, include the observation range, the relationship applied, and the reason the relationship might break down. By not hiding the numbers, we also don’t hide the differences in the evidence behind them.
+If an independent study at 80 reveals the same relationship continues, confidence in extrapolation could increase. Conversely, if a significant change is detected at 55, interpolation should be reevaluated. Clearly state the conditions under which the panel would change its judgment for each region. Simply knowing the observation range is not enough to constitute a final decision.

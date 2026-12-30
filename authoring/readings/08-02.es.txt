@@ -1,0 +1,20 @@
+Dos testigos y una sola cámara
+Dos informes
+Dos jueces hicieron informes separados. En el primer informe dice que el jugador de color rojo fue apenas un poco más rápido. El segundo informe también dice lo mismo. Los jueces no se hablaron hasta que terminó el fallo.
+Es importante que no se hayan consultado. Pero el nombre del archivo que está pegado al final del informe es igual. Un video enviado por el departamento de edición fue visto por cada uno por separado. ¿Qué diferencia hay entre juzgar por cuenta propia y descubrir la verdad por caminos distintos?
+
+El origen de las pruebas
+Dibuja en el papel la meta, la cámara, el archivo de video, y dos árbitros, y luego traza flechas en la dirección en que se mueve la información. De la meta a la cámara, de la cámara al archivo, hay un solo camino. Solo cuando se abre el archivo se dividen en dos ramas.
+El error de un árbitro puede ser corregido por el otro árbitro. Pero si la cámara no capturó al jugador detrás del poste, ninguno de los dos lo verá. Cualquier error que ocurra antes de que las flechas se dividan quedará en ambos informes.
+
+¿Cuándo coinciden los errores?
+Imagina que hay dos equipos ficticios, y que cada uno se equivoca en una sola partida de cada diez. El primer equipo se equivoca solo el lunes, y el segundo solo el miércoles. Entonces, no hay una partida en la que ambos se equivocaron. Si ambos se equivocaron el lunes, entonces hay una partida en la que ambos se equivocaron.
+La precisión de cada equipo es de nueve de cada diez en ambos casos. Aun así, el grado de confianza cuando coinciden es diferente. No podemos simplemente multiplicar las precisiones si no sabemos cómo está relacionada la equivocación de un equipo con la del otro.
+
+La pregunta de Goldman
+Alvin Goldman contribuyó al desarrollo del fiabilismo. Esta corriente pregunta cómo se formó una creencia y con qué frecuencia ese proceso nos lleva a la verdad. Ver claramente lo que pasó y suponer que pasó lo que deseábamos pueden llevarnos a la misma respuesta por caminos muy distintos.
+¿Con cuánto detalle hay que describir el proceso? «Revisar un video» puede significar ver una toma frontal en un día despejado o una toma de lado entre la niebla. Antes de confiar en una cifra de aciertos, averigua en qué condiciones se obtuvo.
+
+¿Conviene llamar a otro juez?
+Falta cinco minutos para que se active el tribunal. Ahora puedes elegir llamar al tercer participante o traer la foto del asiento opuesto en el público. Depende de un error dudoso para decidir cuál opción es mejor.
+Si los dos primeros malinterpretaron las reglas, entonces alguien que las conozca puede ayudar. Si el problema es el poste, necesitas otra perspectiva. Analiza el supuesto oculto detrás de "si los dos coincidieron, entonces el sensor falló". Luego, separa los hechos claros que quedan y los que necesitas verificar a continuación.

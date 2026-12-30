@@ -1,0 +1,20 @@
+When a Robot Says It Hurts
+Three Lines in a Log
+The lab's simulated robot pulled its arm away from a hot surface. Then it said, "I'm in pain," and in the next experiment, it avoided touching the surface before making contact. The researcher recorded the three events in chronological order. A student reading the report wrote on the fourth line, "The robot experienced pain."
+The first three lines described behavior. The fourth line described a subjective experience in the entity that produced the behavior. What kind of argument connects these two types of sentences?
+
+The Problem of Other Minds
+When I'm in pain, I feel it directly. I judge another person's pain through their words, expressions, situations, and how similar they are to me when I'm in pain. The question of how we know another person's mind—when we can't directly experience their feelings—is known as the problem of other minds.
+We don’t just believe our friends because of one sentence. We rely on many things: the structure of their bodies, shared experiences, and the way they act afterward. When judging a robot, we have to ask how far we should extend these kinds of evidence.
+
+Turing Changes the Question
+In 1950, Alan Turing proposed a different kind of question instead of merely debating the definition of a "machine thinking." He introduced the idea of the imitation game—where a judge tries to determine which entity is a machine and which is human by evaluating a conversation conducted through text.
+This approach gives us a way to explore what kinds of behaviors a machine might exhibit. But if the judge can't tell the difference in a conversation, we still need an additional assumption—linking performance to actual experience—to conclude that the machine is truly feeling pain.
+
+Two Machines with Different Workings
+The first machine plays a pre-set sentence whenever the temperature signal exceeds a threshold, then excludes that point from the next pathway. The second machine integrates multiple sensory inputs and adjusts its behavior even in unexpected situations. Both machines could end up leaving the same three lines after this single test.
+Even if we assume the first machine operates without pain, there's still a contradiction between its behavioral record and the argument that experience necessarily follows three specific actions. But we can't conclude that the second machine has no experience either. We must distinguish between possibility and actuality.
+
+What Else Could We Learn?
+When you encounter a new kind of obstacle, observe whether your prior experiences are being linked to other senses, and whether your own reports and choices remain consistent. If flexible behavior emerges, the simple initial script explanation weakens. More complex, unconscious explanations remain possible.
+Let’s try writing one argument claiming that a certain behavior proves pain, and another arguing that the same behavior gives reason to believe pain. Even if neither premise logically leads to a definite conclusion, judge whether the observations still hold value—by comparing them to one competing explanation.

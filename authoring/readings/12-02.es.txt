@@ -1,0 +1,20 @@
+¿Qué significa que se duplique la humedad?
+Dos propuestas con la misma proporción
+El laboratorio observó modelos bajo varias condiciones, desde una humedad relativa del 30% hasta el 70%. Dos regiones pidieron datos. La primera cambia de humedad base del 30% al 60%, y la segunda del 40% al 80%. Ambas dicen que hay un doble. Aquí asumimos que la temperatura y el peso son constantes.
+El punto de llegada del primer pedido está dentro del rango observado, mientras que el segundo está fuera. Ambos muestran una proporción exacta de doble. ¿Hasta dónde puede un lector saber algo en un conjunto estadístico en el que el valor base ha sido eliminado?
+
+Entre los datos y más allá de ellos
+Se llama interpolación el cálculo de un valor entre dos puntos medidos, y extrapolar es extender la relación más allá del rango conocido. Por ejemplo, si en un 50% de humedad la pérdida es de 2 y en un 70% es de 4, el valor intermedio en 60% sería 3, por una línea recta. Si se prolonga esa misma línea, en 80% sería 5.
+Todo esto se basa en la suposición de que ambos valores tienen una relación lineal. Si no se ha medido nada en 60%, entonces 3 no es un valor observado. Pero si sospechamos que hay un cambio en la curva, y tenemos datos de ambos lados, entonces el cambio al exterior debe estar limitado por solo un lado.
+
+El desafío de Goodman
+El filósofo Nelson Goodman preguntó si hay solo una regla que se ajuste a todos los casos que ha visto hasta ahora. El tipo de color inusual que él inventó permitió agrupar al verde esmeralda que se observó hasta un momento determinado y al azul esmeralda que apareció por primera vez después de ese momento en una misma categoría. El problema es que, solo con la condición de que se ajuste a los datos anteriores, no es fácil decidir cuál clasificación aplicar en el futuro.
+Si se aplica al modelo, la relación que crece en línea recta hasta los 70 y luego se vuelve abruptamente curva puede coexistir con todos los datos anteriores. ¿Por qué confiar más en la parte recta? Solo porque es más fácil de dibujar, y hay que separar eso del motivo independiente del funcionamiento del material.
+
+Empecemos por la objeción más sólida
+Al comité que es cuidadoso con las interpolaciones le hace una respuesta el diseñador. Nunca volverá a haber condiciones exactamente iguales a las del pasado. Si por cada diferencia pide un nuevo experimento, no podrás aplicar los resultados a otros lugares, y además seguirás teniendo costos mientras esperas. Esta objeción te hace pensar no solo en la falta de evidencia, sino también en el costo de obtener más evidencia.
+La pista para responder es elegir la observación en la que las dos explicaciones se separan más. Si ambas explicaciones predicen lo mismo entre 50, quizá sea más útil investigar cuando empieza a haber cambio cerca de las fronteras que repetir el experimento cien veces. Solo que, hay que dejar todavía la posibilidad de un error de medición.
+
+Qué reservas incluir en el informe
+El comité puede presentar juntas las estimaciones para 60 y 80 sin atribuirles el mismo grado de confianza. Puedes escribir al lado de cada número el rango de observación, la relación que se aplicó y por qué podría romperse. No ocultes los números, pero tampoco ocultes la diferencia en los fundamentos que los sustentan.
+Si un estudio independiente en 80 demuestra que la misma relación continúa, la confianza en la extrapolación podría aumentar. Por el contrario, si se detecta un cambio notable en 55, entonces la interpolación debe reevaluarse. Debe especificar claramente las condiciones bajo las cuales se cambiaría la decisión en cada región. El hecho de que esté dentro del rango de observación no es por sí solo un argumento definitivo.

@@ -1,0 +1,20 @@
+More Satisfied, Less Able to Decide?
+Two Lines in a Report
+The average student satisfaction among those who received recommendations for all activities increased from 6 to 9 out of 10 over the year. In separate tasks, scores for comparing unfamiliar options and explaining the reasons behind them dropped from 8 to 6. These figures are hypothetical data created for discussion purposes.
+The school is considering a vote on whether to eliminate the app. The three statements—“two changes were observed,” “the app caused these two changes,” and “discontinuing the app is better”—each require different kinds of evidence. It's hard to determine where judgment breaks down when moving directly from observation to policy.
+
+What Did We Measure?
+The assignment asked students to read five unfamiliar activities within a time limit and then write down their pros and cons. Their low scores might have resulted from diminished decision-making ability or from the added strain of encountering new language patterns different from familiar ones. A test that asks whether students still support the activity they chose several months later measures a different dimension.
+To represent autonomy as a single indicator, you must first explain why that indicator matters. The ability to make quick comparisons, to understand the reasons behind their choices, and the right to decline without pressure are all interrelated traits that are hard to substitute.
+
+What Happened to Nonusers?
+Data came in showing that students who didn't use the recommendation also dropped from an 8 to a 6. The difference in change between the two groups is zero. This comparison weakens the claim that only recommendations caused the drop. Now there's a reason to check whether common classroom changes occurred.
+However, just because the two groups started at the same score doesn't mean their changes were identical when recommendations were absent. If students facing tougher choices originally picked the app, the nature of the comparison group might differ. Even the claim that the effect is exactly zero requires assumptions.
+
+An Ethical Concern Beyond Causation
+Even if a school withdraws its argument that students have lost ability due to recommendations, students still get assigned automatically to activities they could refuse—leaving the criticism of choice intact. The basis of this criticism lies not in score drops, but in the student's position within the system.
+On the other side, critics argue that recommendations reduce the gap between time and information. Without an adult nearby to offer guidance, students who lose recommendations may find their actual range of available activities even narrower. The cost of eliminating support altogether—just to protect autonomy—is significant.
+
+A Trial Between Keeping and Scrapping the App
+The school can test a model where students set their own goals, review the rationale behind recommendations, and at any time submit a direct request. When comparing cases where recommendations are retained to those where they are dropped, it's important to record both students' initial conditions and instances of midstream dropout. We also examine whether students who rejected a recommendation actually found a viable alternative.
+The supporting argument should include the additional time required from students and the cost of teacher support. Even if all changes in judgment are ultimately attributed to external factors, clearly distinguish the conditions under which recommendations should be retained and the conditions under which they should be discarded.

@@ -1,0 +1,20 @@
+What the Brave Officer Forgot
+Three Portraits
+A boy is punished for getting into trouble in an orchard. Years later, as a young officer, he captures a flag in a dangerous battle. At the time of the battle, he can remember the punishment in the orchard.
+Many years pass. Now a general, he can still recall taking the flag, but he’s forgotten all about the orchard. That’s the outline of a thought experiment Scottish philosopher Thomas Reid devised to test a theory of memory and identity.
+
+Where the Third Link Breaks
+Try this rule. You’re the same person as someone in the past if, and only if, you directly remember their experience. The officer is the boy. The general is the officer. But the general can’t remember being punished, so the rule says he isn’t the boy.
+If two lengths each equal a third, they equal each other. Being one and the same person also has to work that way. We call this property transitivity. Direct memory can fail this test. So being the very same person can’t simply mean remembering directly.
+
+A Chain of Memories
+One solution is to assume that memories from one time period overlap with those from the immediately preceding and following periods. If you spread out several graduation albums, you can still trace the relationships among people—even if no one appears in both the first and last photos.
+This chain-style approach reduces the problem of a general forgetting an child's experiences. But it raises a new question: what if a stranger who suddenly recalls a similar scene is inserted as a link in the chain? Then people with no actual connection might end up linked together.
+
+What If the Implanted Memory Is Accurate?
+then suppose the classroom simulation copies one person’s experience to another. The copied scene matches the actual event exactly—the color of the lake, the temperature of the water, even the music drifting from nearby—all completely accurate. In that case, just checking for accuracy won’t let us distinguish the copied version from the real one.
+Here, we need to separate "an event actually happened" from "right now, I'm remembering being there." To move from the first to the second, we need to establish a premise explaining how this experience unfolded within the person’s life up to this point.
+
+What Can We Still Conclude?
+Suppose we keep the assumption that memory transfer is possible, and that two people describe the same lake in exactly the same way. The conclusion that both have access to the same information remains. But the strength of the conclusion that both have actually visited the lake weakens. And we have no solid basis to conclude that one of them is lying.
+Now, going back to the three portraits, what problems does choosing connected memories instead of direct memories solve? What new difficulties arise? List the assumptions needed to explain the situation, one per line. Indicate only where the memory transfer device is being disturbed.

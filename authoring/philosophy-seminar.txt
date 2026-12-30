@@ -1,0 +1,123 @@
+# Each topic has two positions followed by one test per grade, in ascending order.
+# 7–9
+The same queue for everyone is fair.|모두 같은 줄에 서니 공정하다.|Una misma fila para todos es justa.|大家排同一条队就公平。
+Everyone needs a real chance to borrow.|누구에게나 빌릴 기회가 실제로 있어야 한다.|Todos deben tener una oportunidad real de conseguir un equipo.|人人都应有实际借到电脑的机会。
+Does one late bus make a rule unfair?|버스가 하루만 늦어도 불공정할까?|¿Un solo retraso vuelve injusta la regla?|公交车只晚一天也算不公平吗？
+Who can choose to arrive earlier?|누가 도착 시간을 앞당길 수 있나?|¿Quién puede decidir llegar antes?|谁能选择早到？
+What if the lottery closes before the last bus arrives?|마지막 버스가 오기 전에 추첨 신청이 끝난다면?|¿Y si la inscripción al sorteo cierra antes de que llegue el último autobús?|如果末班车到达前就截止抽签报名呢？
+Trust the sensor because it uses one standard.|같은 기준으로 재는 센서를 믿자.|Confiemos en el sensor porque siempre mide igual.|传感器用同一标准，应该信它。
+Two witnesses agree. Either could catch a mistake.|두 사람이 같은 판정을 내렸다. 한 사람이 놓친 걸 다른 사람이 볼 수 있다.|Dos testigos coinciden. Uno puede notar lo que el otro no vio.|两人判断一致，一人能发现另一人漏看的细节。
+Is a clock always two seconds fast reliable for ranking runners?|늘 2초 빠른 시계로 순위를 정해도 될까?|¿Sirve para ordenar llegadas un reloj que siempre se adelanta dos segundos?|总快两秒的钟能用来排先后吗？
+Can both miss the same blind spot?|두 사람 모두 화면 밖의 장면을 놓쳤다면?|¿Y si la cámara oculta el mismo detalle a ambos?|如果两人都看不到镜头外的情况呢？
+What test in rain would change your verdict?|빗속에서 어떤 시험을 하면 판정을 바꾸겠나?|¿Qué prueba bajo la lluvia cambiaría tu fallo?|哪种雨中测试会让你改判？
+Joining is optional, so the photo is voluntary.|가입하지 않아도 되니 촬영은 자발적이다.|Inscribirse es opcional, así que aceptar la foto es voluntario.|入会自愿，拍照也就自愿。
+Refusing the photo should not cost membership.|촬영을 거부해도 가입할 수 있어야 한다.|Rechazar la foto no debería impedir la inscripción.|拒绝拍照也应能入会。
+What if only the photographer sees it?|사진사만 사진을 본다면 동의의 의미가 달라질까?|¿Y si solo ve la foto quien la toma?|如果只有摄影师看照片呢？
+Can deletion undo a year of sharing?|삭제하면 1년간 공유한 일도 되돌릴 수 있나?|¿Borrarla revierte un año de difusión?|删除能撤回一年来的传播吗？
+Does leaving friends behind count as a cost?|친구들과 헤어지는 것도 포기의 대가인가?|¿Separarse de los amigos también tiene un costo?|离开朋友也算代价吗？
+My memories connect me to my past self.|기억이 지금의 나와 과거의 나를 잇는다.|Mis recuerdos me unen a quien fui.|记忆把我和过去的我连起来。
+Two people can remember one event and remain distinct.|같은 일을 기억하는 두 사람도 서로 다른 사람이다.|Dos personas pueden recordar lo mismo y ser distintas.|两人可以记得同一件事，却仍是不同的人。
+How does sharing a trip differ from sharing every memory?|같은 여행을 기억하는 것과 모든 기억이 같은 것은 어떻게 다른가?|¿Qué cambia entre recordar el mismo viaje y compartir cada recuerdo?|记得同一次旅行和所有记忆都相同有何不同？
+Must I have lived through what I remember?|기억하는 일을 직접 겪었어야 할까?|¿Debo haber vivido lo que recuerdo?|我必须亲历自己记得的事吗？
+Would proving one diary accurate settle identity?|한 일기의 정확성이 입증되면 누구인지도 결정되나?|¿Verificar un diario resolvería la identidad?|证实一本日记准确就能确定身份吗？
+Open registration means equal access.|누구나 신청할 수 있으니 기회는 같다.|La inscripción abierta da acceso igualitario.|报名开放就代表机会平等。
+Access requires the means to finish.|끝까지 해낼 수단이 있어야 기회가 있다.|El acceso exige medios para terminar.|有条件完成才算有机会。
+Does a borrowed computer at home count?|빌린 컴퓨터를 집에서 쓸 수 있으면 충분한가?|¿Basta con usar en casa un equipo prestado?|能在家用借来的电脑就够了吗？
+Compare a 30-minute task with a two-hour one.|30분 걸리는 과제와 2시간 걸리는 과제를 비교하라.|Compara una tarea de 30 minutos con una de dos horas.|比较需要半小时和两小时的任务。
+What if only submission requires internet?|제출할 때만 인터넷이 필요하다면?|¿Y si solo se necesita internet para entregar el trabajo?|如果只在提交时需要上网呢？
+A receipt supports a claim better than popularity does.|인기보다 영수증이 주장을 더 잘 뒷받침한다.|Un recibo respalda una afirmación mejor que la popularidad.|收据比人气更能支持说法。
+A real receipt could belong to someone else.|진짜 영수증도 다른 사람 것일 수 있다.|Hasta un recibo auténtico puede ser de otra persona.|真收据也可能是别人的。
+Distinguish a purchase from a purchase with club funds.|물건을 산 증거와 회비로 산 증거는 어떻게 다른가?|¿Qué distingue una compra de una pagada con fondos del club?|购物凭证与使用社费购物的凭证有何不同？
+Could this be last month's receipt?|지난달 영수증일 수도 있나?|¿Podría ser del mes pasado?|会不会是上个月的收据？
+What would identify the buyer independently of the amount?|금액 외에 무엇으로 구매자를 확인할까?|¿Cómo identificarías al comprador sin usar el monto?|除了金额，还能怎样确认买家？
+A draw gives both players equal odds.|추첨은 두 선수에게 같은 확률을 준다.|Un sorteo da la misma probabilidad a ambos.|抽签让两人机会相同。
+A draw cannot fix biased scoring.|추첨으로 편파적인 채점을 고칠 수는 없다.|Un sorteo no corrige una puntuación parcial.|抽签无法纠正偏心打分。
+Can a fair draw end an unfair selection?|공정한 추첨으로 끝난 선발도 불공정할 수 있나?|¿Puede un sorteo justo cerrar una selección injusta?|以公平抽签结束的选拔也会不公平吗？
+What if the rules were public before anyone signed up?|지원 전에 규칙이 공개됐다면?|¿Y si las reglas se publicaron antes de la inscripción?|如果报名前就公布了规则呢？
+Does a scoring error release the captain from the promise?|채점 오류가 드러나면 추첨 약속을 깨도 될까?|¿Un error al puntuar anula la promesa del sorteo?|发现评分错误就能取消抽签承诺吗？
+What we see makes it art.|눈에 보이는 모습이 작품을 만든다.|Lo que vemos hace que sea arte.|看得见的形式使它成为艺术。
+Art requires a deliberate choice.|예술에는 의도적인 선택이 필요하다.|El arte requiere una decisión deliberada.|艺术需要有意的选择。
+What if someone put paper out before the rain on purpose?|누군가 비가 오기 전에 일부러 종이를 놓았다면?|¿Y si alguien dejó el papel afuera a propósito antes de la lluvia?|如果有人下雨前特意铺好纸呢？
+Is selecting a pattern the same as making it?|무늬를 고르는 것과 만드는 것은 같은가?|¿Elegir un diseño equivale a crearlo?|挑选图案等于创作图案吗？
+Does revealing the process change the work or the viewer's judgment?|제작 과정 공개는 작품을 바꾸나, 관객의 판단을 바꾸나?|¿Revelar el proceso cambia la obra o el juicio del público?|公开过程改变的是作品还是观众的判断？
+Those who litter should clean up.|버린 사람이 치워야 한다.|Quien tira basura debe recogerla.|谁乱扔谁清理。
+Shared spaces need shared care.|공동 공간은 함께 돌봐야 한다.|Cuidar los espacios comunes es responsabilidad de todos.|公共空间需要共同维护。
+Does a student on duty owe cleanup without causing the mess?|버리지 않은 당번도 치울 의무가 있나?|¿Debe limpiar quien está de turno aunque no haya ensuciado?|没扔垃圾的值日生也有清理义务吗？
+Could students take their cups home?|컵을 집에 가져갈 수 있었나?|¿Podían llevarse los vasos a casa?|学生能把杯子带回家吗？
+Count burdens over a day and over a week. Who benefits?|하루와 일주일 단위로 부담을 따지면 각각 누구에게 유리한가?|¿A quién favorece contar el trabajo por día o por semana?|按天和按周计算负担各对谁有利？
+Later judgments reflect experience.|나중의 판단에는 경험이 담겨 있다.|El juicio posterior incorpora la experiencia.|后来的判断包含经验。
+Getting used to something can look like improvement.|익숙해진 것을 좋아졌다고 착각할 수 있다.|Acostumbrarse puede parecer una mejora.|习惯了也可能被误认为有进步。
+What would count as learning rather than habit?|새로 배운 점과 단순한 익숙함을 어떻게 구별할까?|¿Cómo distinguirías el aprendizaje de la costumbre?|怎样区分学到了东西和习惯了？
+Whose views are missing from the later survey?|나중 설문에는 누구의 의견이 빠졌나?|¿De quién falta la opinión en la segunda encuesta?|后来的调查漏了谁的意见？
+Who should decide if everyone agrees the garden helps but space is scarce?|정원의 이점에 동의해도 공간이 부족하다면 누가 결정해야 하나?|Si todos ven beneficios pero falta espacio, ¿quién decide?|如果都认可花园的好处但空间不足，该由谁决定？
+People who use the trail should set its rules.|길을 쓰는 사람들이 규칙을 정해야 한다.|Quienes usan el sendero deben fijar las reglas.|使用步道的人应制定规则。
+Nesting birds need a voice too.|둥지를 튼 새의 처지도 대변해야 한다.|Alguien debe representar también a las aves que anidan.|也应有人代表筑巢的鸟。
+Compare a brief flight with abandoning a nest.|잠시 날아가는 것과 둥지를 버리는 것의 차이는?|Compara un vuelo breve con abandonar el nido.|暂时飞走和弃巢有何不同？
+What would justify closing the trail all year?|연중 폐쇄를 정당화하려면 무엇이 더 필요한가?|¿Qué justificaría cerrar todo el año?|全年封路还需要什么理由？
+What evidence would show that fees offset harm?|입장료로 피해를 만회했음을 무엇으로 확인할까?|¿Cómo comprobarías que las cuotas compensan el daño?|什么证据能说明门票收入弥补了损害？
+Winning is essential to a game.|게임에는 승리가 꼭 필요하다.|Ganar es esencial en un juego.|游戏必须有胜负。
+A shared goal and rules can be enough.|공동 목표와 규칙만으로도 충분할 수 있다.|Una meta común y reglas pueden bastar.|共同目标和规则也许就够了。
+Would doing chores together then be a game?|그렇다면 함께 하는 집안일도 게임인가?|¿Serían un juego las tareas domésticas en equipo?|那一起做家务也算游戏吗？
+Who wins if the team finishes late?|제한 시간을 넘겨 완성하면 누가 이기나?|¿Quién gana si el equipo termina tarde?|小组超时完成，谁赢了？
+Does finishing always mean winning?|완성하면 언제나 이긴 것인가?|¿Terminar siempre equivale a ganar?|完成就一定是获胜吗？
+# 10–12
+Maximize the minimum. The worst position gets 8 or 3.|최소 몫을 최대화하자. 가장 불리한 자리는 8 또는 3을 받는다.|Maximicemos el mínimo. La posición menos favorecida recibe 8 o 3.|让最低份额尽量高。最不利的位置得到8或3。
+Maximize total benefit. The sums are 24 and 29.|전체 이득을 최대화하자. 합계는 24와 29다.|Maximicemos el beneficio total. Las sumas son 24 y 29.|让总收益尽量高。总和分别是24和29。
+What moral premise turns a larger sum into a better choice?|합계가 더 크면 더 좋은 선택이라는 결론에는 어떤 도덕적 전제가 필요한가?|¿Qué premisa moral convierte una suma mayor en una opción mejor?|从总和更大推到选择更好，需要什么道德前提？
+Compare (9,9,17) with (8,8,8) first. Then lower one 9 to 3. Does equal probability require neutrality toward risk?|먼저 (9,9,17)과 (8,8,8)을 비교하고 9 하나를 3으로 낮춰라. 확률이 같으면 위험에 중립적이어야 하나?|Compara (9,9,17) con (8,8,8) y baja un 9 a 3. ¿La misma probabilidad exige neutralidad ante el riesgo?|先比较(9,9,17)与(8,8,8)，再把一个9改成3。等概率就必须对风险中立吗？
+Assume these are all available resources. Would a separate safety net weaken the case for a guaranteed minimum?|이것이 쓸 수 있는 자원의 전부다. 별도 안전망이 생기면 최소 몫 보장의 근거는 약해지나?|Son todos los recursos disponibles. ¿Una red de protección adicional debilitaría la defensa de un mínimo garantizado?|假设这就是全部资源。另有保障会削弱保证最低份额的理由吗？
+Repeated success supports a prediction under similar conditions.|반복된 성공은 비슷한 조건에서의 예측을 뒷받침한다.|Los éxitos repetidos respaldan una predicción en condiciones similares.|反复成功支持对相似条件的预测。
+A new climate may expose a failure that no earlier test could reveal.|새 기후에서는 이전 시험으로 드러나지 않던 결함이 나타날 수 있다.|Otro clima puede revelar una falla que las pruebas previas no detectaban.|新气候可能暴露旧测试无法发现的缺陷。
+What refutes certainty without ruling out a likely result?|어떤 반례가 확실성은 깨뜨려도 높은 가능성까지 배제하지는 못하는가?|¿Qué refuta la certeza sin descartar un resultado probable?|什么反例能推翻必然性，却不排除较高的可能性？
+Keep 100 tests. Would testing ten models change the threshold for accepting the prediction?|총 100회는 그대로 두고 모형을 열 개로 늘리면 예측을 받아들일 기준이 달라지는가?|Con 100 pruebas en total, ¿usar diez modelos cambia el umbral para aceptar la predicción?|总共仍测100次，改用十个模型会改变接受预测的门槛吗？
+Tests covered 30–70% humidity. Compare 30→60% with 40→80%. Which prediction reaches beyond the data?|시험 습도 범위는 30~70%다. 30→60%와 40→80% 중 어느 예측이 자료 범위를 벗어나는가?|Se probó con 30–70% de humedad. Entre 30→60% y 40→80%, ¿qué predicción excede los datos?|测试湿度范围为30%至70%。比较30→60%和40→80%，哪项预测超出了数据范围？
+Understanding the terms makes agreement meaningful.|조건을 이해하면 동의는 의미가 있다.|Entender las condiciones da sentido al consentimiento.|理解条款就能作出有意义的同意。
+A refusal must be possible without a serious penalty.|큰 불이익 없이 거절할 수 있어야 한다.|Debe ser posible negarse sin una penalización grave.|必须能拒绝且不受重大损失。
+Could a fully informed student still be coerced?|완전히 이해한 학생도 강요받을 수 있는가?|¿Puede haber coacción aunque se entienda todo?|完全知情的学生仍可能被迫同意吗？
+Hold the summary fixed. Now allow an equivalent alternative. Which judgment changes?|요약문은 그대로 두고 동등한 대안을 허용하라. 어느 판단이 바뀌는가?|Mantén el resumen y permite una alternativa equivalente. ¿Qué juicio cambia?|保留摘要，增加等效选项。哪项判断改变？
+Would extending the deadline by two days remove every disadvantage?|마감도 이틀 늦추면 불이익이 모두 사라지는가?|¿Dar dos días más elimina toda desventaja?|截止日期也推迟两天就能消除所有不利吗？
+Psychological continuity carries obligations forward.|심리적 연속성이 있으면 의무도 이어진다.|La continuidad psicológica transmite las obligaciones.|心理连续性使义务延续。
+A single promise gives its recipient one claim, even after copying.|복제 뒤에도 약속 상대가 요구할 수 있는 이행은 한 번이다.|Una sola promesa da derecho a exigir su cumplimiento una vez, incluso tras la copia.|即使发生复制，接受一次承诺的人也只能要求一次履行。
+Does sharing a past imply two independent duties to perform in full?|과거를 공유하면 각자 전부 이행할 의무가 생기는가?|¿Compartir un pasado obliga a cada persona a cumplir todo por separado?|共享过去就意味着每人都要单独履行全部义务吗？
+If one pays in full, to whom might the other still owe something?|한 명이 전액을 갚았다면 다른 한 명은 누구에게 어떤 의무가 남는가?|Si una persona paga todo, ¿con quién podría quedar en deuda la otra?|一人还清后，另一人可能还对谁负有义务？
+Both see the signed promise. Can forgetting still excuse one of them?|둘 다 서명 기록을 확인했다. 망각은 여전히 면책 사유인가?|Ambas personas ven el compromiso firmado. ¿El olvido aún exime de responsabilidad?|两人都看过签字记录。遗忘还能免责吗？
+Respecting a valid vote honors self-government.|유효한 투표를 존중해야 자치가 실현된다.|Respetar una votación válida honra el autogobierno.|尊重有效投票才能体现自治。
+Self-government requires a continuing power to reconsider.|자치에는 결정을 다시 검토할 권한이 계속 필요하다.|El autogobierno exige conservar la facultad de reconsiderar.|自治要求持续拥有重新审议的权力。
+Can a valid procedure destroy the basis of its own authority?|유효한 절차가 자기 권위의 근거를 없앨 수 있는가?|¿Puede un procedimiento válido destruir la base de su autoridad?|有效程序能否摧毁自身权威的基础？
+Replace permanent abolition with skipping one election. Whose consent is missing?|영구 폐지 대신 한 번만 건너뛴다면 누구의 동의가 빠져 있는가?|Si se omite una sola elección, ¿de quién falta el consentimiento?|若只取消一次选举，缺少谁的同意？
+How would you justify reopening the decision to those who relied on its finality?|결정이 최종적이라고 믿고 행동한 사람들에게 재심의를 어떻게 정당화하겠는가?|¿Cómo justificarías reabrir la decisión ante quienes confiaron en que era definitiva?|如何向依赖终局决定的人解释重新审议的正当性？
+Assume all passed. Here “some” means at least one, possibly all. The statement is true.|실제로 모두 합격했다. 여기서 ‘일부’는 전원을 포함할 수 있는 ‘한 명 이상’으로 정한다. 문장은 참이다.|Todos aprobaron. Aquí «algunos» significa al menos uno, quizá todos. El enunciado es verdadero.|假设全员通过。此处“有些”约定为至少一人，可以是全体。陈述为真。
+A true statement can still invite a false inference.|참인 말도 잘못된 추론을 유도할 수 있다.|Una afirmación verdadera puede inducir una inferencia falsa.|真话也可能让人作出错误推断。
+Does literal truth suffice for honesty if the speaker foresees the misunderstanding?|화자가 오해를 예상한다면 문자 그대로 참이라는 사실만으로 정직한가?|Si se prevé el malentendido, ¿basta la verdad literal para ser honesto?|说话者若预见误解，字面真实就足以算诚实吗？
+Change only the question to “Did anyone pass?” Does the same reply now cooperate?|질문만 ‘합격자가 있나요?’로 바꾸면 같은 답이 이제는 협조적인가?|Cambia solo la pregunta a «¿Alguien aprobó?». ¿Ahora la misma respuesta resulta útil?|只把问题改成“有人通过吗？”，原回答现在算配合吗？
+Compare declining to answer with reporting that all passed. Does publishing class size matter?|답변 거절과 전원 합격 공개를 비교하라. 학급 인원 공개 여부가 왜 중요한가?|Compara negarse a responder con informar que todos aprobaron. ¿Importa si se conoce el tamaño del grupo?|比较拒绝回答与说明全员通过。班级人数是否公开有何影响？
+Give equal weight to each person's benefit.|각 사람의 이익에 같은 비중을 두자.|Demos el mismo peso al beneficio de cada persona.|同等看待每个人的利益。
+Close relationships can create special duties.|가까운 관계는 특별한 의무를 낳을 수 있다.|Los vínculos cercanos pueden crear deberes especiales.|亲密关系可能产生特殊义务。
+Which premise makes the larger benefit decisive?|더 큰 이익을 결정적 이유로 만드는 전제는 무엇인가?|¿Qué premisa vuelve decisivo el beneficio mayor?|哪条前提让较大的利益成为决定性理由？
+Remove only the promise. How much weight does kinship retain?|약속만 없애면 가족이라는 이유에 얼마만큼의 무게가 남는가?|Elimina solo la promesa. ¿Cuánto pesa aún el parentesco?|只去掉承诺，亲属关系还有多大分量？
+If a sibling ranks first under public criteria, who should decide and what does stepping aside cost?|공개 기준상 형제가 1순위라면 누가 결정해야 하며 심사에서 물러나는 대가는 무엇인가?|Si el hermano ocupa el primer lugar según criterios públicos, ¿quién decide y qué cuesta apartarse?|若按公开标准手足排名第一，应由谁决定，回避有何代价？
+“After you left, I still set out two cups each day.” The second cup suggests longing.|‘네가 떠난 뒤에도 나는 매일 두 잔을 놓았다.’ 두 번째 잔은 그리움을 암시한다.|«Después de que te fuiste, seguí poniendo dos tazas cada día». La segunda sugiere añoranza.|“你走后，我依然每天摆两只杯子。”第二只杯子暗示思念。
+The author calls it habit. Daily repetition supports that reading.|작가는 습관이라고 말한다. 매일 반복했다는 표현이 그 해석을 뒷받침한다.|Según quien escribió el texto, es costumbre. La repetición diaria respalda esa lectura.|作者说这是习惯。每天重复也支持这种解读。
+Which words support both readings? Does the author's denial settle the issue?|두 해석을 모두 뒷받침하는 표현은 무엇인가? 작가가 부정하면 논쟁은 끝나는가?|¿Qué palabras apoyan ambas lecturas? ¿La negativa del autor resuelve el debate?|哪些词同时支持两种解读？作者否认就能定论吗？
+At publication the author said longing, later habit. Which statement has authority over the unchanged text?|발표 당시에는 그리움, 훗날에는 습관이라고 했다. 그대로인 글에 어느 발언이 더 권위를 갖는가?|Al publicar habló de añoranza y después de costumbre. ¿Qué declaración pesa más si el texto no cambió?|发表时作者说是思念，后来改说是习惯。原文未变，哪次表态更有权威？
+A translation added “longingly” before “set out.” Once removed, what evidence for longing survives?|번역문에는 ‘그리워하며’가 ‘놓았다’ 앞에 추가됐다. 이를 지운 뒤에도 그리움의 근거가 남는가?|La traducción agregó «con añoranza» al poner las tazas. Al quitarlo, ¿qué indicios quedan?|译文在“摆”前加了“满怀思念地”。删去后还剩什么证据支持思念？
+Equal negligence deserves equal blame.|같은 부주의에는 같은 비난이 합당하다.|La misma negligencia merece el mismo reproche.|同等疏忽应受同等责备。
+Actual harm gives rise to a duty to repair.|실제 피해가 복구 의무를 낳는다.|El daño efectivo crea el deber de repararlo.|实际损害产生补救义务。
+Does equal blame entail equal duties to correct? Can both positions hold?|같은 비난에서 같은 정정 의무가 따라오는가? 두 입장은 양립 가능한가?|¿Un reproche igual exige igual corrección? ¿Son compatibles ambas posturas?|同等责备意味着同等纠错义务吗？两种观点能并存吗？
+Keep the pressure fixed but catch the error before release. What changes?|압박은 그대로 두고 배포 전에 오류를 발견했다면 무엇이 달라지는가?|Mantén la presión y detecta el error antes de publicar. ¿Qué cambia?|压力不变，若在发布前发现错误，会有什么改变？
+Only the editor who published no error can issue a correction. Who must notify, correct and apologize?|오류를 싣지 않은 편집자만 정정할 권한이 있다. 통지·정정·사과는 각각 누구 몫인가?|Solo puede corregir quien no publicó el error. ¿Quién debe avisar, corregir y disculparse?|只有未发布错误的编辑有权更正。谁应通知、更正和道歉？
+Choosing to delegate is itself a choice.|위임을 선택하는 것도 자기 결정이다.|Decidir delegar también es elegir.|选择委托也是自主决定。
+Autonomy depends on preserving the skill of choosing.|자율성은 선택하는 능력을 유지하는 데 달려 있다.|La autonomía depende de conservar la capacidad de elegir.|自主需要保留选择能力。
+Could freely delegated and imposed choices yield identical satisfaction?|자유로운 위임과 강제 배정이 똑같은 만족을 줄 수 있는가?|¿Delegar libremente y aceptar una imposición pueden dar la misma satisfacción?|自愿委托和强制安排能带来同样的满足吗？
+After refusing, can you choose directly or only request another suggestion?|거부한 뒤 직접 고를 때와 다른 추천만 받을 때 판단이 달라지는가?|Tras rechazar, ¿cambia tu juicio si puedes elegir o solo pedir otra sugerencia?|拒绝后可以自己选，还是只能再要一条推荐？这有何影响？
+Nonusers lose the same skill. Which causal claim changes and which ethical concern remains?|미사용자도 능력이 똑같이 낮아졌다. 어떤 인과 주장을 바꿔야 하며 어떤 윤리적 우려가 남는가?|Quienes no usan el sistema pierden la misma habilidad. ¿Qué afirmación causal cambia y qué duda ética queda?|不用系统的人能力也同样下降。要修改哪项因果主张，还剩什么伦理顾虑？
+An equally large benefit matters equally whenever it occurs.|같은 크기의 이익은 시점과 무관하게 똑같이 중요하다.|Un beneficio de igual magnitud importa igual en cualquier época.|同等收益无论何时实现都同样重要。
+Urgent needs today may take priority over uncertain gains.|오늘의 긴급한 필요가 불확실한 이익보다 앞설 수 있다.|Las necesidades urgentes de hoy pueden tener prioridad ante beneficios inciertos.|眼前的紧迫需求可以优先于不确定的收益。
+Compare the same park now and later. Which premise isolates time alone?|같은 공원을 지금과 나중에 짓는 경우를 비교하라. 시간만의 효과를 보려면 무엇을 같다고 전제해야 하나?|Compara el mismo parque hoy y después. ¿Qué debes mantener igual para aislar el tiempo?|比较现在和以后建同一座公园。要单看时间的影响，须假定什么不变？
+At 60% success, vary only the cost of failure. When do priorities reverse?|성공 확률 60%에서 실패 비용만 바꿔라. 언제 우선순위가 뒤집히는가?|Con 60% de éxito, cambia solo el costo de fracasar. ¿Cuándo se invierte la prioridad?|成功率保持60%，只改变失败代价。何时优先顺序会颠倒？
+Answer residents outside the flood zone. What burden would you redistribute?|침수 지역 밖 주민의 반론에 답하라. 어떤 부담을 다시 나눌 것인가?|Responde a quienes viven fuera de la zona inundable. ¿Qué carga redistribuirías?|回应洪泛区外的居民。你会重新分配什么负担？
+Flexible avoidance is evidence of pain.|상황에 맞춘 회피는 통증의 증거다.|Evitar el daño de forma flexible es indicio de dolor.|灵活躲避是疼痛的证据。
+An optimization rule could produce the same behavior without experience.|경험 없이도 최적화 규칙이 같은 행동을 만들 수 있다.|Una regla de optimización podría producir la misma conducta sin sentir nada.|优化规则也可能在没有感受时产生同样行为。
+Does the alternative explanation defeat proof, evidence, or both?|다른 설명이 가능하면 확실한 증명만 무너지는가, 증거의 가치도 사라지는가?|¿La explicación alternativa elimina la certeza, el valor del indicio o ambos?|另一种解释推翻的是确定性、证据价值还是两者？
+Make avoidance scripted too. Should belief and precaution require the same evidence?|회피도 대본에 따른 것으로 바꿔라. 믿음과 예방 조치에는 같은 수준의 증거가 필요한가?|Supón que evitar el daño también sigue un guion. ¿Creer y tomar precauciones exigen la misma evidencia?|假设躲避也按脚本执行。相信和采取预防措施需要同等证据吗？
+It sacrifices its last reserve of power. Compare the costs of wrongly granting and wrongly denying protection.|마지막 남은 전력을 포기한다. 잘못 보호한 경우와 잘못 보호하지 않은 경우의 비용을 비교하라.|Sacrifica su última reserva de energía. Compara el costo de proteger por error con el de negar protección por error.|它放弃最后的电量。比较误予保护和误拒保护的代价。

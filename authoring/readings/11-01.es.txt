@@ -1,0 +1,25 @@
+Tres lugares con la misma probabilidad. ¿Y ahora qué?
+Dos integrantes del comité leen la misma tabla
+El comité borró los nombres de una tabla. Solo quedan los beneficios que recibirían tres personas. El plan A reparte (8, 8, 8) y el B, (3, 9, 17). Cada persona tiene la misma probabilidad de ocupar cualquiera de los tres lugares. Nadie conoce el suyo de antemano ni puede cambiarlo después.
+Un integrante del comité cree que ya se acabó la discusión. Si cada lugar tiene una probabilidad de un tercio, basta con comparar los promedios. Otra integrante cree que el debate apenas empieza. Una cosa es conocer la probabilidad de recibir 3. ¿Conviene asumir ese riesgo?
+Una operación resolvería una diferencia de cálculo. Pero los dos coinciden en las cifras. ¿Qué cree cada quien que miden esos números?
+
+El promedio de recursos y el de bienestar
+Supongamos que las cifras representan recursos. Las primeras tres unidades permiten comer. Las cinco siguientes cubren una vivienda segura. Lo que sobra se puede dedicar a pasatiempos. Una unidad adicional no mejora la vida de la misma manera en cada etapa.
+Inventemos una escala. Las cantidades de recursos 3, 8, 9 y 17 producen, respectivamente, 3, 8, 8.5 y 10 unidades de utilidad. Cuantos más recursos hay, menor es la ganancia por cada unidad extra. La utilidad promedio de A es 8. En B, la suma es 21.5. Al dividirla entre 3, obtenemos aproximadamente 7.17.
+B gana en recursos promedio y A en utilidad promedio. Son cifras hipotéticas. El ejemplo muestra que, sin tocar las probabilidades ni las cantidades, podemos invertir el orden si cambiamos la relación entre los recursos y el bienestar.
+
+La imparcialidad según Harsanyi
+John Harsanyi propuso dar el mismo peso a la posición de cada persona, sin reservarnos un trato especial. Si todos los lugares son igualmente probables y decidimos según la utilidad esperada, acabamos comparando la utilidad promedio. Para eso necesitamos comparar la utilidad entre personas.
+Preguntar si el doble de dinero da el doble de felicidad podría desviar la discusión. Como vimos, alguien que busca elevar la utilidad promedio puede oponerse a concentrar los recursos. Antes de criticar su cálculo hay que saber qué está sumando.
+Queda una dificultad. ¿Podemos compensar pérdidas de unas personas con ganancias de otras igual que sopesamos los riesgos de nuestro propio futuro? Una cosa es que hoy yo pague un costo y mañana reciba el beneficio. ¿Y si tú pagas el costo y yo recibo el beneficio?
+
+Cuando disminuye la parte más baja
+Ahora las cifras representan niveles de bienestar comparables. Entre A (8, 8, 8) y C (9, 9, 17), tanto el principio de elevar el promedio como el de elevar el mínimo favorecen a C. Coincidir en la elección no implica coincidir en los motivos.
+Bajemos de 9 a 7 solo el primer valor de C. La suma sigue siendo 33, superior a los 24 de A, pero el mínimo baja a 7. El promedio favorece a C y el criterio del máximo mínimo favorece a A.
+Llamemos x al primer valor. La suma es x + 26. Para cualquier x entre 0 y 9, C conserva el mayor promedio. En cambio, la comparación de los mínimos se invierte al cruzar el 8. En 8 hay empate y hace falta otro criterio para decidir.
+
+Dos maneras de dar prioridad
+El prioritarismo da más peso moral a un beneficio si lo recibe alguien en peor situación. Aun así, permite tomar en cuenta ganancias suficientemente grandes para otras personas. Considerar únicamente el mínimo es una exigencia más fuerte.
+Partamos de A. La primera persona pasa de 8 a 7.99 y las otras dos mejoran muchísimo. Si la prioridad del mínimo es absoluta, rechazaremos el cambio por grandes que sean esas mejoras. Si solo damos más peso a la persona en peor situación, puede llegar un punto en que aceptemos el cambio.
+Redacta la decisión del comité. Incluye las unidades, el principio elegido y la condición que te haría cambiar de postura. Termina con razones que puedas leerle a quien recibirá menos. Aunque no esté de acuerdo, merece una explicación precisa de la carga que le estás pidiendo asumir.

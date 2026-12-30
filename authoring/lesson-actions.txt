@@ -1,0 +1,70 @@
+[philosophy]
+A definition|정의 세우기|Una definición|下定义
+Identify one example that fits your definition and one that almost fits.|정의에 들어맞는 예와 경계에 걸친 예를 하나씩 제시해요.|Da un ejemplo que encaje en tu definición y otro que casi encaje.|各举一个符合定义的例子和一个边界例子。
+Hidden assumptions|숨은 가정|Supuestos ocultos|隐含假设
+Write a fact, a conclusion and the missing link between them.|사실 하나와 결론 하나를 쓰고 둘 사이에 빠진 가정을 밝혀요.|Escribe un hecho, una conclusión y el supuesto que los conecta.|写出一个事实、一个结论及连接两者的假设。
+Opposing views|엇갈린 입장|Posturas opuestas|相反立场
+Defend both decisions and name the point where their reasons diverge.|두 입장을 각각 옹호한 뒤 판단이 갈리는 근거를 하나 찾아요.|Defiende ambas posturas e identifica dónde se separan sus razones.|分别论证两种立场并找出分歧依据。
+A counterexample|반례 찾기|Un contraejemplo|寻找反例
+Test two premises against a case where the conclusion might fail.|전제 두 개를 적고 결론이 성립하지 않을 사례로 검토해요.|Pon a prueba dos premisas con un caso donde falle la conclusión.|写出两个前提并用结论可能不成立的案例检验。
+Competing principles|원칙의 충돌|Principios en conflicto|原则冲突
+Apply two principles to the same facts and justify a priority.|같은 사실에 원칙 두 가지를 적용하고 우선순위를 정당화해요.|Aplica dos principios a los mismos hechos y justifica cuál priorizar.|对同一事实应用两个原则并论证优先顺序。
+Reply to an objection|반론에 답하기|Respuesta a una objeción|回应反驳
+Answer the strongest objection and state a condition for revising your claim.|가장 강한 반론에 답하고 주장을 수정할 조건을 하나 제시해요.|Responde a la objeción más fuerte e indica cuándo cambiarías de postura.|回应最强的反驳，说明一个修订主张的条件。
+[communication]
+One sentence|한 문장으로 전하기|Una oración|一句话传达
+Choose a listener and write one sentence they can repeat accurately.|듣는 사람을 정하고 그 사람이 정확히 따라 말할 수 있는 한 문장을 써요.|Elige a quién hablar y escribe una oración que pueda repetir con precisión.|选定听者，写出一句能让对方准确复述的话。
+Checking meaning|뜻 확인하기|Comprobar el sentido|核实意思
+Anticipate one misunderstanding and write a question to detect it.|오해할 만한 부분 하나를 찾아 뜻을 확인할 질문을 써요.|Prevé un malentendido y redacta una pregunta para detectarlo.|找出可能的误解并写一个核实问题。
+From speech to text|말에서 글로|De la voz al texto|从口头到书面
+Turn a spoken explanation into a titled notice that stands on its own.|말로 전할 내용을 제목과 본문만으로 이해할 수 있는 안내문으로 바꿔요.|Convierte una explicación oral en un aviso autónomo con título.|把口头解释改写为只看标题和正文就能读懂的通知。
+Interview|확인 인터뷰|Entrevista|访谈
+Write two neutral questions and mark the information still missing.|중립적인 질문 두 개를 쓰고 확인이 더 필요한 정보를 표시해요.|Escribe dos preguntas neutrales y señala los datos pendientes.|写两个中立问题并标记待核实的信息。
+Two audiences|두 청중|Dos públicos|两类受众
+Write versions for a friend and a family, then underline their shared facts.|친구용과 가족용 두 글을 쓰고 변하지 않은 사실에 밑줄을 그어요.|Escribe para un amigo y una familia y subraya los hechos comunes.|分别写给朋友和家人，画出相同事实。
+Reader response|독자에게 답하기|Respuesta al lector|答复读者
+Draft an announcement and answer one skeptical reader with evidence.|공개 안내문을 쓰고 의문을 제기한 독자에게 근거를 들어 답해요.|Redacta un aviso y responde con pruebas a un lector escéptico.|写一则公告，用证据回应一位质疑者。
+Reporting|사실 보도|Reportaje|报道
+Write a headline and opening paragraph without adding unverified facts.|확인되지 않은 사실을 더하지 않고 제목과 첫 문단을 작성해요.|Escribe un titular y una entrada sin agregar datos sin verificar.|不添加未经核实的信息，写出标题与导语。
+Persuasion|설득문 다듬기|Persuasión|说服
+Revise one request to address an affected person's objection.|영향을 받는 사람의 반론을 반영해 요청 한 가지를 고쳐 써요.|Reformula una petición para responder a una objeción de una persona afectada.|根据受影响者的异议修改一项请求。
+Public correction|공개 정정|Corrección pública|公开更正
+Compare a written report and oral summary, then draft a correction for both.|서면 보고와 구두 요약을 비교하고 두 경로에 쓸 정정문을 작성해요.|Compara informe y resumen oral y redacta una corrección para ambos.|比较书面报告与口头摘要，为两者拟定更正。
+[music]
+Follow the beat|박 따라가기|Seguir el pulso|跟拍
+Mark each beat of A and point to the first difference in B.|A의 각 박을 기호로 적고 B와 처음 달라지는 곳을 짚어요.|Anota cada pulso de A e identifica la primera diferencia en B.|记录A每一拍并指出B首次不同的地方。
+A new ending|새 끝맺음|Otro final|新结尾
+Locate the first difference, then change just the final beat of B.|첫 차이를 찾아 설명하고 B의 마지막 한 박만 고쳐요.|Identifica la primera diferencia y cambia solo el pulso final de B.|指出首个差异，只改B的最后一拍。
+A score for a friend|친구를 위한 악보|Partitura para otra persona|给朋友的乐谱
+Make B more distinct from A and write symbols a partner can follow.|B를 A와 더 다르게 만들고 친구가 따라 할 수 있는 기호로 적어요.|Diferencia más B de A y usa símbolos que otra persona pueda seguir.|让B与A区别更明显，写成同伴能跟随的符号。
+Two changes|두 박 바꾸기|Dos cambios|改两拍
+Notate A and B and test how changing two beats affects the contrast.|A와 B를 적고 두 박을 고친 뒤 대비가 어떻게 달라지는지 확인해요.|Anota A y B y prueba cómo cambia el contraste al modificar dos pulsos.|记下A和B，检验改两拍后对比的变化。
+Phrase boundaries|악구의 경계|Límites de frase|乐句边界
+Move one note in A and mark where the phrase seems to end before and after.|A에서 한 음을 옮기고 바꾸기 전후에 끝처럼 들리는 곳을 표시해요.|Mueve una nota de A y marca dónde parece terminar la frase antes y después.|移动A的一个音，标出改动前后听来像结尾的位置。
+An answering phrase|응답 가락|Una respuesta musical|答句
+Write a reply that preserves one feature of A and reverses another.|A의 특징 하나를 유지하고 다른 하나를 뒤집은 응답 가락을 적어요.|Crea una respuesta que conserve un rasgo de A e invierta otro.|写一个保留A的一项特征并反转另一项的答句。
+Order and tension|순서와 긴장|Orden y tensión|顺序与张力
+Compare A–B and B–A and cite two beats where tension changes.|A–B와 B–A를 비교하고 긴장이 달라지는 두 박을 근거로 제시해요.|Compara A–B y B–A y cita dos pulsos donde cambia la tensión.|比较A–B与B–A，指出张力改变的两拍。
+Listening test|청취 시험|Prueba de escucha|听辨测试
+Change one element after the opening and design a recognition test.|도입부 뒤의 요소 하나만 바꿔 듣는 사람이 원곡을 알아보는지 시험해요.|Cambia un elemento tras el inicio y diseña una prueba de reconocimiento.|只改变开头后的一个要素，设计辨认测试。
+Arrangement|장면을 위한 편곡|Arreglo para una escena|场景编曲
+Arrange A–B–A for a scene, marking tempo and dynamics in each section.|장면 하나를 정해 A–B–A로 편곡하고 각 부분의 빠르기와 셈여림을 표시해요.|Arregla A–B–A para una escena e indica tempo e intensidad en cada parte.|为一个场景编排A–B–A，标注各段的速度和力度。
+[biology]
+Two readings|두 값 읽기|Dos medidas|两个读数
+Read A and B with units and find how far apart they are.|A와 B를 단위와 함께 읽고 두 값의 차이를 구해요.|Lee A y B con unidades y calcula cuánto difieren.|读出A、B和单位，求两者相差多少。
+Repeat observations|반복 관찰|Observaciones repetidas|重复观察
+Compare which condition has the larger reading in each of two pairs.|두 쌍에서 각각 어느 조건의 값이 큰지 비교하고 같은 점을 찾아요.|Compara qué condición tiene mayor valor en cada uno de dos pares.|比较两组中哪种条件的数值较大，找出共同点。
+Make a prediction|예상과 관찰|Una predicción|预测与观察
+Predict the third pair from the first two and compare it with the revealed result.|첫 두 쌍으로 셋째 쌍을 예상하고 공개한 값과 대조해요.|Predice el tercer par a partir de los dos primeros y comprueba el resultado.|用前两组预测第三组，再与实际值对照。
+Signed differences|차이의 방향|Diferencias con signo|差值方向
+Calculate B − A in three pairs and explain positive, negative or zero results.|세 쌍의 B − A를 구하고 양수·음수·0이 무엇을 뜻하는지 설명해요.|Calcula B − A en tres pares e interpreta el signo o el cero.|计算三组B − A并说明正、负或零的含义。
+Averages and exceptions|평균과 예외|Medias y excepciones|平均值与例外
+Compare each difference with the difference of means and identify the largest deviation.|각 쌍의 차이를 평균 차이와 비교하고 가장 멀리 떨어진 쌍을 찾아요.|Compara cada diferencia con la diferencia de medias e identifica la mayor desviación.|对照各组差值与平均差，找出偏离最大的一组。
+Alternative causes|다른 원인|Causas alternativas|其他原因
+Draw two possible causes of the measured difference and propose a way to distinguish them.|측정값 차이를 설명할 원인 두 가지를 그림으로 나타내고 구별할 방법을 제안해요.|Dibuja dos causas posibles y propón cómo distinguirlas.|画出解释差值的两种原因，提出区分方法。
+Sample limits|표본의 한계|Límites de la muestra|样本局限
+Compute the range of paired differences and explain one risk of sample selection.|짝별 차이의 범위를 구하고 표본을 고를 때 생길 수 있는 편향을 하나 설명해요.|Calcula el rango de diferencias y explica un sesgo de selección.|求配对差值的极差并解释一种抽样偏差。
+Leave one out|한 쌍씩 제외하기|Excluir un par|逐组剔除
+Remove one pair at a time and see if the mean difference changes sign.|한 쌍씩 빼고 남은 평균 차이의 부호가 달라지는지 확인해요.|Excluye un par por turno y comprueba si cambia el signo de la diferencia media.|逐次去掉一组，检查平均差是否变号。
+Competing explanations|설명 비교하기|Explicaciones rivales|比较解释
+State a claim limited to three pairs and propose a measurement that separates two explanations.|세 쌍에 한정한 주장을 쓰고 두 설명을 구별할 추가 측정을 제안해요.|Formula una afirmación limitada a tres pares y propón una medición que distinga dos explicaciones.|提出限于三组的主张，并设计能区分两种解释的测量。

@@ -1,0 +1,21 @@
+Elegir que alguien más decida
+Dos versiones del botón para rechazar
+En la app de recomendaciones de las dos escuelas hay un botón de rechazo en el mismo lugar. En el primer caso, al rechazar, se abre la lista completa de actividades y el procedimiento para solicitar directamente. En el segundo caso, aparece otra recomendación. En ambos casos, no se asigna forzadamente una actividad a un estudiante que la ha rechazado.
+Ambos casos podrían decirse que no molestan al estudiante. Pero ¿es posible que ambos ofrezcan al estudiante la misma alternativa que él mismo busca y propone? Si se separan el derecho de rechazar y el derecho de elegir, la diferencia entre la pantalla se vuelve evidente.
+
+Lo que queremos llegar a desear
+Harry Frankfurt distinguió entre el deseo de hacer algo y el deseo de que sea precisamente ese deseo el que nos lleve a actuar.
+Aunque quieras seguir viendo el video, tal vez no quieras convertirte en alguien que se mueve por ese deseo.
+Por el contrario, un estudiante que quiere practicar instrumentos de forma constante, pero que cada noche empieza por otras cosas, puede pedirle a sí mismo que se arregle el horario de práctica automáticamente. Es como si tuviera un mecanismo que disminuye sus decisiones inmediatas y le ayudara a seguir con el plan que le importa.
+
+Cuándo delegar sigue siendo mi decisión
+La persona que le puso el plan a un amigo no vuelve a elegir nada cuando actúa según lo previsto. Aun así, puede decidir qué objetivo perseguir y cuándo terminar el encargo, y así el plan puede convertirse en una herramienta de decisión propia. Es por eso que no es fácil recuperar la autonomía solo por el número de decisiones que tomó directamente.
+El sistema de recomendaciones debe preguntar también quién tiene el derecho de cambiar los objetivos. Si el estudiante quería mejorar sus habilidades, pero la app cambió la dirección hacia mostrar pantallas por más tiempo, entonces dudo que el primer encargo siga siendo válido para justificar todas las recomendaciones.
+
+Distintos caminos a la misma satisfacción
+Imaginemos que los estudiantes eligen la misma actividad final y que el nivel de satisfacción es igual. El primer principio es que se priorice la realización de un plan que haya sido autorizado espontáneamente, y el segundo principio es que se priorice la capacidad de encontrar razones que uno considere creíbles y de modificarlos. Ambos principios permiten delegar.
+Ahora, supongamos que eliminamos solo el menú de solicitud directa. Aunque todos sigan disfrutando con la recomendación actual, el ejercicio de crear caminos alternativos podría reducirse. El punto de conflicto es cuánto más intervención permitimos, basándonos en el riesgo de perder habilidades que aún no han aparecido.
+
+La paradoja de obligar a elegir
+El colegio dice que quiere aumentar la autonomía y, todos los días, le lee a cada estudiante una lista completa desde el principio hasta el final y le explica por qué. Aunque el ejercicio de elegir es constante, para los estudiantes que ya pensaron bien sus decisiones y solo quieren repetirlas sin esfuerzo, eso representa otra forma de obligación.
+Diseña una solución que cambie solo un elemento: el periodo de delegación, el momento de revisar metas o el camino de volver a elegir directamente. ¿En qué casos se mantiene la recomendación automática y en qué momentos se debe volver a pedir consentimiento? Muestra juntos los casos en que ambos principios llegan a la misma conclusión y en que se separan.

@@ -48,6 +48,7 @@
  }
  function open(subject,g,anchor){
   id=subjects.includes(subject)?subject:subjects[0];
+  document.body.dataset.subject=id;
   if(!id){article.textContent='현재 열려 있는 과정이 없습니다.';return}
   const courses=academyCourses[id].courses;
   const grades=['K',...Array.from({length:12},(_,i)=>String(i+1))].filter(x=>courses[x]);
@@ -63,6 +64,13 @@
   $('#grade').value=grade;
   for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',b.dataset.id===id);
   $('h1').textContent=course.title;$('#goal').textContent=id==='economy'&&grade!=='12'?(grade==='5'?'한정된 돈으로 선택하고 포기한 것과 얻은 것을 설명해요.':'기간과 단위를 통일해 예산과 거래량을 비교합니다.'):methods[id][0];
+  const pilot=$('#pilot');
+  const unit={'biology-4':2,'biology-9':72}[key];
+  pilot.hidden=!unit||publication[id].hiddenLessons.includes('unit-'+unit);
+  if(!pilot.hidden){
+   pilot.href='pilot.html?lesson='+key;
+   pilot.textContent='시범 탐구 · '+(unit===2?'잎과 물의 이동':'생물다양성')+' ↗';
+  }
   const added=course.steps.findIndex(s=>s.phase==='개념');
   const jump=$('#investigate');
   jump.hidden=added<0;

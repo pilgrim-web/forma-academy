@@ -1,0 +1,20 @@
+¿Qué merece llamarse juego?
+Cuando se quita el marcador
+Un pequeño biblioteca está haciendo la lista de juegos de préstamo. El ajedrez y los juegos de mesa entraron fácilmente. La reunión se detuvo en un rompecabezas en el que todos los participantes buscaban pistas para completar la historia. No hay puntuación ni límite de tiempo, y se puede terminar la historia de varias formas distintas.
+Un editor dice que debe diferenciar entre actividades colaborativas y juegos, para que los usuarios sepan dónde buscar. Otro dice que ya muchos la llaman "juego colaborativo" y que si no pone los ejemplos más buenos, ¿qué sentido tiene el diccionario?
+
+¿Qué clase de definición necesitamos?
+Una definición que explique cómo realmente se usan las palabras en la vida real y otra que defina cómo se usarán en un propósito específico tienen métodos de evaluación distintos. La primera debe explicar ampliamente los usos reales, y la segunda debe ayudar a alcanzar un objetivo determinado.
+Si la biblioteca crea un puesto que solo preste objetos para eventos, sería más práctico incluir solo actividades que permitan determinar el ganador. Sin embargo, no se puede concluir que, simplemente por no estar en ese puesto, no se pueda usar la palabra "juego" en el lenguaje cotidiano.
+
+A favor de un límite claro
+Jugar y trabajar en equipo pueden tener metas que se alcanzan siguiendo un camino fijo. El criterio claro de victoria o derrota nos dice cuándo terminar una tarea y empezar otra. Si es posible que todo el equipo pierda, entonces entender que hay una victoria compartida es algo que sí se puede imaginar, aunque el otro equipo no esté presente.
+Esta visión tiene un problema al pensar que todo lo que se completa es una victoria. Si llamamos victoria a leer juntos un libro entero, ¿se convierte automáticamente una reunión de discusión en un juego? Deberíamos explicar también estructuras especiales que se necesitan para que la victoria sea válida.
+
+A favor de los rasgos compartidos
+El que se enfoca en la similitud familiar de Wittgenstein examina el puntaje, el orden, las reglas, los papeles ficticios y los obstáculos espontáneos, y los mira desde distintos ángulos. Si no hay victoria, no borra por completo la similitud en general. Es útil para explicar un nuevo tipo de juego.
+La objeción es que podrías elegir cualquier similitud. Limpiar y jugar al ajedrez tienen algo en común: ambos implican mover las manos. Para que esta explicación tenga fuerza, hay que dar ejemplos y casos de contraste que muestren cuál similitud realmente importa en la clasificación del usuario.
+
+Un catálogo que sirva a ambas partes
+Los editores consideran poner pequeños marcadores de búsqueda como "competencia", "cooperación", "tiempo limitado", "completación conjunta" al lado de la categoría principal "juego". Es una forma de apoyar distintos propósitos de uso sin imponer una única solución. Aún queda la decisión de qué tipo de material incluir en la categoría principal.
+Si investigamos cómo los usuarios de la biblioteca llaman a los rompecabezas, ¿qué teoría ganará fuerza? Por el contrario, si todos los usuarios usan el mismo término, ¿por qué tendríamos que rediseñar las reglas del torneo? Vamos a separar evidencia empírica y propósito de clasificación para dar el consejo final.

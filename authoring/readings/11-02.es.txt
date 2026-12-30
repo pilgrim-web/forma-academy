@@ -1,0 +1,21 @@
+¿Un modelo cien veces o cien modelos una vez?
+Lo que oculta el número de pruebas
+Los presupuestos de los dos laboratorios son iguales. El primero hace pasar el carrito por un modelo solo, cien veces. El segundo prueba cien modelos diferentes, cada uno con un solo recorrido. En la primera línea de ambos informes dice 100% de éxito. Desde el momento en que te preguntan qué descubrieron, el contenido de los informes ya cambia.
+Si quieres saber cuándo se desgasta un componente bajo cargas repetidas, el registro del primero te sirve. Si te preguntan cómo varía el estado de ensamblaje de cada pieza producida, los datos del segundo te dan más información. Lo que cuentan en "cien veces" puede ser el número de usos en un lado y el número de productos en el otro.
+
+La prueba que buscaba Popper
+Cal Popper cuestionó el modo en que se reúnen ejemplos favorables a una teoría. Si una teoría puede explicar cualquier observación, parece muy flexible a simple vista. Pero si no tiene ningún riesgo de equivocarse, entonces el significado de que pasó el examen se debilita.
+Mira este argumento: "Todos los modelos de este diseño soportan cargas especificadas durante múltiples pruebas". Si planeas probar un modelo de cien unidades, una vez cada vez, no tienes ninguna oportunidad de detectar un fallo hasta la veinticuarta prueba. Observaciones abundantes no significan siempre pruebas estrictas.
+
+Refutar y diagnosticar
+Al decir que el modelo se derrumbó en la veinticuarta revisión, el diseñador afirma que el peso real del carro superó los estándares. Esa respuesta podría ser solo una excusa para evitar evidencias desfavorables, pero también podría haber un motivo legítimo de duda.
+Si hay registro independiente del báscula y el peso del carro está dentro de los límites, entonces esa explicación se debilita. Por el contrario, si al revisar nuevamente con un peso estándar, la báscula mostró una gran desviación, entonces deberíamos postergar el juicio sobre el diseño.
+La prueba toca tanto la afirmación sobre el diseño como supuestos auxiliares sobre el instrumento de medición.
+
+Dos principios para un presupuesto limitado
+El primer principio es dar prioridad a pruebas que puedan revelar la hipótesis de falla más grave. El segundo principio es investigar al máximo las diferencias de fabricación que aún no se han revisado. Ambos principios son razonables, pero si los defectos de fabricación y el desgaste a largo plazo representan riesgos distintos, entonces el presupuesto debe distribuirse de forma diferente.
+El equilibrio entre probar diez veces con diez repeticiones parece bien equilibrado. Sin embargo, si los daños aparecen a partir de la undécima prueba, entonces todas las pruebas terminan justo después de la anterior. El hecho de que la solución sea simétrica no garantiza que el diseño sea válido.
+
+Un solo cambio que puede invertir la decisión
+Se ha introducido nueva información. El modelo se utiliza solo en una sola exposición y no se reutiliza. El proceso de fabricación y el costo total de pruebas permanecen iguales. ¿Cómo cambia el valor de la información sobre cargas repetidas y el valor relativo de la información sobre desviaciones en la fabricación?
+Ahora analicemos al revés: supongamos que un modelo se exhibe todos los días. Si queremos mantener la misma asignación de recursos en ambos casos, necesitamos un motivo adicional para justificar que esos riesgos sean tan elevados. Imagina que expresas públicamente un solo fallo que no lograste detectar en una prueba de laboratorio, y luego escribes una decisión que defiende la asignación del presupuesto a pesar de ese límite.

@@ -12,7 +12,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{pat
   await p.selectOption('#home-language','ko');
   assert.equal(await p.locator('.learn-guide h2').count(),4);
   assert.equal(await p.locator('.course-card').count(),visible.length);
-  assert.equal(await p.locator('.course-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),3);
+  assert.equal(await p.locator('.course-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),4);
   for(const desc of await p.locator('.course-heading p').allTextContents())assert.equal(desc.split(/[.?!]/).length,4);
   await shot('home');
   await p.locator('#courses').scrollIntoViewIfNeeded();await shot('grid');

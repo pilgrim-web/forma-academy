@@ -1,0 +1,12 @@
+No map|지도 없음|Sin mapa|无地图
+Cannot hear the reply|답을 듣지 못함|No oye la respuesta|听不到回复
+Can answer only yes or no|예·아니요만 답할 수 있음|Solo responde sí o no|只能回答是或否
+Needs an exact reference|정확한 기준 필요|Necesita una referencia precisa|需要明确参照
+Missed the first step|첫 단계 놓침|Perdió el primer paso|错过第一步
+Heard only one side|한쪽 말만 들음|Oyó una sola versión|只听过一方
+Rejects the first proposal|첫 제안 거절|Rechaza la primera propuesta|拒绝首个提议
+Wants to generalize to everyone|모두에게 일반화하려 함|Quiere generalizar a todos|想推广到所有人
+Can make only one edit|한 곳만 수정 가능|Solo puede hacer un cambio|只能改一处
+Knows the ending only|결말만 알고 있음|Solo conoce el final|只知道结局
+No screen available|화면 사용 불가|Sin pantalla|没有屏幕
+Shared the original already|이미 원문을 공유함|Ya compartió el original|已转发原文

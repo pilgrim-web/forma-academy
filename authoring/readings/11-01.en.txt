@@ -1,0 +1,25 @@
+Three Places, Equal Odds. Now What?
+Two Panelists Read the Same Table
+A committee has removed the names from a table. All that’s left is what three people would get under two arrangements. Plan A gives them (8, 8, 8). Plan B gives them (3, 9, 17). Each person has an equal chance of landing in any one of the three positions. Nobody knows their position in advance or gets to trade afterward.
+One committee member thinks that settles it. If the odds are one in three, compare the averages. Another thinks the debate has just begun. Knowing exactly how likely you are to get 3 is one thing. Is that a risk you ought to accept?
+If they disagreed about the odds, a calculation might settle the dispute. They agree on the numbers. What, exactly, do they think those numbers measure?
+
+Average Wealth and Average Well-Being
+Suppose the numbers represent resources. The first three units buy food, the next five pay for safe housing, and any extra goes to hobbies. An extra unit may make a much bigger difference to someone who needs a meal than to someone buying a new game.
+Let’s try an imaginary scale. Resource levels of 3, 8, 9 and 17 yield 3, 8, 8.5 and 10 units of utility, respectively. More resources still help, but the gain per unit falls. Plan A averages 8 units of utility. For B, the sum is 21.5. Divide by 3 to get about 7.17.
+B leads in average resources, A in average utility. This isn’t a survey finding. It’s a counterexample. The odds and resource amounts stayed the same. Changing how resources contribute to well-being reversed the ranking.
+
+What Impartiality Meant to Harsanyi
+John Harsanyi proposed taking every person’s position equally seriously, with no special treatment for yourself. If each position is equally likely and you choose by expected utility, you end up comparing average utility. That requires a way to compare utility across people.
+A critic who asks whether twice as much money means twice as much happiness may miss the point. As our example shows, someone who cares about average utility could oppose concentrating resources in a few hands. First find out what your opponent is adding up.
+There’s a deeper question. Can we make trade-offs across different people in the same way we balance risks in our own future? If I bear a cost today and I get the benefit tomorrow, that’s one thing. What if you bear the cost and I get the benefit?
+
+When the Lowest Share Drops
+Now take the numbers to be comparable measures of well-being. Compare A (8, 8, 8) with C (9, 9, 17). Both the average and the lowest level are higher in C. Agreeing on the choice doesn’t mean agreeing on the reason.
+Lower only the first entry in C from 9 to 7. The sum is still 33, well above A’s 24, but the minimum drops to 7. The average favors the revised C. Maximizing the minimum favors A.
+Call the first entry x. The sum is x + 26. For every x from 0 through 9 the average favors C. The minimum changes the ranking as x passes 8. At exactly 8, the minima tie. You’d need another rule to break that tie.
+
+Two Ways to Give Priority
+Prioritarianism gives extra moral weight to a benefit when it goes to someone worse off. That leaves room for sufficiently large gains to others to matter. Looking exclusively at the lowest level is a stronger commitment.
+Take A and lower one person’s level from 8 to 7.99 while increasing the other two people’s well-being dramatically. A strict rule of maximizing the minimum rejects the change, however large those gains. A rule that gives extra weight to the worse off might eventually accept it.
+Write the committee’s decision. Specify your units, your principle and a condition under which you’d reverse your choice. End with reasons you could read aloud to the person getting the least. Even if they disagree, they deserve an accurate account of the burden they’ve been asked to bear.

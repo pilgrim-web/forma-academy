@@ -1,0 +1,20 @@
+A True Statement, a False Impression
+The Day Everyone Passed
+The evaluator holds a results sheet showing all twelve evaluators passed. To the family waiting in the hallway, he says, "Some students passed." The family immediately asks, "Who failed?" The evaluator protests, "I've never said anyone failed."
+Here, to separate the debate, we agree that "some" means "one or more, possibly all." In everyday English, listeners often take “some” to mean “some but not all.” Even after making this agreement, misunderstandings still occur.
+
+Which Way Does the Inference Run?
+If "everyone passed" is true under the condition that "at least one person passed," then "at least one person passed" must also be true. But the reverse doesn't hold. A counterexample is the case where only one out of twelve passed. So, does the statement "at least one passed" lead us to conclude that "not everyone passed"?
+The very first scene itself serves as a counterexample. Even if all twelve passed, the condition "at least one passed" is still satisfied. However, the family's speculation in the conversation might not be based on any valid reason—could just be a random error.
+
+Grice on Conversation
+Philosopher Paul Grice distinguished between the content directly expressed in speech and the content implied through context. Because we generally expect our conversation partners to cooperate toward a shared goal, listeners infer why a particular expression was chosen. This indirectly conveyed content is called conversational implicature.
+Suppose an evaluator who knows the full outcome can speak freely, and the family is curious about everyone’s results. If everyone passed, it would make more sense to just say that. The family would likely assume the reason they chose a weak expression was because they simply couldn’t afford to use a stronger one.
+
+One More Sentence
+If the evaluator adds, "At least one passed, and in fact, everyone passed," the first sentence may seem awkward, but there's no logical contradiction. On the other hand, "At least one passed, and no one passed" cannot be true at the same time.
+This difference reflects whether the addition is a guess that can be dismissed or a clue that logically follows from the sentence's meaning. Just because a family impression is strong doesn't mean it's logically inevitable. Conversely, even if an impression is something that can be dismissed, that doesn't mean the speaker can escape responsibility.
+
+From Truth to Honesty
+The statement “The evaluator’s words are true. Therefore, the evaluator is honest” requires the assumption that whenever a statement is true, the evaluator is honest. If we assume the evaluator chose weak language deliberately to make it seem like a dropout exists, then maintaining this premise becomes difficult.
+Now let’s change the scenario so the evaluator only sees the first row of the list. The truth value of the statement remains the same—does the judgment of honesty change? Let’s lay out the assumptions: what the speaker knows, the impression they expect, and the standard they use to judge honesty.

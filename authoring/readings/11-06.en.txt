@@ -1,0 +1,20 @@
+An Experiment in Changing the Question
+Hearing the Same Answer Twice
+The first interviewer asks if there's at least one candidate who's being accepted. The second interviewer asks if there's at least one candidate who's being rejected. The evaluator who knows everyone's outcome answers both questions with "At least one person was accepted."
+The first interviewer can then write "yes" on the record sheet. The second interviewer can't definitively say either "yes" or "no" to the same statement. It's a small experiment showing how different people are at judging the truth of a statement based on the question asked.
+
+How Questions Divide the Possibilities
+Suppose four people take the test. The number of qualifiers can range from 0 to 4—five possibilities total. The question "Is there at least one qualifier?" splits the cases between 0 and the rest. The question "Is there at least one dropout?" splits the cases between 4 and the rest. These two questions create different boundaries.
+"At least one qualifier" eliminates only the case of zero. Among the remaining cases—1, 2, 3, and 4—the first three have dropouts, and the last one doesn’t. You can verify why the answer doesn’t add new information and still fails to resolve the question by counting out the possible cases.
+
+Information and Relevance
+Grice’s principle of conversational cooperation includes the expectation that speakers will provide just enough information to achieve the purpose of the conversation. If a family member is asked about a dropout and the evaluator knows exactly how many chairs are set up in the testing room, that detail—no matter how many facts there are—won’t help much.
+On the other hand, a simple "no" can clearly indicate the fate of everyone, depending on the question it follows. We can’t judge the completeness of an answer by the number of words. First, we have to determine what kind of distinction the conversation is trying to make.
+
+Who May Say What?
+the first rule is to avoid speaking beyond confirmed facts. The second rule is to require the other person to fully answer any question they’re trying to resolve. If you’ve seen all the results and have the authority to present them, you can say there are no dropouts, following both rules.
+Now let’s just change the knowledge. If the evaluator only verified one pass candidate’s data, they can’t answer the second question with “yes” or “no.” In that case, saying “I couldn’t verify it” helps ensure the other person doesn’t walk away with a false sense of certainty.
+
+When Silence Helps
+We distinguish between cases where information is known but cannot be disclosed, and cases where information is unknown and therefore cannot be answered. Treating both as the same "I don't know" may preserve information privacy, but it can also create false beliefs about what the speaker actually knows.
+Go back to the first two questions. In the first, provide only the question; in the second, provide only the speaker's information. Then, formulate a response. When you can't resolve the other person's doubt, decide how much to reveal as justification, and then examine an exception where the result is revealed solely through that justification.

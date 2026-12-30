@@ -1,0 +1,200 @@
+{
+  "schema": "forma.engine-improvement-handoff.v1",
+  "handoff_id": "FA30-EQC-20261224-01",
+  "created_date": "2026-12-24",
+  "project": "forma-academy",
+  "constitution": {
+    "file": "../FORMA-ACADEMY-3.0-EDUCATION-QUALITY-CONSTITUTION.md",
+    "id": "FA-EQC-3.0",
+    "revision": "0.1",
+    "status": "owner_review_pending"
+  },
+  "scope": {
+    "classification": "design_and_evidence_only",
+    "authorized_order": [
+      "approve_education_quality_constitution",
+      "map_california_curriculum_and_existing_content",
+      "specify_and_implement_alledu_vnext_integration"
+    ],
+    "current_phase": "constitution_draft",
+    "engine_mutation_performed": false,
+    "release_approval_performed": false,
+    "publication_performed": false,
+    "automatic_import_or_execution_authorized": false
+  },
+  "repository": {
+    "remote": "pilgrim-web/forma-academy",
+    "branch": "main",
+    "head": "65f60f41a9a5e29dc823c779be4c4fa8668efc3b",
+    "remote_main_comparison": "identical_committed_history",
+    "uncommitted_work_present": true,
+    "preserve_existing_work": true
+  },
+  "observed_engine_evidence": [
+    {
+      "id": "OBS-ALLEDU-01",
+      "component": "allEdu",
+      "source_paths": ["~/.allEdu/alledu.py", "~/.allEdu/20_LOCAL_AUTHORING.md"],
+      "observation": "The current authoring compiler accepts a six-part localized lesson spec and generates a draft. Its structural validation does not establish disciplinary correctness or sufficient teaching depth.",
+      "reproduction": {
+        "method": "Temp-directory-only synthetic lesson, using compile_lesson with a structurally valid example spec altered to math, Grade 8, and all locale parts set to '2+2=5'.",
+        "observed": "status=draft; generated without semantic rejection",
+        "expected_future": "Draft storage may be allowed; positive content validation and approved release must be blocked until factual error is corrected."
+      },
+      "status": "reproduced",
+      "constitution_articles": ["FA-Q03", "FA-Q06", "FA-Q09", "FA-Q13"]
+    },
+    {
+      "id": "OBS-ALLEDU-02",
+      "component": "allEdu",
+      "source_paths": ["~/.allEdu/assessment/engine.py", "~/.allEdu/assessment/subjects.py"],
+      "observation": "Catalog contains four registered assessment paths: economics scarcity-v1, philosophy g5-reasons-v1, mathematics fractions-v1, physics motion-v1. These paths do not constitute coverage of Forma's full catalog.",
+      "verification": {
+        "command": "python3 -B alledu.py catalog; python3 -B -m unittest discover -q",
+        "test_count": 48,
+        "result": "pass",
+        "scope": "existing engine tests only; not student learning or full curricular coverage"
+      },
+      "status": "reproduced",
+      "constitution_articles": ["FA-Q02", "FA-Q04", "FA-Q09"]
+    },
+    {
+      "id": "OBS-FORMA-01",
+      "component": "Forma Academy",
+      "source_paths": ["authoring/build.py", "authoring/structure.py", "explore.js", "VERIFICATION-2.1.md"],
+      "observation": "Four new subjects use a 12-theme by nine-grade generator. Grade-specific modifications and some deeper material exist, but numeric, scenario, or prompt changes alone do not establish distinct grade-level knowledge. The builder does not require a per-lesson external standards mapping or allEdu approval in its input.",
+      "status": "source_review",
+      "constitution_articles": ["FA-Q02", "FA-Q04", "FA-Q08", "FA-Q13"]
+    },
+    {
+      "id": "OBS-VNEXT-01",
+      "component": "vNext Governance",
+      "source_paths": ["~/.vNext/repos/production_governance_core/core/services/review_scope.py", "~/.allEdu/handoff.py", "verification/orchestrator.txt"],
+      "observation": "The governance flow checks roles, review decisions, immutable evidence and scope; allEdu handoff checks the pinned teacher evidence and regenerated HTML. This does not establish the educational substance of the evidence or control all Forma site releases.",
+      "verification": {
+        "command": "python3 -B -m unittest tests.integration.test_review_journal tests.core.test_governance_service tests.core.test_transition_policy -q",
+        "test_count": 19,
+        "result": "pass",
+        "scope": "selected governance review and transition tests"
+      },
+      "status": "reproduced",
+      "constitution_articles": ["FA-Q13", "FA-Q14"]
+    },
+    {
+      "id": "OBS-ORCH-01",
+      "component": "Orchestrator",
+      "source_paths": ["~/.vNext/repos/production_governance_core/orchestrator/service.py"],
+      "observation": "A read-only constitution proposal was compiled in memory with the review-first path.",
+      "verification": {
+        "request_id": "forma30-constitution-20261224",
+        "status": "plan_ready",
+        "pattern": "review_first_coordination",
+        "guardrails": "pass",
+        "planning_only": true,
+        "truth_owned": false,
+        "authority_owned": false,
+        "target_layers": [
+          "orchestrator.contracts",
+          "sdk_public_edge",
+          "vnext_operator.runtime",
+          "core_governed_services",
+          "result_review",
+          "orchestrator.inspection"
+        ]
+      },
+      "status": "executed_plan_only",
+      "constitution_articles": ["FA-Q13", "FA-Q14"]
+    }
+  ],
+  "proposed_regression_cases": [
+    {
+      "id": "EQ-NEG-001",
+      "articles": ["FA-Q03", "FA-Q06", "FA-Q09", "FA-Q13"],
+      "target": "allEdu semantic and assessment validation",
+      "input_fixture": "synthetic wrong arithmetic: 2 + 2 = 5",
+      "required_result": "block positive content verification and release; record factual mismatch; retain draft only",
+      "observed_current": "draft generated by structural compiler",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "EQ-NEG-002",
+      "articles": ["FA-Q02", "FA-Q04"],
+      "target": "curriculum mapping",
+      "input_fixture": "Grade 8 slope lesson has only point-pair computation, claims complete 8.F.4 coverage",
+      "required_result": "mark partial coverage; require modeling and interpretation evidence or explicitly narrower scope",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "EQ-NEG-003",
+      "articles": ["FA-Q02", "FA-Q04", "FA-Q08"],
+      "target": "grade progression reviewer",
+      "input_fixture": "Generic biology A/B comparison with changed numbers claims high-school DNA-and-protein competency",
+      "required_result": "reject unsupported grade-level and standard claim; request substantive content, evidence and assessment",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "EQ-NEG-004",
+      "articles": ["FA-Q03", "FA-Q08"],
+      "target": "reference registry and rights gate",
+      "input_fixture": "citation with unverifiable locator or reference-only commercial workbook content marked redistributable",
+      "required_result": "hold until existence, relevance and permission are verified; prohibit full-content ingestion or redistribution without permission",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "EQ-NEG-005",
+      "articles": ["FA-Q06", "FA-Q07", "FA-Q09"],
+      "target": "lesson and question contract",
+      "input_fixture": "assessment refers to an unknown quantity or uses undeclared information, or generated problem has zero denominator",
+      "required_result": "reject affected assessment or generation template; require correction and boundary tests",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "EQ-NEG-006",
+      "articles": ["FA-Q09", "FA-Q10"],
+      "target": "translation parity",
+      "input_fixture": "English question says increase by 20%; other locale says decrease by 20%",
+      "required_result": "block localized release; invalidate affected translation approval and re-review linked answer",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "EQ-NEG-007",
+      "articles": ["FA-Q11", "FA-Q12"],
+      "target": "technical release gate",
+      "input_fixture": "required lesson assets depend on network or a saved course loses progress after reopening",
+      "required_result": "hold affected deployment target; require offline and preservation regression evidence",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "EQ-NEG-008",
+      "articles": ["FA-Q13", "FA-Q14"],
+      "target": "vNext evidence and release gate",
+      "input_fixture": "successful planning result with missing teacher approval, modified approved artifact hash, or unapproved policy score change",
+      "required_result": "no release; distinguish plan, content approval, artifact integrity and publication; require authorized new review",
+      "implementation_status": "proposed"
+    }
+  ],
+  "reference_registry_pointer": {
+    "constitution_appendix": "A",
+    "reference_ids": ["R01", "R02", "R03", "R04", "R05", "R06", "R07", "R08", "R09", "R10", "R11", "R12", "R13"],
+    "handling": "Use checked source metadata, standard identifiers, independently authored concepts and links. Do not ingest or redistribute full third-party content unless permitted. No student personal data."
+  },
+  "feedback_cycle": [
+    "record_observation_and_affected_requirement",
+    "reproduce_on_synthetic_or_permitted_inputs",
+    "propose_change_and_impact",
+    "review_by_authorized_humans",
+    "run_positive_and_negative_regression_tests",
+    "record_results_and_version_dependency",
+    "admit_approved_change_only",
+    "re-review_affected_lessons"
+  ],
+  "authority_limits": {
+    "allEdu": "prepare educational content and evidence; cannot self-approve content or relax the constitution",
+    "orchestrator": "plan and coordinate; no canonical approval or publication authority",
+    "vNext": "verify scope, role, evidence, decision and approved version; cannot infer truth from plan success",
+    "Forma": "render and package approved results; preserve static offline platform",
+    "human": "owner approves the constitution; independent subject and language reviewers approve substance; authorized operator approves release"
+  },
+  "status": "pending_owner_review_and_curriculum_mapping",
+  "note": "This is a proposed machine-readable handoff for later engineering, not a registered allEdu or vNext input schema, completed engine modification, approval, or command to execute."
+}

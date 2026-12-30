@@ -83,10 +83,11 @@
     document.querySelector('#how').hidden=document.querySelector('#help-link').hidden=!korean;
     document.querySelector('.eyebrow').textContent=korean?'5개 언어　·　과목별 오프라인 학습':'FORMA　/　OPEN CLASSROOM';
     if(korean){
-      h.firstChild.textContent='직접 발견하고,';
-      h.querySelector('em').textContent='내 말로 설명해요.';
-      document.querySelector('.hero-copy > p').textContent='그래프를 움직이고, 실험을 예측하고, 자료에서 근거를 찾아보세요. 가입 없이 내 수준에 맞는 수업부터 시작할 수 있어요.';
+      h.firstChild.textContent='내 속도로 배우는';
+      h.querySelector('em').textContent='나만의 교실';
+      document.querySelector('.hero-copy > p').textContent='관심 있는 과목을 골라 직접 실험하고 문제를 풀어 보세요. 가입 없이 바로 시작할 수 있어요.';
       document.querySelector('.graph-caption h2').textContent='슬라이더를 옮기면 꼭짓점은 어디로 갈까요?';
+      document.querySelector('#courses-title').textContent='무엇을 배워 볼까요?';
       const intro=[
         ['내 수준에서 시작','학년별 첫 질문으로 준비된 내용을 확인하세요. 낯선 개념은 앞 단원에서 다시 만날 수 있어요.'],
         ['직접 해 보는 수업','수식과 그래프를 연결하고 실험 자료에서 예상과 다른 결과가 나온 이유를 탐구해요.'],

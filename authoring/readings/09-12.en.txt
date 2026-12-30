@@ -1,0 +1,20 @@
+The Last Word on What Counts as a Game
+After the Scoreboard Comes Down
+a small library is putting together a game lending list. Chess and board games sold quickly. The meeting stalled during a puzzle in which all participants had to work together to solve clues and complete the story. There were no points or time limits, and participants could end the story in multiple different ways.
+One editor says users find it easier to distinguish between cooperative activities and games. Another counters that people already call many activities "cooperative games," and asks how the dictionary can be useful if it only lists the best examples.
+
+Which Kind of Definition Do We Need?
+A definition based on how people actually use words differs from one that defines how a word should be used for a specific purpose. The first kind requires broad coverage of real-world usage, while the second must be useful for achieving a particular goal.
+If a library created a kiosk that only lends out items for competitions, it would be convenient to include only activities that could help determine a winner. But simply because a word is excluded from such a kiosk doesn't mean we can't use the word "game" in everyday language.
+
+The Case for a Clear Boundary
+Games and teamwork can both pursue goals in a defined way. The clear criteria of victory and defeat tell you exactly when an activity ends and when it restarts. If the entire team has a chance of failing, you can still understand the concept of a shared victory—even without the opposing player.
+This view has a problem when every completion counts as a win. If we call a joint reading of a book a shared victory, does that automatically turn a discussion meeting into a game? We’d also need to specify special structures required for victory.
+
+The Case for Overlapping Features
+The side focusing on Wittgenstein's family resemblance examines scores, order, rules, fictional roles, and spontaneous obstacles to see how they overlap in various ways. As long as victory is not the criterion, it doesn't erase the entire notion of resemblance. This approach works well for explaining a new kind of play.
+Counterargument: You can't just pick any resemblance. Cleaning and chess are similar in that both involve moving hands. To make this explanation convincing, provide examples and contrast cases showing which resemblances actually matter in real user classification.
+
+A Catalog Both Sides Can Use
+Editors are considering attaching small tags next to the big "game" category—tags like "competition," "cooperation," "time limit," and "shared completion." This approach lets users find what they need without forcing a single classification. Still, the decision of which specific item goes under the main "game" heading remains open.
+If we survey library users on how they refer to puzzles, which argument will gain traction? On the other hand, if every user uses the same word, wouldn’t we have to rewrite the rules for each event? Let’s separate empirical evidence from classification goals and draft our final recommendation.

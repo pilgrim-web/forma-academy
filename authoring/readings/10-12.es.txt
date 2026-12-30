@@ -1,0 +1,20 @@
+Cuando un robot dice que le duele
+Tres líneas en un registro
+Un robot virtual en el laboratorio levantó su brazo cuando tocó una superficie caliente. Luego dijo “dolor” y en la siguiente prueba se fue evitando el contacto antes de tocarla. El investigador anotó los tres eventos en orden temporal. Al leer el informe, el estudiante escribió en la cuarta línea: “el robot sintió dolor”.
+Las tres primeras líneas registran el comportamiento. La cuarta línea dice algo sobre la experiencia subjetiva del ser que provocó ese comportamiento. ¿Qué tipo de argumento conecta ambas clases de oraciones?
+
+El problema de las otras mentes
+Cuando yo me siento mal, siento el dolor directamente. El dolor de los demás lo juzgo por lo que dice, por su expresión, por la situación, por la semejanza con cómo me siento cuando yo estoy mal. En situaciones en las que no puedo ver la experiencia de los demás como si fuera la mía, preguntarnos cómo sabemos lo que sienten los demás es el problema del alma.
+La razón por la que creemos en nuestros amigos no es solo una palabra. Hay varias bases: la estructura del cuerpo, los eventos vividos juntos, la forma en que actúan después, entre otras. Al juzgar a una máquina, hay que preguntarse hasta qué punto podemos tomar estas bases.
+
+Turing cambia la pregunta
+En 1950, Alan Turing propuso una pregunta diferente en lugar de discutir solo la definición de "pensar". Sugerió un juego de imitación: un juez debe decidir si una persona es humana o una máquina, basándose en una conversación escrita.
+Este enfoque da una pista sobre qué cosas puede hacer una máquina. Sin embargo, si el juez no puede distinguir entre una y otra, aún así necesitaría un supuesto adicional para concluir que la máquina sintió realmente un dolor específico.
+
+Dos máquinas distintas por dentro
+La primera máquina, cuando el señal de temperatura supera el umbral, repite una frase preestablecida y descarta ese punto en el siguiente camino. La segunda máquina integra múltiples sensaciones y ajusta su comportamiento incluso en situaciones que no esperaba. Ambas máquinas podrían dejar los mismos tres renglones en esta prueba.
+Aunque supongamos que la primera máquina funciona sin dolor, y no hubiera contradicción con el registro de comportamiento, eso sí implica que la experiencia hubiera seguido necesariamente a tres acciones. Así, se da un contraejemplo a la argumentación. Pero no se puede concluir que la segunda máquina no haya tenido experiencia. Hay que distinguir entre lo posible y lo real.
+
+¿Qué más podemos averiguar?
+Cuando encontres un nuevo tipo de obstáculo, puedes observar si conectas tu experiencia anterior con otros sentidos, o si tus propias descripciones y decisiones siguen siendo coherentes. Si aparece un comportamiento flexible, la explicación inicial, tan sencilla, pierde fuerza. Aún queda la posibilidad de explicaciones inconscientes más complejas.
+Imagina que escribes un argumento que afirma que un cierto comportamiento demuestra dolor, y otro que dice que ese comportamiento da más razón para creer que hay dolor. Aunque de esos dos supuestos no se siga necesariamente una conclusión, evalúa el valor de la observación con una explicación competente.

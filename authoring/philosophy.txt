@@ -1,0 +1,49 @@
+# Each row is a question in English, Korean, Spanish and Simplified Chinese. Four rows per theme: concept, grade 4, grade 5, grade 6.
+Fairness · Equal shares and equal outcomes can differ.|공평함 · 똑같이 나눠도 마지막에 가진 양은 다를 수 있어요.|Equidad · Repartir por igual no garantiza el mismo resultado.|公平 · 分得一样多，最后拥有的未必一样多。
+Two friends share a snack. One missed lunch. Should they get equal pieces?|두 친구가 간식을 나눠요. 한 명은 점심을 못 먹었어요. 똑같이 나눌까요?|Dos amigos comparten una merienda. Uno no almorzó. ¿Les toca lo mismo?|两个朋友分点心，一个没吃午饭。应该平分吗？
+@pilot
+Teams of 2, 4 and 6 share six pencils. Only the smallest team needs a poster. Which rule should change?|2명, 4명, 6명인 세 모둠이 연필 여섯 자루를 나눠요. 가장 작은 모둠만 포스터를 그린다면 어떤 규칙을 바꿀까요?|Equipos de 2, 4 y 6 se reparten seis lápices. Solo el menor hará un cartel. ¿Qué regla cambiarías?|三组分别有2、4、6人，共有六支笔。只有最小的组要画海报，分配规则该怎么改？
+Evidence · Seeing a result is different from seeing its cause.|증거 · 결과를 보는 것과 원인을 보는 것은 달라요.|Evidencia · Ver un resultado no es ver su causa.|证据 · 看到结果不等于看到原因。
+Min sweeps soil beside a broken pot. Do you know who broke it?|민이가 깨진 화분 옆에서 흙을 쓸어요. 누가 깼는지 알 수 있을까요?|Min barre tierra junto a una maceta rota. ¿Sabes quién la rompió?|小敏在破花盆旁扫土。能知道是谁打破的吗？
+Two classmates repeat one rumor. Are there two independent sources?|두 친구가 같은 소문을 전했어요. 독립된 증거가 두 개일까요?|Dos compañeros repiten un rumor. ¿Son dos fuentes independientes?|两名同学转述同一条传闻，算两个独立来源吗？
+A photo shows an empty playground. Can it prove nobody ever plays there?|사진 속 운동장이 비었어요. 아무도 이곳에서 놀지 않는다고 증명할 수 있나요?|Una foto muestra un patio vacío. ¿Prueba que nadie juega allí nunca?|一张空操场的照片能证明从来没人来玩吗？
+Promises · A commitment gives another person a reason to rely on us.|약속 · 약속을 들은 사람은 그 말을 믿고 계획을 세워요.|Promesas · Un compromiso permite que otra persona haga planes.|承诺 · 别人会根据我们的承诺做计划。
+You promised to play, but a friend needs help finding a lost bag. Who should hear from you first?|같이 놀기로 했는데 다른 친구가 가방을 잃었어요. 누구에게 먼저 어떤 말을 할까요?|Quedaste en jugar, pero alguien necesita ayuda para buscar su mochila. ¿A quién avisas primero?|你约好去玩，另一个朋友却丢了书包。先告诉谁？
+Can you promise to lend the team ball without asking the team?|팀에 묻지 않고 팀의 공을 빌려주겠다고 약속해도 될까요?|¿Puedes prometer prestar el balón del equipo sin consultarlo?|没问队友，能答应把球队的球借出去吗？
+A rule requires keeping every promise. What if two promises turn out to conflict?|모든 약속을 지켜야 한다는 규칙이 있어요. 두 약속이 충돌하면 어떻게 할까요?|Una norma exige cumplir toda promesa. ¿Y si dos resultan incompatibles?|规定所有承诺都要兑现。如果两个承诺冲突呢？
+Identity · Something can change while keeping its history.|정체성 · 모습이 달라져도 지나온 역사는 이어질 수 있어요.|Identidad · Algo puede cambiar y conservar su historia.|同一性 · 事物会变化，也能延续自己的历史。
+Your teddy bear gets a new ear. Is it still your bear?|곰 인형의 귀를 새로 달았어요. 여전히 같은 곰일까요?|Tu oso de peluche tiene una oreja nueva. ¿Sigue siendo el mismo?|玩具熊换了一只耳朵，还是原来那只吗？
+Every player on a team has changed. Is it the same team?|선수가 모두 바뀌었어요. 여전히 같은 팀일까요?|Cambiaron todos los jugadores. ¿Sigue siendo el mismo equipo?|所有队员都换了，还是同一支队吗？
+A boat is repaired plank by plank. Someone rebuilds a boat with the old planks. Which is the original?|배의 판자를 하나씩 교체한 뒤 옛 판자로 배를 다시 만들었어요. 어느 쪽이 원래 배일까요?|Reparan un barco tabla por tabla. Con las tablas viejas arman otro. ¿Cuál es el original?|一艘船逐块换了木板，旧木板又拼成一艘船。哪艘是原来的？
+Freedom · Rules can both limit and enable choices.|자유 · 규칙은 선택을 막기도 하고 가능하게 하기도 해요.|Libertad · Las reglas pueden limitar y permitir elecciones.|自由 · 规则既会限制选择，也能创造选择。
+If nobody takes turns on the swing, who gets to play?|그네를 타는 순서가 없다면 누가 놀 수 있을까요?|Si no hay turnos en el columpio, ¿quién logra jugar?|荡秋千不用排队，谁有机会玩？
+The same child is always the tagger. Which change would give everyone a real choice?|한 친구만 계속 술래가 돼요. 모두에게 선택권을 주려면 어떻게 바꿀까요?|En el juego siempre le toca perseguir a la misma persona. ¿Cómo darías opciones a todos?|捉人游戏总是同一个人追。怎样让每个人都能选择？
+A majority votes to silence the smallest group. Does voting make the rule legitimate?|다수결로 가장 작은 모둠의 발언을 막았어요. 투표로 정했으니 정당할까요?|La mayoría vota por silenciar al grupo más pequeño. ¿El voto justifica la norma?|多数人投票禁止最小的小组发言。投票就能让规则合理吗？
+Truth · A sincere belief can be mistaken.|진실 · 진심으로 믿어도 틀릴 수 있어요.|Verdad · Podemos creer algo de buena fe y equivocarnos.|真相 · 真心相信也可能弄错。
+You give a friend the wrong time because your clock stopped. Did you lie?|멈춘 시계를 보고 친구에게 틀린 시간을 알려줬어요. 거짓말을 한 걸까요?|Tu reloj se detuvo y diste mal la hora. ¿Mentiste?|钟停了，你把时间说错了。这是撒谎吗？
+Your team gets five points twice. You are unsure what you saw. What would you tell both teams?|우리 팀에 5점이 두 번 더해진 것 같아요. 확실하지 않을 때 두 팀에 뭐라고 할까요?|Crees que sumaron cinco puntos dos veces. ¿Qué dirías a ambos equipos si dudas?|你怀疑本队被重复加了五分。没看清时该怎么告诉双方？
+An ad gives only the best result out of fifty. Can a true statement mislead?|광고에 50번 중 가장 좋은 결과만 실었어요. 사실만 말해도 오해를 부를까요?|Un anuncio muestra solo el mejor resultado de cincuenta. ¿Una verdad puede engañar?|广告只展示五十次中最好的一次。真话会误导人吗？
+Friendship · Care may require honest disagreement.|우정 · 친구를 아끼기에 다른 의견을 말할 수도 있어요.|Amistad · A veces cuidar a alguien exige discrepar.|友谊 · 关心朋友有时需要提出不同意见。
+Must close friends always choose the same game?|친한 친구는 늘 같은 놀이를 골라야 할까요?|¿Los buenos amigos siempre deben elegir el mismo juego?|好朋友每次都得选一样的游戏吗？
+Your friend wants the lead role. You are a judge. What do you owe the other actors?|친구가 주인공이 되고 싶어 해요. 심사하는 나는 다른 배우들에게 어떤 책임이 있을까요?|Tu amiga quiere el papel principal y tú eres parte del jurado. ¿Qué les debes a los demás?|朋友想演主角，你当评委。你对其他演员有什么责任？
+A friend asks for support in a dispute before explaining it. Can loyalty include asking for evidence?|친구가 다툰 이유를 말하기 전에 자기 편을 들어 달래요. 근거를 묻는 것도 의리일까요?|Una amiga pide apoyo sin contar qué pasó. ¿Pedir pruebas también es lealtad?|朋友没讲经过就请你支持他。询问证据也算讲义气吗？
+Beauty · A judgment can depend on purpose and perspective.|아름다움 · 목적과 관점에 따라 평가가 달라져요.|Belleza · Un juicio puede depender del propósito y del punto de vista.|美 · 评价会随目的和视角而变化。
+Can a rough stone and a polished stone both be beautiful?|거친 돌과 매끈한 돌이 모두 아름다울 수 있을까요?|¿Pueden ser bellas tanto una piedra áspera como una pulida?|粗糙和光滑的石头都能很美吗？
+Would you choose the same music for a quiet room and a dance studio?|쉼터와 춤 연습실에 같은 음악을 고를까요?|¿Elegirías la misma música para descansar y para bailar?|休息室和舞蹈室适合同一首曲子吗？
+If everyone likes a painting more after hearing its price, what changed?|가격을 들은 뒤 모두가 그림을 더 좋아하게 됐어요. 무엇이 바뀐 걸까요?|Todos aprecian más una pintura al saber su precio. ¿Qué cambió?|知道价格后，大家更喜欢这幅画了。什么变了？
+Responsibility · Intention and outcome matter in different ways.|책임 · 의도와 결과는 서로 다른 이유로 중요해요.|Responsabilidad · La intención y el resultado importan de formas distintas.|责任 · 动机和结果各有意义。
+You spill water while helping. Who should clean it up?|도와주다가 물을 쏟았어요. 누가 치우면 좋을까요?|Derramas agua al ayudar. ¿Quién debería limpiarla?|帮忙时洒了水，谁该擦干净？
+Two children kick balls indoors. Only one breaks a lamp. Should the consequences match?|두 아이가 실내에서 공을 찼는데 한 명만 등을 깼어요. 같은 책임을 져야 할까요?|Dos niños patean pelotas adentro. Solo uno rompe una lámpara. ¿Les corresponde lo mismo?|两个孩子都在室内踢球，只有一个打碎了灯。责任一样吗？
+An automatic system assigns the wrong seat. Who should correct it, and who should prevent a repeat?|자동 배정 시스템이 자리를 잘못 정했어요. 누가 바로잡고 누가 재발을 막아야 할까요?|Un sistema automático asigna mal un asiento. ¿Quién debe corregirlo y evitar que se repita?|系统自动排错座位。谁来纠正，谁来防止再发生？
+Happiness · Enjoyment now and satisfaction later can diverge.|행복 · 당장의 즐거움과 나중의 보람은 다를 수 있어요.|Felicidad · El placer de ahora y la satisfacción posterior pueden diferir.|幸福 · 眼前的快乐与以后的满足可能不同。
+You can finish a puzzle or start a new game. Which would you enjoy tomorrow when you remember it?|퍼즐을 마칠까요, 새 놀이를 할까요? 내일 떠올리면 어느 쪽이 더 기쁠까요?|¿Terminar el rompecabezas o empezar otro juego? ¿Qué te alegrará recordar mañana?|拼完拼图还是玩新游戏？明天想起哪件事会更开心？
+Practicing a song is frustrating but performing it feels great. Was practice part of the happiness?|연습은 힘들지만 공연은 즐거웠어요. 연습도 행복의 일부였을까요?|Ensayar cuesta, pero tocar en público da alegría. ¿El ensayo fue parte de esa felicidad?|练习很辛苦，演出很开心。练习也是幸福的一部分吗？
+A machine offers the feeling of achievement without doing the work. What would be missing?|노력 없이 성취감만 주는 기계가 있어요. 무엇이 빠져 있을까요?|Una máquina da la sensación de logro sin hacer el trabajo. ¿Qué faltaría?|机器能让人不付出努力就有成就感。还缺什么？
+Nature · Value can extend beyond usefulness to people.|자연 · 사람에게 쓸모가 없어도 가치가 있을 수 있어요.|Naturaleza · Algo puede valer aunque no sea útil para las personas.|自然 · 对人没用的东西也可能有价值。
+A fallen log shelters bugs but blocks a path. Would you move it?|쓰러진 나무가 벌레의 집이지만 길을 막아요. 옮길까요?|Un tronco protege insectos y bloquea un sendero. ¿Lo moverías?|倒木是虫子的家，却挡住了路。你会搬走它吗？
+A field could become a garden or stay wild. Who should speak for the birds?|들판을 정원으로 가꿀지 그대로 둘지 정해요. 누가 새의 입장을 말할 수 있을까요?|Un terreno podría ser jardín o seguir silvestre. ¿Quién hablará por las aves?|空地可以改成花园，也可以保留野生环境。谁替鸟儿说话？
+Future students cannot vote on cutting down a shade tree. How could we include their interests?|미래 학생들은 그늘을 주는 나무를 베는 투표에 참여할 수 없어요. 그들의 입장을 어떻게 반영할까요?|Los futuros alumnos no pueden votar sobre la tala de un árbol. ¿Cómo incluir sus intereses?|未来的学生不能为是否砍掉遮阴树投票。怎样考虑他们的利益？
+Knowledge · Getting the answer right and knowing why are different achievements.|앎 · 답을 맞히는 것과 이유를 아는 것은 달라요.|Conocimiento · Acertar y saber por qué son logros distintos.|知识 · 猜对答案与知道原因是两回事。
+You guess the number of marbles exactly. Did you know the answer?|구슬 수를 찍어서 맞혔어요. 답을 알고 있었던 걸까요?|Adivinaste la cantidad exacta de canicas. ¿Sabías la respuesta?|你猜对了弹珠的数量。你原来就知道答案吗？
+A map and a memory disagree about a trail. What would make you trust one more?|지도와 기억 속 오솔길이 달라요. 무엇을 확인하면 한쪽을 더 믿을 수 있을까요?|Un mapa y tu memoria no coinciden sobre un camino. ¿Qué te haría confiar más en uno?|地图上的小路和记忆不同。什么证据会让你更相信其中一个？
+A program solves every example but fails when one detail changes. What would count as understanding?|프로그램이 예제는 다 풀지만 조건 하나를 바꾸면 틀려요. 무엇을 보면 이해했다고 할 수 있을까요?|Un programa resuelve los ejemplos pero falla al cambiar un detalle. ¿Cómo probarías que comprende?|程序会做所有例题，却在条件稍变时出错。怎样判断它是否理解？

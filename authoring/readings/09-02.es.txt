@@ -1,0 +1,23 @@
+Una meta bajo la lluvia
+Una objeción al resultado
+Hoy el sensor que pasó el examen de corrección lo registró primero al jugador blanco. Los dos árbitros que están al costado de la línea de meta dicen que ganó el jugador negro. Llovió y se vio gota en el lente de la cámara. Eso es lo que ahora se confirma.
+El equipo blanco dice que la máquina es más precisa que los ojos. El equipo negro señala las gotas. Pero las gotas fueron observadas desde la cámara. ¿Cómo se puede usar ese hecho como justificación para decir que el sensor falló? Debemos revisar el tipo de equipo y su funcionamiento.
+
+Las reglas también guían la observación
+Imagina que la regla de decisión es «en el momento en que el cuerpo atraviesa el plano vertical». El sensor mide el instante en que el dispositivo que el jugador lleva en el muñol pasa. Si un atleta estira el brazo hasta el límite en la línea de meta, aunque máquina y persona registren exactamente lo mismo, el resultado puede salir diferente.
+La precisión de la medición no es lo mismo que la adecuación del objeto medido. Incluso si el equipo puede leer hasta una milésima de segundo, no se puede usar como referencia para otro evento. Lo primero que hay que hacer es comparar qué detecta la máquina con lo que exige la regla.
+
+Cada explicación lleva a una predicción
+Una dice que el humedad influyó en la detección. La otra dice que el juez parecía estar más cerca del jugador que estaba más cerca del borde.
+Si cada una fuera cierta, ¿qué escena se volvería a ver?
+Si solo cambias el estado húmedo o seco del objeto y lo mueves de forma constante, puedes probar la primera explicación.
+Si solo cambias la posición del juez y lo observas desde el mismo lado, puedes probar la segunda.
+Pero si además le das agua al objeto y cambias su posición, aunque el resultado cambie, será difícil justificarlo.
+
+Lo que sabemos por la calibración de ayer
+La corrección es el proceso de comparar el valor de referencia con la lectura del instrumento. El registro de ayer nos dice cuán cerca estaba el valor de referencia en las condiciones del momento. Para que ese registro siga siendo útil hoy, hay que saber qué cambios ocurrieron entre ayer y hoy.
+Si el examen de ayer se llevó a cabo bajo condiciones similares al día de hoy, la afirmación de que llovió pierde fuerza. Por el contrario, en lugar de confiar en el rumor de que normalmente funciona bien aunque llueva, podría ser más importante que hoy haya un señal anómala que quedó dentro del instrumento. Es necesario analizar tanto la cantidad de registros pasados como el grado de coincidencia con las condiciones actuales.
+
+Decidir antes de tener certeza
+Mientras preparaban el reexamen, llegó el momento de que comenzara el siguiente partido de los dos equipos. Por un lado, se decidió seguir con la investigación; por el otro, se necesitaba decidir quién avanzaría. Incluso un veredicto correcto dado tarde puede no ser suficiente para un estudiante que ya perdió la oportunidad.
+Acuerdo temporal de avance conjunto, partido de repetición, registro oficial primero: cada uno de esos escenarios genera costos distintos. Después de defender con más fuerza a los sensores y testigos, escribamos qué se confirmaría y entonces dejaríamos de defender. Y si al final queda un hecho que no se puede saber, ¿qué reglas aplicaríamos? ¿No sería mejor que se definieran antes del partido?

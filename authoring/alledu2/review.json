@@ -1,0 +1,149 @@
+{
+  "status": "teacher_review_required",
+  "issues": [],
+  "draft_sha256": "ee2311bd26b66a800d640acb64931320096beeffe4dd2e17b9866576fd44ded7",
+  "original_compiler_hash": "6d2dc5b2ece7ad44472555dec7569ba4ead75bbacd47ee9c33ad08ccc93805e3",
+  "inputs": {
+    "lesson.json": "75cceaafa8e025faff15cc89f18033eb3f51b7dd5ac4bf59e3d724be6830d188",
+    "rubric.json": "4abcb2542cf8a0136e87377c03f29c4e000f7c262f796b4fb9f6a9b0c279af9d",
+    "engine.py": "2c3af3591b659c728f7c56dcc51fbc7b5d23e4b778d09cd8f1a1b17ca6eaa198",
+    "render.py": "caf05272f7f6bfea60bf2294c03c633c5c053a11031edc86fddf53f684d0ca6f",
+    "engine-feedback.json": "e3181757dddbb70272c69f183a07c9356dc419975cc890e6b9357e146d2f9468",
+    "questions.json": "461b778fb045ec260c188ffc01b80a2b64cd8bcda5272e31589fe3e86c546059",
+    "alledu.py": "14298419b0840b606366ca9155ab3d47a9ce6944807a6eee12fa576130cc86dd"
+  },
+  "jobs": [
+    {
+      "id": "fa2-c68227537947",
+      "subject": "수학",
+      "item": "69",
+      "acceptance": "식이 주어지지 않아도 두 값을 읽고 단위와 의미를 설명한다",
+      "stage": "visual_review",
+      "missing": [
+        "graph",
+        "interpretation"
+      ],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-922a462ec86e",
+      "subject": "수학",
+      "item": "57",
+      "acceptance": "6학년 기초 생성에서는 음수 해가 없고 확장에는 필요한 선행 설명이 있다",
+      "stage": "curriculum_review",
+      "missing": [
+        "domain_test",
+        "prerequisite"
+      ],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-907547a58823",
+      "subject": "물리",
+      "item": "dynamics",
+      "acceptance": "힘과 질량을 각각 고정한 비교에서 가속도를 구하고 관측 근거로 설명한다",
+      "stage": "independent_subject_review",
+      "missing": [],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-de7dd1a06626",
+      "subject": "생물학",
+      "item": "49",
+      "acceptance": "학생이 비교 대상을 말하고 원인 단정에 필요한 추가 관찰을 제안한다",
+      "stage": "language_and_visual_review",
+      "missing": [
+        "labelled_data",
+        "worked_comparison"
+      ],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-91754e1aa687",
+      "subject": "생물학",
+      "item": "97",
+      "acceptance": "초등 관찰만으로 고교 목표가 통과되지 않는다",
+      "stage": "curriculum_review",
+      "missing": [
+        "new_concept",
+        "new_performance"
+      ],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-7c1e04e6341f",
+      "subject": "돈과 경제",
+      "item": "1B",
+      "acceptance": "제약이 달라지면 어떤 선택과 차선책이 바뀌는지 설명한다",
+      "stage": "curriculum_review",
+      "missing": [
+        "new_context",
+        "marginal_analysis"
+      ],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-b476c65f73d2",
+      "subject": "철학",
+      "item": "13",
+      "acceptance": "배분 합계가 같고 근거가 타당한 두 상반 답안을 모두 허용한다",
+      "stage": "curriculum_review",
+      "missing": [
+        "alternative_answers",
+        "reasoning_rubric"
+      ],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-264468fcd99c",
+      "subject": "소통의 기술",
+      "item": "49",
+      "acceptance": "발표 원고와 토론 관찰을 따로 기록하고 미관찰은 보류한다",
+      "stage": "field_observation",
+      "missing": [
+        "observed_performance",
+        "observer_rubric"
+      ],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-1bb631c60811",
+      "subject": "음악",
+      "item": "49",
+      "acceptance": "교사 관찰 없는 연주 수행은 미확인으로 둔다",
+      "stage": "field_observation",
+      "missing": [
+        "observed_performance",
+        "observer_rubric"
+      ],
+      "planning_only": true,
+      "policy": "pass"
+    }
+  ],
+  "teacher": {
+    "criteria": [
+      "Use A/B to isolate mass and A/C to isolate force.",
+      "Use velocity change divided by elapsed time with correct units.",
+      "Justify the new case with net force and mass."
+    ],
+    "retry": "Distinguish velocity from its change per second.",
+    "access": "Use the numerical table in place of the arrows.",
+    "rubric": [
+      "1 point for showing Δv/Δt with A=4, B=2, C=8 m/s² using the assessment data.",
+      "1 point for citing 8 N in A/B and explaining why doubling mass from 2 to 4 kg halves acceleration.",
+      "1 point for citing 2 kg in A/C and explaining why doubling net force from 8 to 16 N doubles acceleration.",
+      "1 point for deriving 8 N and 3 m/s from rest and explaining the change. Numeric checks alone do not award this point."
+    ]
+  },
+  "release": false,
+  "scope": "Physics dynamics only. Other eight cases are work requests.",
+  "vnext": "technical_check_only"
+}

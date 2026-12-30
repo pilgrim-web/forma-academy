@@ -1,0 +1,21 @@
+El favoritismo también se esconde tras un número
+¿Quién diseñó la tabla de puntajes?
+En las pruebas de selección, el jurado veía números en lugar de nombres. Nadie sabía a quién estaba evaluando. Pero el capitán ya había decidido cuánto valía cada habilidad. Su amigo destacaba por la velocidad y el jugador nuevo, por la precisión.
+Ocultar los nombres sirve cuando el jurado aplica los criterios. ¿Qué pasó antes, cuando se eligieron esos criterios? Pensemos qué información queda oculta en cada etapa.
+
+Cómo influyen las reglas en el puntaje
+La puntuación de velocidad de tu amigo es 9, la precisión es 6. El jugador recién llegado tiene velocidad 6 y precisión 9. Si simplemente los sumas, ambos dan 15. Si multiplicas la velocidad por dos, obtienes 24 y 21; si multiplicas la precisión por dos, obtienes 21 y 24.
+No se modificaron los valores, pero el orden cambió. Revisar si el cálculo es correcto no es lo mismo que justificar por qué una habilidad debe considerarse el doble. Tal vez haya una buena razón para elegir el doble, dependiendo del rol que desempeñe en el partido.
+
+De la sospecha a la prueba
+Hay un conflicto de interés cuando una relación personal o una ventaja propia podría influir en una decisión que nos han confiado. Conviene investigar esa posibilidad. Por sí sola no demuestra que alguien haya manipulado los puntajes.
+Imagina que el capitán propuso los criterios tres meses antes de conocer la lista de aspirantes, basándose en los partidos del año anterior, y que varios entrenadores los revisaron. Habría menos motivos para sospechar. En cambio, si duplicó el valor de una sola categoría después de ver los resultados preliminares, tendría que explicar por qué.
+
+¿Basta con avisar antes?
+Si se revela el criterio antes del partido, los jugadores ya podrían ver los resultados y así no se les daría el criterio. Pero si el defensor ha conocido durante mucho tiempo las fortalezas de su amigo, podría aprovechar esa información incluso antes de que se publique la lista. Solo decir que se reveló no elimina por completo todos los sesgos.
+Otro riesgo también existe. Si el formato del partido cambia y la precisión se vuelve más importante, pero una vez fijada la puntuación no se puede modificar, quedará un criterio obsoleto. Por eso se necesita saber por qué se hicieron los cambios y quién los aprobó.
+
+Los registros que conviene guardar
+“Porque el argumento usó puntuación, entonces favoreció a un amigo” y “porque se puntuó por número, entonces fue justo” suenan como ideas opuestas, pero en realidad ambos se basan en una misma etapa de información para juzgar el proceso completo. Cada uno de esos resultados aún podría no ser suficiente.
+Elije qué fecha de borrador, qué rol era necesario en el partido y qué registro de cambios pedir primero. Aunque los datos favorezcan a un argumento, revisa si permiten demostrar directamente el otro.
+Si marcas claramente el rango en que debes postergar la decisión, el siguiente paso de la investigación queda claro.

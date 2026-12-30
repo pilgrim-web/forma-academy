@@ -1,0 +1,21 @@
+Why Trust the Bridge on Crossing 101?
+A Perfect Test Record
+A fictional lab sent the same cart across a small leg model 100 times, each time with the same weight. Temperature and humidity were kept constant, and the model showed no deformation. The researcher wrote in the report: "All 100 trials were successful." The funder added at the end: "Therefore, the next test will also succeed."
+Between those two sentences lies an invisible boundary. To deny the first statement, you just need to check the test log again. The second statement refers to an event that hasn't yet happened. In any completed log, you won't find a record of the 100th trial.
+
+Why Hume Looked at a Pool Table
+In 18th-century Scotland, philosopher David Hume imagined a scene where a moving pool ball rolls into and strikes a stationary one. If you've never seen this before, can you predict what will happen after the collision just by looking at the current setup?
+We're able to anticipate the next move because of prior experience. Hume explained that when we repeatedly observe events unfolding, we develop a habit of expecting one event to follow another. The process by which expectations naturally arise is a separate issue from proving that those expectations are always correct.
+
+Bridging the Gap
+let’s add a premise to “as has been the case until now, it will continue to be so.” Suppose the conditions and mechanisms remain unchanged—then the same result will follow.
+Now the key issue is providing evidence that those conditions actually have been maintained.
+If the researcher says the conditions have been maintained for the past hundred times, we’re back to the original problem. Because we’re again relying on the same reasoning—moving from past maintenance to future maintenance—without independent justification. This is a circular reasoning: using the justification as the basis for the justification itself.
+
+A World Where the Conclusion Is False
+Suppose there's a tiny flaw in the model that's not immediately noticeable, slowly growing each time. It can withstand a hundred tests, but breaks in the next one. This story doesn't contradict any of the previous observations. Therefore, the argument that the next success is inevitable just based on the records collapses.
+That doesn't mean we've found evidence that such a tiny flaw actually exists. A logical counterexample shows that a conclusion doesn't have to follow from the premises. To claim that a crash is likely tomorrow, you need separate evidence—like measuring the material's fatigue.
+
+How Confident Should the Report Sound?
+Now the research lab wants to predict results from different climates. The initial hundred data points only offer information about repeated stress—no matter how much data we collect at a single temperature, we’ve never directly observed how the system responds when temperature changes. The kind of evidence we present must change to match the new question.
+Let’s break the report’s conclusion into three sentences. First, what we directly observed. Second, what we expect based on the available data. Third, an observation that would force us to retract that expectation. Even if we can’t solve the problem of Hume in one go, we can still tell the reader exactly how far we looked and where we began our estimates.

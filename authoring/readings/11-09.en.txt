@@ -1,0 +1,24 @@
+Three Minutes to Deadline
+Pressure They Both Faced
+Both editors have the same remaining time: three minutes.
+Comparing addresses could delay publication.
+Both skipped verification, and only one side had an error.
+The manager says the deadline was the same for both, so it has nothing to do with evaluation.
+The fact that the condition was the same doesn't mean the condition doesn't help explain the difference between the two.
+It doesn't mean that we shouldn't assess how much responsibility each person bears.
+
+When Do We Judge?
+The action-based principle focuses on risks and alternatives that were reasonably foreseeable at the time of the decision. The outcome-based principle takes into account the actual extent of harm that occurred when assessing responsibility. Both principles respond effectively to different concerns—prevention and harm recovery.
+If only the first principle is adopted, the victim’s experience may be seen as secondary. If only the second principle is adopted, there’s a risk of becoming indifferent to actions that happened to fail by chance. First, determine where each evaluation applies—blame, compensation, or prevention of recurrence.
+
+Same Pressure, Different Release
+Suppose the distribution system accidentally detects an address error and halts just before printing. The editor’s knowledge, time, and choices remain unchanged. The reader still receives the correct guidance. In this case, the difference between the two people evaluating reader harm based on the outcome disappears.
+But we should be careful not to assume that all additional costs—like those from printing delays—are also the same. In this experiment, we assume there are no extra costs. We fix all surrounding conditions when testing a single change so we can determine whether the principle’s conclusion changes in response to that specific change.
+
+This Time, Change Only the Clock
+Two people were given a thirty-minute review period, and even knowing that, both completely ignored it. The actual damage was the same as in the first story. If you feel the criticism is worse despite the same outcome, then the available alternative played a role.
+If a three-minute review period is the result of a manager’s repeated staffing decisions, then the organization itself becomes a subject for evaluation. There’s no fixed total where acknowledging individual mistakes automatically reduces organizational responsibility. An employee with other duties can still fail to meet their own obligations.
+
+Why One Score Won’t Do
+The editor separates the evaluation into two components: adherence to procedures and reader harm mitigation. If you combine the two lines into a single score, both carelessness that went unnoticed and inevitable losses become equally penalized. The information needed for future training gets lost in the process.
+Sometimes, a decision requires combining two principles. When assigning sole final approval authority for the next issue, which one takes precedence? Compare the person who made a mistake but responded well afterward with a colleague who avoided harm but refused review—then assess the limits of judgment.

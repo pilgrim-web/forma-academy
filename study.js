@@ -2,6 +2,7 @@ const moneyCourseLabel = 'Money & Economics|돈과 경제|Dinero y economía|货
 
 function localizeStudy(translate) {
   localizeCourses(translate);
+  document.querySelector(".room-title").textContent = translate(courseNames[document.body.dataset.subject]);
   const labels = {
     '[data-footer="donate"]': 'Give with Zelle|Zelle 후원|Donar con Zelle|通过 Zelle 捐赠',
     '[data-footer="feedback"]': 'Feedback|피드백|Comentarios|反馈',

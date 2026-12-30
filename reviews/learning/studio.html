@@ -1,0 +1,47 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Forma Academy · 배움의 기록</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:24px;background:#f6f5f1;color:#22213a;font:16px/1.65 system-ui;word-break:keep-all;overflow-wrap:anywhere}header,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:26px}strong{font: bold 24px Georgia}small,footer{color:#595874;font-size:14px}button,input,textarea{font:inherit;color:inherit;border:1px solid #d5d3df;border-radius:10px;background:white;padding:10px 15px}button{cursor:pointer}button[aria-pressed=true],.primary{background:#4d3db8;color:white;border-color:#4d3db8}button:hover{box-shadow:0 0 0 2px #968ae8}nav{margin:18px 0}main{display:grid;grid-template-columns:2.2fr 1fr;gap:18px}article,aside{border-radius:18px;background:white;padding:clamp(18px,3vw,36px)}aside{background:#ebe9fb}h1{font-size:26px;line-height:1.4}h2{font-size:19px;margin-top:0}label{display:block;margin:16px 0;font-weight:600}input,textarea{display:block;width:100%;margin-top:6px;font-weight:400}textarea{min-height:105px;resize:vertical}svg{width:100%;max-height:230px;background:#faf9f6;border-radius:12px}b,a{color:#4938a4}footer{margin-top:20px;justify-content:space-between}#paper{text-align:center;background:#fffcf4;border:1px solid #aa884b;outline:4px double #bb995c;outline-offset:-12px;padding:6%;margin-top:24px;color:#173e39}#paper h1{font:normal clamp(32px,5vw,60px) Georgia;letter-spacing:-1px;margin:24px auto 0}#paper h2{font-size:32px;margin:24px auto 12px}#paper span{letter-spacing:3px;color:#815f25;font: bold 14px Georgia}#paper hr{width:55%;border:0;border-bottom:1px solid #c6aa74}#paper small{display:block;margin-top:28px}#feedback{white-space:pre-line} [hidden]{display:none!important}
+@media(max-width:720px){body{padding:14px}main{display:block}aside{margin-top:14px}button{padding:9px 11px}#paper{padding:30px 20px}}
+@page{size:A4 landscape;margin:12mm}@media print{body{padding:0;background:white}header,nav,footer,#tools,main{display:none}#paper{margin:0;padding:38px}}
+</style>
+<header><strong>Forma Academy</strong><small>수학 08　/　일차함수와 생활 속 요금　·　설계 시안</small></header>
+<nav aria-label="시안 선택"><button>퀴즈</button><button>중간평가</button><button>기말평가</button><button id="cert">수료증</button></nav>
+<main><article><b id="phase"></b><h1 id="question"></h1>
+<svg viewBox="0 0 360 200" role="img" aria-label="자전거 대여 시간과 요금의 직선 그래프. 0시간 2천 원, 2시간 6천 원, 4시간 10천 원.">
+<g fill="#45435c" font-size="12"><text x="12" y="18">요금 (천 원)</text><text x="280" y="191">시간 (h)</text><text x="33" y="168">0</text><text x="33" y="144">2</text><text x="33" y="96">6</text><text x="26" y="48">10</text><text x="166" y="181">2</text><text x="286" y="181">4</text></g>
+<path d="M50 44H290V164M50 92H170V164M50 140H290" stroke="#ccc9dd" stroke-dasharray="4" fill="none"/><path d="M50 30V164H310" fill="none" stroke="#45435c"/><path d="M50 140L290 44" stroke="#4d3db8" stroke-width="3"/><g fill="#4d3db8"><circle cx="50" cy="140" r="5"/><circle cx="170" cy="92" r="5"/><circle cx="290" cy="44" r="5"/></g></svg>
+<p id="prompt"></p><form><label><span id="unit"></span><input required id="answer" type="number" step="any"></label><label>어떻게 알아냈나요?<textarea required id="why" placeholder="읽은 값과 단위, 판단한 이유를 적어 보세요."></textarea></label><button class="primary" id="submit">제출하고 확인하기</button></form>
+<div aria-live="polite" id="feedback"></div></article>
+<aside><h2>나의 목표</h2>그래프에서 기본료와 시간당 요금을 구하고, 두 요금제를 비교할 수 있어요.<p><b id="count"></b><br><small>시안의 제출 기록입니다. 실제 수료 판정에는 쓰이지 않아요.</small></p>
+<hr><label>복습 노트<textarea id="note" placeholder="어디서 헷갈렸나요? 다음에는 무엇부터 확인할까요?"></textarea></label><a href="../../math.html#lesson-69">수학 69단원 다시 보기 ↗</a></aside></main>
+<section hidden id="award"><div id="tools"><label>미리 볼 이름<input id="name" maxlength="20" placeholder="예시 학습자"></label><button class="primary" onclick="window.print()">인쇄 · PDF 저장</button></div>
+<div id="paper"><span>✦　 F O R M A　 A C A D E M Y　 ✦</span><h1>Certificate of Completion</h1>자기주도 학습 수료증　·　견본<h2 id="student">예시 학습자</h2><hr><p>중등 수학　 /　 일차함수와 생활 속 요금</p>
+<p>이 학습자는 그래프에서 요금의 변화를 읽고,<br>두 요금제를 비교한 근거를 자신의 말로 설명했습니다.</p>
+<p>대표 작업　·　자전거 대여 요금 비교 보고서<br>학습 기록　·　첫 풀이와 수정 이유, 새 사례에 적용한 답안</p><span>2026. 12. 29　 /　 SAMPLE</span><small>Forma Academy의 자율 학습 기록입니다. 공인 자격이나 학교 학점으로 인정되지 않습니다.</small></div></section>
+<footer><span role="status" id="saved"></span><button id="download">시안 기록 저장 (.json)</button></footer>
+<script>
+const $=s=>document.querySelector(s), key='forma-review-linear-v1',questions=[
+['퀴즈 · 기본료','자전거를 빌리는 순간 얼마를 내나요?','대여 시간 0에서 읽은 값을 원 단위로 바꾸세요.','기본료 (원)',2000,'가로축의 0에서 위로 올라가면 세로축의 2와 만나요. 2천 원은 시간이 지나기 전부터 붙는 비용이에요.'],
+['중간평가 · 변화율','시간당 요금이 3천 원이라는 주장에 동의하나요?','친구는 2시간 요금 6천 원을 2로 나눴어요. 서로 다른 두 점으로 확인하고 친구의 계산을 설명하세요.','시간당 추가 요금 (천 원/h)',2,'(6−2) ÷ (2−0) = 2천 원/h입니다. 친구는 기본료까지 시간으로 나눴어요. 다른 두 점에서도 같은 값인지 확인하세요.'],
+['기말평가 · 선택과 근거','두 요금제가 같은 금액이 되는 때는 언제인가요?','그래프는 A입니다. B는 기본료 없이 시간당 4천 원입니다. 0~4시간 안에서 금액이 같아지는 시점과 그 전후에 어느 쪽이 싼지 설명하세요.','같아지는 시간 (h)',1,'2 + 2t = 4t이므로 1시간에 둘 다 4천 원입니다. 0.5시간에는 B, 3시간에는 A가 저렴합니다. 그래프 범위 밖에서도 이 조건이 유지되는지는 확인이 필요해요.']]
+let data={rows:questions.map(()=>({answer:'',why:'',attempts:[]})),note:''},i=0
+try{data=JSON.parse(localStorage.getItem(key))||data;$('#saved').textContent='시안 전용 · 이 브라우저에만 저장 · 공용 기기에서는 예시만 입력하세요.'}catch{$('#saved').textContent='저장소 접근 불가 · JSON으로 보관하세요.'}
+function save(){try{localStorage.setItem(key,JSON.stringify(data));$('#saved').textContent='이 브라우저에 저장됨 · '+new Date().toLocaleTimeString()}catch{$('#saved').textContent='저장 실패 · JSON으로 보관하세요.'}}
+function show(n){
+document.querySelectorAll('nav button').forEach((el,j)=>el.setAttribute('aria-pressed',j===n))
+$('main').hidden=n===3;$('#award').hidden=n!==3;if(n===3)return
+i=n;const q=questions[i],r=data.rows[i],last=r.attempts.at(-1)
+;['phase','question','prompt','unit'].forEach((k,j)=>$('#'+k).textContent=q[j])
+for(const k of ['answer','why'])$('#'+k).value=r[k]
+$('#count').textContent=data.rows.filter(x=>x.attempts.length).length+' / 3 과제 제출'
+$('#feedback').textContent=last?'\n'+(Number(last.answer)===q[4]?'제출한 수치가 맞아요.':'제출한 수치를 다시 살펴보세요.')+' 설명은 직접 비교하세요.\n'+q[5]+'\n이후 같은 문항의 풀이는 해설 후 연습으로 기록됩니다.':''
+$('#submit').textContent=last?'수정한 풀이 기록':'제출하고 확인하기'
+}
+document.querySelectorAll('nav button').forEach((el,j)=>el.onclick=()=>show(j))
+$('#note').value=data.note;$('#note').oninput=e=>{data.note=e.target.value;save()}
+$('form').oninput=e=>{data.rows[i][e.target.id]=e.target.value;save()}
+$('form').onsubmit=e=>{e.preventDefault();let r=data.rows[i];if(!r.why.trim())return $('#why').focus();r.attempts.push({answer:r.answer,why:r.why,time:new Date().toISOString(),afterSolution:!!r.attempts.length});save();show(i)}
+$('#name').oninput=e=>$('#student').textContent=e.target.value.trim()||'예시 학습자'
+$('#download').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({key,...data},null,2)],{type:'application/json'}));a.download='forma-linear-demo.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+show(0)
+</script></html>

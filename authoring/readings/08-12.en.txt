@@ -1,0 +1,20 @@
+When the Clock Becomes Your Opponent
+Ten Minutes on the Clock
+I placed a sand timer next to the cooperative puzzle. Today's rule is to complete the map before the sand runs out. The friends all matched the pieces, but it took thirty seconds after the last grain of sand fell. One student says he won and another says he lost.
+Can both statements be true? If you distinguish between the work completed and the time allowed, it becomes clear that each person is evaluating different conditions. There can be multiple kinds of success in a single game.
+
+Necessary and Sufficient Conditions
+At the library competition, I defined success as correctly placing all the pieces within the time limit. Just finishing on time isn't enough— if any piece is in the wrong spot, that's not sufficient. On the other hand, even if all pieces are in the right place, if you've run out of time, the success conditions aren't fully met.
+A necessary condition is one that must be present for the goal to hold. A sufficient condition is one that, if met, guarantees the goal will be achieved. If you flip the two terms around, you're more likely to make the mistake of thinking: "In a game where victory is possible, victory might not be necessary"—when in fact, the correct interpretation is: "If victory isn't possible, then the game simply can't exist."
+
+How a Metaphor Travels
+We often say we beat the clock. How much like another player is a clock? It doesn’t change its strategy. It won’t celebrate if you fail. Maybe “winning” here just means finishing before a deadline.
+If you catch the bus with seconds to spare, have you won a game against the clock? Describing a rush as a race doesn’t settle whether it really is a competition. First we have to agree on what we mean.
+
+Find the Invisible Assumption
+There's an observation in the first sentence that friends challenged each other in a game. The last sentence draws the conclusion that every game has an opponent. Between the two, there's an assumption that this puzzle represents the structure of all games, and that the clock itself stands for an opponent.
+Take away the clock and try to fit the pieces back together just as they were. Don't compare records or set a time limit. Even then, by writing down the rules that remain and the ones that disappeared, you can figure out what new condition was added to the game.
+
+Another Tournament, Another Rulebook
+A team can advance to the next stage based on the accuracy of its completed map, even if it exceeds the time limit. A separate prize is awarded to the team that finishes fastest. Here, the teams that pass and the winning team might differ. If you combine success and victory into a single word, part of the rulebook disappears.
+Let’s remove the assumption that time and players are involved in the first story. What could friends still say a team accomplished? First, try to form sentences using only facts from the record, and then define what "victory" means before attempting to write a sentence for each.

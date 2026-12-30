@@ -1,0 +1,49 @@
+# Three paired samples per topic. Numbers are synthetic, not published measurements.
+Light and shoots|빛과 새싹|Luz y brotes|光与幼苗
+A shoot can bend toward light. Direction and speed of growth are different measurements.|새싹은 빛 쪽으로 굽을 수 있어요. 자라는 방향과 속력은 서로 다른 값이에요.|Un brote puede curvarse hacia la luz. La dirección y la rapidez de crecimiento son medidas distintas.|幼苗可能朝光弯曲。生长方向与速度是不同的测量指标。
+Bend after two days (degrees) · overhead / side light|이틀 뒤 굽은 각도(도) · 위에서 / 옆에서 비춘 빛|Inclinación a los dos días (grados) · luz superior / lateral|两天后弯曲角度（度）· 顶光 / 侧光
+2,14 3,18 4,12
+Water loss|수분 손실|Pérdida de agua|水分散失
+Water can leave leaves as vapor through tiny openings. A change in mass may also include water lost from soil.|잎의 작은 구멍으로 수증기가 빠져나갈 수 있어요. 흙에서 증발한 물도 질량 변화에 포함될 수 있어요.|Las hojas pierden vapor por pequeños poros. El suelo también puede perder agua y cambiar la masa.|叶片通过小孔散失水蒸气。土壤蒸发也会影响质量。
+Mass lost per pot (g) · still air / breeze|화분당 감소한 질량(g) · 정지한 공기 / 산들바람|Masa perdida por maceta (g) · aire quieto / brisa|每盆减少的质量（克）· 无风 / 微风
+3,7 4,9 6,5
+Plants and energy|식물과 에너지|Plantas y energía|植物与能量
+Plants use light energy to make sugars. Bubble counts are only an indirect measure of gas release.|식물은 빛 에너지로 당을 만들어요. 기포 수는 기체 방출량을 간접적으로만 보여 줘요.|Las plantas usan energía luminosa para producir azúcares. Las burbujas son un indicador indirecto de la liberación de gas.|植物利用光能制造糖。气泡数只是气体释放量的间接指标。
+Pond plant bubbles per minute · dim / bright light|수초의 분당 기포 수 · 약한 빛 / 강한 빛|Burbujas por minuto en una planta acuática · luz tenue / intensa|水草每分钟气泡数 · 弱光 / 强光
+4,12 6,15 5,11
+Habitats|서식지|Hábitats|栖息地
+A count depends on where and how long we look. Some animals are easier to see than others.|어디서 얼마나 오래 관찰했는지에 따라 수가 달라져요. 눈에 잘 띄는 동물도 있어요.|El conteo depende del lugar y del tiempo de observación. Algunos animales se ven más fácilmente.|计数取决于地点和观察时间。有些动物更容易被发现。
+Birds seen in ten minutes · pavement / hedge|10분간 본 새의 수 · 포장길 / 생울타리|Aves vistas en diez minutos · pavimento / seto|十分钟内看到的鸟数 · 路面 / 树篱
+2,8 5,6 4,10
+Food webs|먹이 그물|Redes alimentarias|食物网
+A predator can affect plants indirectly by eating herbivores. Weather can also change plant damage.|포식자가 초식 동물을 먹으면 식물에도 간접적인 영향이 있어요. 날씨도 식물의 피해 정도를 바꿔요.|Un depredador puede afectar a las plantas al comer herbívoros. El clima también influye en el daño.|捕食者吃植食动物，可能间接影响植物。天气也会影响植物受损程度。
+Damaged leaves per 100 · few / many insect-eating birds|잎 100장 중 손상된 수 · 곤충을 먹는 새가 적은 곳 / 많은 곳|Hojas dañadas de cada 100 · pocas / muchas aves insectívoras|每百片叶中的受损数 · 食虫鸟少 / 多
+34,15 30,18 21,25
+Pollination|꽃가루받이|Polinización|传粉
+Some visitors move pollen between flowers. A visit alone does not show whether seeds will form.|꽃을 찾는 동물 중 일부는 꽃가루를 옮겨요. 방문만으로 씨가 생길지 알 수는 없어요.|Algunos visitantes llevan polen entre flores. Una visita no garantiza la formación de semillas.|有些访花动物会传递花粉。仅凭访问不能确认是否结籽。
+Visits per hour · isolated / clustered flowers|시간당 방문 수 · 떨어진 꽃 / 모여 있는 꽃|Visitas por hora · flores aisladas / agrupadas|每小时访问次数 · 分散 / 成簇的花
+5,14 8,17 7,12
+Decomposition|분해|Descomposición|分解
+Decomposers help return matter to ecosystems. Broken pieces may also be carried away.|분해자는 물질이 생태계를 순환하도록 도와요. 잘게 부서진 조각이 다른 곳으로 옮겨질 수도 있어요.|Los descomponedores ayudan a reciclar materia. Los fragmentos también pueden desplazarse.|分解者帮助物质循环。碎片也可能被搬走。
+Leaf mass remaining from 100 g · dry / damp site|낙엽 100g 중 남은 질량(g) · 건조한 곳 / 습한 곳|Masa restante de 100 g de hojas (g) · lugar seco / húmedo|100克落叶剩余质量（克）· 干燥 / 潮湿
+81,55 76,51 79,60
+Variation|개체 차이|Variación|个体差异
+Individuals of one species can differ. Group averages can hide overlap between individuals.|같은 종의 개체도 서로 달라요. 평균만 보면 두 집단에서 비슷한 개체가 있다는 점을 놓칠 수 있어요.|Los individuos de una especie varían. Los promedios pueden ocultar coincidencias entre grupos.|同种个体也有差异。平均值可能掩盖两组之间的重叠。
+Leaf length (mm) · tree A / tree B|잎 길이(mm) · 나무 A / 나무 B|Largo de la hoja (mm) · árbol A / árbol B|叶长（毫米）· 树A / 树B
+32,37 45,41 38,43
+Camouflage|위장|Camuflaje|伪装
+Visibility depends on contrast with the background. Paper models cannot show survival directly.|배경과의 대비에 따라 눈에 띄는 정도가 달라요. 종이 모형은 실제 생존을 직접 보여 주지 않아요.|La visibilidad depende del contraste. Los modelos de papel no miden la supervivencia real.|可见度取决于背景对比。纸模型不能直接反映生存情况。
+Green paper shapes found out of 20 · sand / grass|초록 종이 모형 20개 중 찾은 수 · 모래 / 잔디|Figuras verdes encontradas de 20 · arena / pasto|20个绿色纸片中找到的数量 · 沙地 / 草地
+18,7 16,9 17,11
+Movement and oxygen|움직임과 산소|Movimiento y oxígeno|运动与氧气
+Breathing moves air. Breaths per minute alone cannot tell us how much oxygen the body uses.|호흡으로 공기가 드나들어요. 분당 호흡 횟수만으로 몸이 쓴 산소량을 알 수는 없어요.|Respirar mueve aire. La frecuencia respiratoria no indica por sí sola cuánto oxígeno se usa.|呼吸使空气进出。仅凭呼吸频率无法知道耗氧量。
+Model breaths per minute · rest / movement|모형의 분당 호흡 횟수 · 휴식 / 운동|Respiraciones por minuto del modelo · reposo / movimiento|模型每分钟呼吸次数 · 静止 / 运动
+15,25 16,30 18,24
+Seasons and timing|계절과 생물의 시간|Estaciones y ciclos|季节与物候
+The timing of flowering can shift with temperature. An earlier date has a smaller day number.|기온에 따라 꽃피는 시기가 달라질 수 있어요. 일찍 필수록 날짜를 나타내는 수가 작아요.|La temperatura puede cambiar la floración. Una fecha más temprana tiene un número menor.|气温会影响开花时间。越早开花，日序数越小。
+First bloom, day of year · cool / warm spring|첫 개화일, 1월 1일부터 센 날 · 서늘한 봄 / 따뜻한 봄|Primera flor, día del año · primavera fresca / cálida|初花日序 · 凉春 / 暖春
+110,96 105,91 104,104
+Biodiversity|생물 다양성|Biodiversidad|生物多样性
+Species richness counts different species, not individuals. It does not measure how evenly they are distributed.|종 풍부도는 서로 다른 종의 수예요. 개체들이 여러 종에 얼마나 고르게 나뉘는지는 따로 살펴야 해요.|La riqueza cuenta especies distintas, no individuos. No indica si sus abundancias están equilibradas.|物种丰富度计算不同物种的数量，不表示每个物种的个体数是否均衡。
+Plant species per plot · lawn / meadow|구획당 식물 종수 · 잔디밭 / 초지|Especies vegetales por parcela · césped / pradera|每块样地植物种数 · 草坪 / 草地
+3,10 4,12 5,8

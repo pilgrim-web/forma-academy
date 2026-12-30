@@ -1,0 +1,20 @@
+Cuando el reloj se vuelve tu rival
+Diez minutos en el reloj
+Colocaron un reloj de arena al lado del rompecabezas cooperativo. Hoy la regla era completar el mapa antes de que la arena se terminara. Los amigos lograron poner todos los fragmentos, pero pasaron treinta segundos después de que la última grano cayó. Un estudiante dice que ganó y otro que perdió.
+¿Puede ser que ambas afirmaciones sean ciertas? Si separas lo que hicieron del tiempo que tomaron, se ve que cada uno está evaluando condiciones diferentes. En una sola partida, hay distintos tipos de éxito.
+
+Condiciones necesarias y suficientes
+En la reunión de la biblioteca dijimos que para que se considere un éxito, hay que colocar todos los fragmentos exactamente en el lugar correcto dentro del tiempo establecido. Es necesario terminar a tiempo, pero no basta con que lo hagas, si por ejemplo te equivocas en alguna posición. Por el contrario, si todos los lugares están bien, pero ya pasó el tiempo, entonces no se cumplen todos los requisitos para que se considere un éxito.
+Una condición necesaria es aquella que, si se omite, el objetivo ya no puede cumplirse. Una condición suficiente es aquella que, si se cumple, el objetivo sí se cumple. Si te pones a pensar en los dos términos, te das cuenta de que fácilmente te equivocas al pasar de “hay un juego en el que hay victoria” a “sin victoria, no puede haber juego”.
+
+Cuando usamos una metáfora
+Decimos que le ganamos al reloj. ¿En qué se parece el reloj a un contrincante? No cambia de estrategia ni festeja si fallamos. Tal vez «ganar» solo quiera decir terminar a tiempo.
+Si alcanzas el autobús por unos segundos, ¿ganaste un juego contra el reloj? Una cosa es usar la carrera como metáfora y otra que haya una competencia. Antes de discutir, aclaremos en qué sentido usamos la palabra.
+
+El supuesto que no se ve
+En la primera oración hay una observación de que los amigos hicieron un reto entre sí. En la última, se concluye que todo juego tiene un oponente. Entre ambas, hay una suposición que dice que este rompecabezas representa la estructura de todos los juegos, y que el reloj es el oponente.
+Quítale el reloj y ensaya volver a encajar los fragmentos como antes. No compares registros ni tengas límite de tiempo. Aunque así, si anotas las reglas que quedan y las que desaparecieron, podrás saber qué condición se agregó al juego.
+
+El reglamento de otro torneo
+El nuevo torneo permite que un equipo avance a la siguiente etapa según la precisión de su mapa, incluso si supera el tiempo límite. Al equipo que complete más rápido se le otorga un premio especial. Aquí puede darse que los equipos que pasan y los ganadores sean distintos. Si se une en una sola palabra el concepto de éxito y victoria, una parte del manual desaparece.
+Volvamos a la historia inicial y eliminemos la suposición de que hay tiempo o que los jugadores tienen que cumplir con él. ¿Qué podrían decir nuestros amigos aún hoy? Probablemente no digan “ganamos”, sino que respondan con frases basadas únicamente en hechos registrados. Primero debemos definir qué significa “vencer” y luego intentar escribir una oración que responda a la pregunta.

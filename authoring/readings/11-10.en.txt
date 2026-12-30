@@ -1,0 +1,21 @@
+Choosing to Let Someone Else Choose
+Two Versions of the No Button
+Both schools' activity recommendation apps have a reject button in the same spot. At School A, when you hit reject, the full list of activities and direct application instructions pop up. At School B, a different suggestion appears instead. In both cases, students aren't automatically assigned to activities they've declined.
+Both scenarios allow students to avoid disruption. But could they really offer the same range of alternatives—ones students can find on their own and propose? Giving students separate control over the right to reject and the right to choose alternatives can make all the difference on one screen.
+
+What We Want to Want
+Harry Frankfurt distinguished between a desire for what one wants to do and a higher-level attitude of wanting what actually moves one.
+You might want to keep watching the video, but you might not want to be drawn into that desire.
+On the other hand, a student who wants to practice regularly but starts doing something else every evening can still request that their practice schedule be automatically set. This is a mechanism that reduces immediate choices and supports the plans they value most.
+
+When Delegating Is Still My Choice
+The person who hands off the plan to a friend doesn't restart the process every time they follow the schedule. Yet, even then, you can still decide what your goals are and when to end delegation—making the plan a tool of your own agency. That's why relying solely on the number of decisions you personally make doesn't necessarily restore autonomy.
+The recommendation system should also ask who has the authority to change goals. If a student wanted to build skills but the app shifted toward keeping them staring at the screen, then the first delegation still might not be justified by any legitimate criteria.
+
+Same Satisfaction, Different Paths
+Suppose students end up with the same level of satisfaction from the final activities in both apps. The first rule is to prioritize carrying out plans they've voluntarily approved, and the second rule is to prioritize maintaining the ability to find credible reasons for their choices and make adjustments. Both rules can allow for delegation.
+Now, let’s just remove the direct application menu. Even if all students still prefer the current recommendation, the practice of creating their own path might decline. The point of contention is how far we should intervene based on the loss of unexplored abilities.
+
+The Paradox of Forced Choice
+The school claims to promote autonomy by having students listen to a full list of activities—from start to finish—and hear the reasons behind each one every day. While practice is always helpful, for students who’ve already thought through their choices, this just becomes another form of coercion.
+Design a solution that changes only one element: either the period of delegation, the frequency of goal check-ins, or the path back to direct selection. When should automatic recommendations be kept, and when should students be asked to re-approve? Show side by side the segments where both principles lead to the same decision, and where they diverge.

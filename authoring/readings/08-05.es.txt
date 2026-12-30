@@ -1,0 +1,20 @@
+¿Una hora vale lo mismo para todos?
+Un horario para la computadora familiar
+Los tres hermanos usan la computadora familiar durante una hora cada uno, de las seis de la tarde hasta las nueve. El mayor escribe, el segundo prepara una olimpiada de programación y el tercero va a un taller de conversación en otro idioma. Si miras el reloj, cada uno tiene exactamente sesenta minutos.
+El taller de conversación solo se da a las ocho, y el programa de programación tarda veinte minutos al comenzar. Para escribir, hay partes que se pueden preparar por escrito antes. Vamos a ver qué diferencia no se ve en el reloj.
+
+De los recursos a los resultados
+Cuando pensamos en el proceso de invertir recursos para obtener un resultado, no siempre sale el mismo resultado con la misma cantidad. En el estudio también pasa que el tiempo disponible para usar equipos y el número de actividades que realmente puedes probar son cantidades distintas.
+Si dedicas veinte minutos a la preparación, te quedan cuarenta minutos para probar código y hacer experimentos. Si abres el programa antes, aunque no cambies el horario, aumentas las oportunidades de experimentar. Cambiaste las oportunidades sin cambiar la asignación.
+
+Una tarea que no se puede dividir
+Compara cuatro ejercicios de treinta minutos y un experimento de dos horas que, si se interrumpe, debe empezarse desde cero. El tiempo total que toman los dos es de dos horas. Bajo la regla de hacer una hora al día, la primera actividad termina en dos días. La segunda actividad, aunque se repite, no termina nunca, solo se inicia y se interrumpe de nuevo.
+La afirmación de que “si el tiempo total es suficiente, se puede terminar” asume que se puede dividir el trabajo y continuarlo. Si aparece una función de almacenamiento intermedio, se puede hacer que esta suposición sea verdadera sin necesidad de comprar un nuevo equipo.
+
+¿Qué horario puedes aprovechar?
+La familia propone que cada viernes, la persona que quiera pueda usar dos horas seguidas y que el día siguiente se le dé un descanso. Es buena noticia para el segundo. Si le das dos horas seguidas al tercero, tal vez ya haya terminado la llamada que esperaba.
+Para que esta solución funcione al exterior, hay que verificar si el horario de otros o de las instalaciones coincide. Hacer algo solo en cualquier momento no es lo mismo que que varios personas estén conectadas al mismo tiempo. Tienen restricciones distintas.
+
+Una pregunta más en la solicitud
+El concurso selecciona a los estudiantes que tengan un computador en casa. Las familias que cuenten con equipo compartido no están incluidas. Ahora sí podemos explicar concretamente qué información falta.
+¿Qué pregunta sería buena para verificar la necesidad de apoyo sin exponer detalles sobre la situación familiar? Podría preguntar primero el tiempo de uso continuo y si el equipo puede interrumpirse, y luego preguntar solo a quienes cumplan con esas condiciones. Vamos a compartir lo que sí sabemos y lo que aún no entendemos.

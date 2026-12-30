@@ -1,0 +1,20 @@
+Lo que olvidó el valiente oficial
+Tres retratos
+Un niño recibe un castigo por una travesura en un huerto. Años después, ya de oficial, captura una bandera en una batalla peligrosa. Ese día todavía recuerda el castigo de su infancia.
+Pasan muchos años más. Ahora es general. Recuerda perfectamente el momento en que tomó la bandera, pero ha olvidado por completo lo del huerto. Así planteó el filósofo escocés Thomas Reid un experimento mental sobre memoria e identidad.
+
+Por qué falla la tercera conexión
+Probemos esta regla. Eres la misma persona de antes si y solo si recuerdas directamente su experiencia. El oficial es aquel niño. El general es aquel oficial. Pero como el general no recuerda el castigo, la regla dice que no es aquel niño.
+Si dos longitudes son iguales a una tercera, son iguales entre sí. La identidad de una persona también debe tener esa propiedad, llamada transitividad. El recuerdo directo puede fallar esta prueba. Por eso no basta con identificar a la persona por sus recuerdos directos.
+
+Una cadena de recuerdos
+Una solución es ver que los recuerdos de cada periodo se solapan con el periodo inmediatamente anterior. Si despliegas varios álbumes de graduación, aunque no haya amigos en común entre el primer y el último, puedes seguir las relaciones entre las personas en las fotos intermedias.
+Este tipo de conexión reduce el problema de que el general olvide la experiencia del niño. Sin embargo, surge una nueva pregunta: ¿cómo se forman estos recuerdos? Si metes a una persona desconocida que solo recuerda un escenario parecido como una pieza en la cadena, puede que se conecte con cualquier otra persona sin relación alguna.
+
+¿Y si el recuerdo implantado es fiel a los hechos?
+imagina que el equipo de clase copia la experiencia de una persona y la transmite a otra. El escenario copiado coincide exactamente con los hechos reales: el color del lago, la temperatura del agua, la música que sonaba a su alrededor, todo es verdad. Entonces, solo por verificar la exactitud del escenario no podremos saber cuál es el original.
+Aquí hay que separar "que ocurrió" de "que ahora yo estaba allí". Para pasar de uno al otro, necesitamos un presupuesto que explique cómo esta experiencia se ha ido desarrollando hasta el momento en la vida del protagonista.
+
+¿Qué podemos seguir afirmando?
+Imaginemos que dos personas describen exactamente lo mismo sobre un lago, bajo la suposición de que la transferencia de memoria es posible. Aun así, la conclusión de que ambas tienen la misma información permanece. Pero la fuerza de la conclusión de que ambos ya han estado en el lago se debilita. Y no hay suficiente base para decir con certeza que uno está mintiendo.
+Volvamos a los tres retratos. Si en vez de usar la memoria directa, elegimos la memoria conectada, ¿qué problema resolvemos y qué se vuelve más difícil? Escribe cada suposición necesaria en una línea, y marca solo con un gesto la parte en que el dispositivo de transferencia de memoria se tambalea.

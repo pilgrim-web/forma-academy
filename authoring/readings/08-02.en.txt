@@ -1,0 +1,20 @@
+Two Witnesses, One Camera
+Two Reports
+Two officials independently wrote separate reports. The first report states the red team was only slightly faster. The second report also contains the same conclusion. The officials had not met to discuss the decision at any point.
+The fact that they didn't consult each other is significant. But the file name attached at the bottom of both reports is identical. Each of them saw one video sent by the editing room. What's the difference between coming to separate conclusions and independently discovering the same truth?
+
+Tracing the Evidence Back
+Draw a finish line, a camera, a video file, and two officials on paper, and then draw arrows showing the direction information moves. There's only one path from the finish line to the camera, then from the camera to the file. Once you open the file, it splits into two branches.
+If one official can't see something, the other official can often compensate. But if the camera fails to capture a player behind the pole, neither official will see that player. Any mistake that happens before the arrows split will appear in both reports.
+
+When Do Mistakes Coincide?
+Suppose two imaginary pieces of equipment each make one mistake during a tournament of ten games. Say the first equipment fails only on Mondays, and the second fails only on Wednesdays. Then there’s zero day when both fail. If both fail on Monday, then there’s one day when both fail.
+Each piece of equipment has a 9 out of 10 accuracy rate in both cases. Still, the degree of confidence we can have when both equipment agree is different. We can’t simply multiply the two accuracy rates together if we don’t know how the errors of one equipment relate to the errors of the other.
+
+Goldman’s Question
+Alvin Goldman helped develop reliabilism, an approach that asks how a belief came about. How often does this way of forming a belief get things right? Seeing something clearly and guessing what you hope is true might lead to the same answer by quite different routes.
+How specific should we be about the process? “Watching a video” might mean viewing a head-on shot on a clear day or a side view in fog. Before trusting an accuracy figure, find out which conditions it describes.
+
+Should We Call a Third Judge?
+The time at the judgment platform is down to five minutes. You can either call the third person and slowly replay the scene, or retrieve the photo from the opposite side of the audience section. Which choice is better depends on a doubt that could be a mistake.
+If the first two people misunderstood the rules, then someone who knows the rules can help. If the issue is with the pillar, a different angle is needed. Let's look for the hidden assumption behind the statement "since both people agreed, the sensor must have failed," and eliminate it. Then, let's separate the clear facts that remain and the facts we need to verify next.

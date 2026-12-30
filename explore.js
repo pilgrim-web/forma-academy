@@ -137,6 +137,16 @@
     el('back-unit').onclick=()=>go(openUnit(unit-1,1,-1));el('next-unit').onclick=()=>go(openUnit(unit+1));
     write('unit-progress',gradeName(4+grade)+' · '+two((unit-1)%12+1)+' / 12');
     el('unit-progress').dataset.unit=unit;
+    const pilot=el('pilot');
+    if(pilot){
+      const key=activity.key+'-'+(grade+4);
+      const name={'biology-4':'잎과 물의 이동','biology-9':'생물다양성','communication-8':'엇갈린 진술'}[key];
+      pilot.hidden=state.lang!=='ko'||!name||!lessonVisible(activity.key,'unit-'+({'biology-4':2,'biology-9':72,'communication-8':51}[key]));
+      if(!pilot.hidden){
+        pilot.href='pilot.html?lesson='+key;
+        pilot.textContent='시범 수업 · '+name+' ↗';
+      }
+    }
     write('back-unit','← '+t('Previous|이전|Anterior|上一课'));
     write('next-unit',t('Next|다음|Siguiente|下一课')+' →');
     const tabs=['Activity|탐구 활동|Actividad|探究活动',activity.key==='biology'?'Deeper inquiry|심화 탐구|Exploración a fondo|深入探究':'My thinking|생각 기록|Mis ideas|我的想法','Review|확인과 수정|Revisión|检查与修改'].map(t);

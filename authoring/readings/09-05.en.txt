@@ -1,0 +1,22 @@
+What a Loaner Laptop Can’t Deliver
+A Connection Missing from the Map
+The school lent out laptops to all applicants for the coding competition. The loan officer's records show that the number of applicants matches the number of students who received laptops. Yet, when the deadline arrived, only some of the projects had been delivered. The student council pointed out the difficulties faced by students from homes without internet access.
+Could the statement that all devices were delivered and the claim that support was sufficient mean the same thing? Or could the fact that projects weren't delivered simply mean the internet was the cause? Both claims require verification of the intermediate steps.
+
+Sen and Nussbaum Ask Different Questions
+Amartya Sen focused on comparing the actual opportunities people have to live their lives—what activities are blocked for individuals.
+Martha Nussbaum proposed specific core capabilities that society must ensure for people to live a life worth living.
+Taking this difference into schools creates two kinds of tasks. One is investigating what activities are blocked for each student. The other is setting a minimum standard: every student must have access to at least some activities.
+The first investigation doesn't alone determine the answer to the second decision.
+
+From Instructions to Submission
+The competition has five steps: getting instructions, writing code, verifying execution, submitting, and fixing errors. If the program and instructions are already stored on the device, the first three steps can be completed without any connection. If only a brief internet connection is needed for submission, then schools can schedule submission times in advance.
+On the other hand, if the program sends results back from a remote server each time it runs, simply providing a submission portal isn’t enough for practice. Even if the same notebook is provided, the design of the software can change learning potential.
+
+The Case for Providing Devices Alone
+The administrator argues that instead of providing internet to every household, it's better to buy more devices within a limited budget. This argument is strong if students can transfer files and have time to fix issues on campus—after all, insisting on just one method doesn’t make sense if it reduces participation.
+The student council counters that if a student only gets one chance to submit, they don’t have the freedom to retry after an error, unlike students who can submit multiple times before the deadline. Students with the same equipment face different levels of risk depending on whether they get one shot or multiple chances.
+
+What Counts as Success?
+Let's examine one experimental group where students submit once, and the other group where they submit twice. By comparing the final submission rate and the number of students who successfully fix errors after their first mistake, we can better see at which stage the second chance actually helps. If the groups had different experiences from the start, those differences should also be recorded.
+Which principle works better for the goal of learning: one that guarantees only one submission, or one that guarantees a second attempt after a mistake? Offer a counterargument that explains why the second-attempt approach might be more effective—especially when considering not just costs, but also the loss of other support resources.

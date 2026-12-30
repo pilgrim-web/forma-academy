@@ -1,0 +1,76 @@
+[philosophy]
+Compare equal shares with shares based on need.|같은 양을 주는 방법과 필요에 따라 주는 방법을 비교해요.|Compara el reparto igual con el reparto según la necesidad.|比较平均分配和按需分配。
+Separate what a clue shows from what it leaves uncertain.|단서로 알 수 있는 사실과 아직 알 수 없는 사실을 구분해요.|Distingue lo que una pista demuestra de lo que queda incierto.|区分证据能说明和不能说明的事。
+Explain whose plans depend on a promise.|약속을 믿고 계획을 세운 사람이 누구인지, 어떤 영향을 받는지 설명해요.|Explica quién cuenta con la promesa y cómo le afecta.|说明谁依赖承诺以及会受到什么影响。
+Choose a test for whether something remains the same after a change.|무엇이 달라져도 같은 대상이라고 할 기준을 정해요.|Elige un criterio de identidad ante un cambio.|确定变化后仍视为同一事物的标准。
+Explain whose choices a rule protects or limits.|규칙이 누구의 선택을 보장하거나 제한하는지 설명해요.|Explica a quién da o quita opciones una regla.|解释规则保护或限制了谁的选择。
+Distinguish being mistaken from misleading someone.|잘못 알고 말하는 것과 다른 사람을 오해하게 하는 것을 구분해요.|Distingue equivocarse de inducir a error.|区分弄错和误导他人。
+Compare what a friend wants with what others can fairly expect.|친구의 바람과 다른 사람이 정당하게 기대할 일을 비교해요.|Compara los deseos de una amistad con lo justo para los demás.|比较朋友的愿望和他人的合理期待。
+Explain how purpose or perspective changes a judgment of beauty.|목적이나 관점에 따라 아름다움에 대한 판단이 달라지는 이유를 설명해요.|Explica cómo el propósito o la perspectiva cambia un juicio estético.|解释目的或视角怎样影响审美判断。
+Separate responsibility for causing harm from responsibility for repair.|문제를 일으킨 책임과 바로잡을 책임을 구분해요.|Distingue la responsabilidad por el daño de la de repararlo.|区分造成损害和补救的责任。
+Compare immediate enjoyment with satisfaction over time.|지금의 즐거움과 시간이 지난 뒤의 보람을 비교해요.|Compara el placer inmediato con la satisfacción duradera.|比较眼前的快乐与长久的满足。
+Consider a decision from a nonhuman or future perspective.|사람의 편의 외에 다른 생물과 미래 세대에 끼칠 영향도 따져요.|Considera efectos en otros seres vivos y generaciones futuras.|考虑对其他生物和后代的影响。
+Distinguish a lucky answer from a justified one.|우연히 맞힌 답과 근거를 설명할 수 있는 답을 구별해요.|Distingue el acierto casual de una respuesta justificada.|区分猜对和有根据的回答。
+Compare equal rules with equal access.|같은 대여 규칙이 실제로 같은 기회를 주는지 판단해요.|Evalúa si la misma regla da igual acceso.|判断相同借用规则是否提供同等机会。
+Weigh the reliability and independence of conflicting observations.|엇갈린 관찰의 신뢰도와 독립성을 비교해요.|Compara la fiabilidad e independencia de observaciones en conflicto.|比较冲突观察的可靠性和独立性。
+Test whether refusing consent is a real option.|동의를 거절할 때 잃는 것을 따져 선택의 자발성을 판단해요.|Evalúa la libertad de elegir según el costo de negarse.|根据拒绝的代价判断同意是否自愿。
+Test whether shared memories suffice for personal identity.|같은 기억만으로 같은 사람이라고 할 수 있는지 검토해요.|Evalúa si compartir recuerdos basta para ser la misma persona.|检验相同记忆是否足以证明是同一个人。
+Distinguish permission from practical access.|참가를 허락받는 것과 실제로 참가할 수 있는 것을 구분해요.|Distingue permiso y posibilidad real de participar.|区分获准参加和具备参加条件。
+Evaluate a claim separately from the speaker's popularity.|발언자의 인기와 주장을 뒷받침하는 자료를 따로 평가해요.|Evalúa la evidencia sin depender de la popularidad de quien habla.|分别评价说话者的人气和主张的证据。
+Explain how friendship can conflict with a captain's duties.|친구로서의 의리와 주장으로서의 공정성이 충돌하는 지점을 찾아요.|Identifica el conflicto entre amistad e imparcialidad al dirigir.|指出友情与队长公正职责的冲突。
+Compare artistic intention with the visible result.|작품을 만든 의도와 눈에 보이는 결과를 구분해요.|Distingue intención artística y resultado visible.|区分创作意图与可见结果。
+Justify a way to share responsibility for a collective outcome.|여럿이 함께 만든 문제의 책임을 나눌 기준을 정해요.|Justifica cómo repartir la responsabilidad colectiva.|为分担集体责任提出依据。
+Evaluate preferences before and after experience.|경험 전후의 선호 중 어떤 것을 결정에 반영할지 판단해요.|Decide cuánto pesan las preferencias antes y después de la experiencia.|权衡体验前后的偏好。
+Weigh public access against disturbance to a habitat.|탐방 기회와 서식지 보호 사이의 기준을 세워요.|Sopesa el acceso público y la protección del hábitat.|权衡开放参观与保护栖息地。
+Test a universal definition with a possible counterexample.|반례로 게임의 정의에 꼭 필요한 조건을 검토해요.|Usa un contraejemplo para probar una definición de juego.|用反例检验游戏定义的必要条件。
+Compare the sum of gains with the smallest gain.|각 분배안의 총이득과 최소 이득을 비교하고 선택을 정당화해요.|Compara la ganancia total y la mínima y justifica tu elección.|比较总收益和最低收益并论证选择。
+Identify when past results support a new prediction.|기존 시험 결과를 새로운 환경에 적용할 조건을 밝혀요.|Identifica cuándo se pueden extrapolar resultados.|指出将旧结果推广到新环境的条件。
+Evaluate both understanding and freedom to refuse.|내용을 이해했는지와 거절할 자유가 있는지를 따로 평가해요.|Evalúa por separado comprensión y libertad de rechazar.|分别评价理解程度和拒绝的自由。
+Evaluate whether continuity of memory transfers obligations.|기억이 이어지면 약속의 의무도 이어지는지 논증해요.|Argumenta si la continuidad de la memoria transmite obligaciones.|论证记忆延续是否带来义务延续。
+Distinguish a valid procedure from legitimate authority.|절차의 적법성과 결정의 민주적 정당성을 구별해요.|Distingue legalidad del procedimiento y legitimidad democrática.|区分程序合法性与民主正当性。
+Distinguish literal truth from what a sentence implies.|문장의 문자 그대로의 참과 듣는 이가 받는 암시를 구별해요.|Distingue verdad literal e implicación.|区分字面真值与言外之意。
+Weigh special obligations against the size of a benefit.|가까운 관계에서 생기는 의무와 도움의 크기를 비교해요.|Sopesa las obligaciones personales y la magnitud del beneficio.|权衡特殊义务和帮助的大小。
+Compare the authority of the author and textual evidence.|작가의 발언과 본문 근거 중 무엇을 우선할지 논증해요.|Contrasta la autoridad del autor con la evidencia textual.|权衡作者意见和文本证据。
+Separate what an agent controlled from the eventual harm.|통제할 수 있었던 행동과 우연히 달라진 피해를 구분해요.|Distingue las acciones controlables del daño fortuito.|区分可控行为与偶然造成的损害。
+Compare satisfaction with the ability to direct one's life.|만족감과 스스로 결정하는 능력을 별개의 기준으로 평가해요.|Evalúa satisfacción y autonomía por separado.|分别评价满足感和自主能力。
+Justify how to weigh benefits across generations.|현재 세대와 미래 세대의 이익을 비교할 기준을 정당화해요.|Justifica cómo ponderar beneficios entre generaciones.|论证衡量代际利益的标准。
+Distinguish observable behavior from subjective experience.|관찰 가능한 행동이 주관적 경험의 증거가 되는 범위를 검토해요.|Evalúa qué revela la conducta sobre la experiencia subjetiva.|评估外在行为能在多大程度上说明主观体验。
+[communication]
+Identify what a new audience needs to know.|청중마다 이미 아는 정보와 더 필요한 정보를 구분해요.|Identifica qué necesita saber cada público.|区分各类受众已知和需要的信息。
+Paraphrase both the wish and the concern.|상대가 원하는 것과 걱정하는 것을 모두 담아 바꾸어 말해요.|Reformula tanto el deseo como la preocupación.|转述对方的愿望和顾虑。
+Ask one neutral question at a time.|답을 유도하지 않고 한 번에 한 가지를 물어요.|Formula una pregunta neutral a la vez.|每次只提出一个中立问题。
+Replace a vague expression with verifiable details.|모호한 표현을 확인 가능한 시각·장소나 수치로 바꿔요.|Sustituye expresiones vagas por datos verificables.|用可核查的细节代替模糊说法。
+Order instructions so each step is possible.|먼저 해야 할 일을 찾아 실행 가능한 순서로 배열해요.|Ordena instrucciones según los requisitos de cada paso.|根据前提安排可执行的步骤。
+Separate observable events from judgments.|관찰한 사건과 사건에 대한 평가를 구분해요.|Distingue hechos observados y juicios.|区分可见事实和评价。
+Propose a specific request that accounts for both sides.|양쪽의 불편을 설명하고 조정할 행동을 요청해요.|Explica ambos costos y pide un cambio concreto.|说明双方的不便并提出具体请求。
+Limit a claim to what the evidence supports.|자료가 뒷받침하는 범위로 주장을 좁혀요.|Limita la afirmación a lo que sustenta la evidencia.|把主张限定在证据支持的范围内。
+Name a strength and suggest one feasible improvement.|장점을 짚고 바로 실천할 수 있는 수정 한 가지를 제안해요.|Señala un acierto y una mejora viable.|指出优点并提出可行修改。
+Tell events in order without inventing a cause.|일어난 순서와 인과관계를 구별해 사건을 전해요.|Narra en orden sin inventar causas.|按顺序叙述而不虚构因果。
+Convey the same meaning through a second channel.|다른 방식으로도 같은 정보를 받을 수 있게 바꿔요.|Transmite la misma información por otro medio.|用另一种方式传达相同信息。
+Correct an error and flag what remains unknown.|오류를 고치고 아직 확인되지 않은 부분을 명시해요.|Corrige el error y señala lo que falta confirmar.|纠正错误并标明尚未确认之处。
+[music]
+Keep time through rests.|쉼이 있어도 일정한 박을 유지해요.|Mantén el pulso durante los silencios.|休止时保持稳定节拍。
+Distinguish high and low notes at the same tempo.|같은 빠르기에서 음높이의 차이를 구별해요.|Distingue alturas al mismo tempo.|在同一速度下分辨音高。
+Trace a melody's rises and falls.|가락이 오르거나 내려가는 곳을 선으로 표시해요.|Traza los ascensos y descensos de una melodía.|画出旋律的升降。
+Identify the shortest repeated pattern.|되풀이되는 가장 짧은 소리 무늬를 찾아요.|Identifica el patrón más corto que se repite.|找出最短重复音型。
+Explain how pitch and rests create contrast.|음높이와 쉼이 만드는 대비를 설명해요.|Explica cómo las alturas y silencios crean contraste.|解释音高与休止如何形成对比。
+Relate beats per minute to phrase duration.|분당 박 수가 달라지면 같은 악구의 길이가 어떻게 변하는지 설명해요.|Relaciona pulsos por minuto y duración de la frase.|说明每分钟拍数和乐句时长的关系。
+Distinguish loudness from pitch.|소리의 세기와 음높이의 변화를 구별해요.|Distingue intensidad y altura.|区分力度和音高。
+Locate a sound that moves to another beat.|소리가 어느 박에서 어느 박으로 옮겨 갔는지 찾아요.|Localiza un sonido desplazado a otro pulso.|找出声音移到了哪一拍。
+Compare the size of two pitch jumps.|두 음 사이의 높이 차이를 비교해요.|Compara el tamaño de dos saltos melódicos.|比较两个音程的大小。
+Identify how a reply echoes or reverses a phrase.|응답 가락이 앞 가락을 따라가거나 뒤집는 부분을 찾아요.|Identifica cómo la respuesta imita o invierte la frase.|找出答句模仿或反转前句之处。
+Explain what makes a variation recognizable.|변주에서 원래 가락의 어떤 특징이 남았는지 설명해요.|Explica qué se conserva en una variación.|说明变奏保留了原曲的哪些特征。
+Recognize a return to the opening phrase.|첫 가락이 돌아오는 순간을 찾아 세 부분으로 나눠요.|Identifica el regreso de la frase inicial y separa tres partes.|找出首句再现之处并划分三段。
+[biology]
+Distinguish a change in growth direction from a change in length.|줄기가 굽는 방향과 길이가 늘어나는 정도를 구분해요.|Distingue dirección de crecimiento y aumento de longitud.|区分生长方向与长度变化。
+Explain how water leaves a plant and its soil.|식물과 흙에서 물이 빠져나가는 경로를 설명해요.|Explica cómo pierden agua la planta y el suelo.|解释植物和土壤失水的途径。
+Explain what bubbles can tell us about photosynthesis.|광합성과 기포의 관계, 기포 수로 알 수 있는 한계를 설명해요.|Explica el vínculo entre fotosíntesis y burbujas y sus límites.|解释气泡与光合作用的联系和局限。
+Distinguish how many animals live somewhere from how many we detect.|실제로 사는 동물 수와 관찰자가 발견한 수를 구별해요.|Distingue animales presentes y animales detectados.|区分实际数量和观察到的数量。
+Trace an indirect effect through a food web.|먹이 그물에서 한 생물이 다른 생물에 주는 간접 효과를 추적해요.|Rastrea un efecto indirecto en una red alimentaria.|追踪食物网中的间接影响。
+Distinguish flower visits, pollen transfer and seed formation.|꽃 방문, 꽃가루 이동, 씨앗 형성을 구별해요.|Distingue visitas, polinización y formación de semillas.|区分访花、传粉和结籽。
+Explain how decomposition returns matter to the environment.|분해를 통해 물질이 환경으로 돌아가는 과정을 설명해요.|Explica cómo la descomposición devuelve materia al ambiente.|解释分解如何让物质回到环境。
+Compare variation within and between groups.|한 집단 안의 차이와 두 집단 사이의 차이를 비교해요.|Compara variación dentro de un grupo y entre grupos.|比较组内和组间差异。
+Explain how background contrast affects detection.|배경과의 대비가 발견 가능성에 미치는 영향을 설명해요.|Explica cómo el contraste afecta la detección.|说明背景反差对发现概率的影响。
+Distinguish breathing frequency, air volume and oxygen use.|호흡 횟수와 공기량, 몸이 사용한 산소량을 구별해요.|Distingue frecuencia respiratoria, volumen de aire y consumo de oxígeno.|区分呼吸频率、通气量和耗氧量。
+Read flowering dates and consider several seasonal cues.|개화일을 비교하고 꽃피는 시기에 영향을 주는 여러 조건을 찾아요.|Compara fechas de floración y varias señales estacionales.|比较花期并找出多种季节信号。
+Distinguish species richness from evenness.|종의 수와 개체가 여러 종에 고르게 나뉜 정도를 구별해요.|Distingue riqueza de especies y equidad en su abundancia.|区分物种丰富度和均匀度。

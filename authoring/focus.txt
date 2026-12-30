@@ -1,0 +1,62 @@
+[philosophy]
+last bus and laptop access|마지막 버스와 노트북 대여|último autobús y préstamo de equipos|末班车与电脑借用
+sensor versus witnesses|결승선 센서와 목격자|sensor frente a testigos|终点传感器与目击者
+photo permission and club membership|사진 공개와 동아리 가입|permiso de imagen e inscripción|公开照片与入社
+two people with shared memories|기억이 같은 두 사람|dos personas con recuerdos comunes|记忆相同的两人
+home computers and contest entry|가정용 컴퓨터와 대회 참가|computadoras y acceso al concurso|家庭电脑与参赛
+anonymous receipt and denial|익명 영수증과 대표의 부인|recibo anónimo y desmentido|匿名收据与否认
+a tie and a lottery|동점 선수와 추첨|empate y sorteo|平分与抽签
+rain pattern and mural|빗물 무늬와 벽화|lluvia y mural|雨痕与壁画
+discarded cups and cleanup|버린 컵과 운동장 청소|vasos y limpieza|纸杯与清扫
+garden plan before and after use|정원 사용 전후의 판단|jardín antes y después de usarlo|使用花园前后的判断
+trail access and nesting birds|탐방로와 새 둥지|sendero y nidos|步道与鸟巢
+cooperative puzzle without a winner|승자 없는 협동 퍼즐|rompecabezas sin ganador|没有赢家的合作拼图
+gains (8,8,8) and (3,9,17)|이득 (8,8,8)과 (3,9,17)|beneficios (8,8,8) y (3,9,17)|收益 (8,8,8) 和 (3,9,17)
+100 bridge trials and a new climate|다리 시험 100회와 기후 변화|100 pruebas y otro clima|100次桥梁试验与新气候
+app terms and access to homework|앱 약관과 과제 접근권|condiciones de la aplicación y tareas|应用条款与作业权限
+a promise shared by two clones|두 복제인과 하나의 약속|dos copias y una promesa|两个复制人与一个承诺
+a vote to end elections|선거를 없애는 투표|voto para abolir elecciones|废除选举的投票
+“some” when all passed|모두 합격했을 때 쓴 ‘일부’|«algunos» cuando aprobaron todos|全员通过时的“部分”
+help for a sibling or stranger|형제와 낯선 사람 돕기|ayuda a un familiar o a un extraño|帮助手足或陌生人
+author versus text|작가와 본문의 충돌|autor frente al texto|作者与文本的冲突
+two editors and one harmful error|편집자 두 명과 한 건의 피해|dos editores y un error dañino|两名编辑与一次损害
+algorithmic choices and satisfaction|알고리즘의 선택과 만족감|decisiones del algoritmo y satisfacción|算法选择与满足感
+park now or wetland later|현재의 공원과 미래의 습지|parque actual o humedal futuro|当下公园与未来湿地
+a robot reporting pain|아픔을 호소하는 로봇|robot que expresa dolor|诉痛的机器人
+[communication]
+gym directions|체육관 안내|indicaciones al gimnasio|体育馆指引
+sharing a drawing|그림 공개 의사|permiso para mostrar un dibujo|展示画作的意愿
+fallen tower|무너진 탑|torre caída|倒下的塔
+blue door at four|네 시 파란 문 앞 약속|puerta azul a las cuatro|四点在蓝门见面
+paper heart instructions|종이 하트 설명|instrucciones del corazón de papel|纸心步骤
+a missed greeting|인사 없이 지나친 장면|saludo ausente|没有打招呼的场景
+sharing one book|책 한 권 함께 쓰기|uso compartido de un libro|共用一本书
+four of six readers|독자 여섯 명 중 네 명|cuatro de seis lectores|六名读者中的四人
+map without labels|이름 없는 지도|mapa sin nombres|没有地名的地图
+recovering a kite|연을 되찾은 과정|recuperación de la cometa|取回风筝
+red stop signal|빨간 정지 신호|señal roja de alto|红色停止信号
+Wednesday invitation|수요일 초대장 정정|invitación del miércoles|周三邀请更正
+robot show deadline|로봇 전시회 마감|plazo de la exposición|机器人展截止日期
+editing before the last bus|영상 편집과 막차|edición y último autobús|剪辑与末班车
+lunch survey|급식 설문|encuesta del almuerzo|午餐问卷
+16 of 25 guests|초대 손님 25명 중 16명|16 de 25 invitados|25位来宾中的16位
+offline lesson before departure|출발 전 오프라인 저장|guardar antes de salir|出发前离线保存
+absence and the meeting note|결석과 회의 메모|ausencia y nota|缺席与会议记录
+band rehearsal and recording|밴드 연습과 녹음|ensayo y grabación|排练与录音
+recycling poster and can count|재활용 포스터와 캔 수거량|cartel y latas recolectadas|回收海报与罐数
+speech without a request|요청이 빠진 연설|discurso sin petición|缺少请求的演讲
+goalkeeper and changed call|골키퍼와 판정 변경|portero y cambio de decisión|守门员与改判
+classroom change|교실 변경 안내|cambio de aula|教室变更
+photo credit|사진 촬영자 정정|crédito de la foto|照片署名更正
+attendance from 90 to 72|참석자 90명에서 72명으로 감소|asistencia de 90 a 72|出席人数从90降至72
+library and rent concerns|도서관과 임대료 우려|biblioteca y renta|图书馆与租金担忧
+fee survey|회비 설문|encuesta de cuotas|会费调查
+participation from 2% to 4%|참여율 2%에서 4%로 변화|participación del 2% al 4%|参与率从2%到4%
+archive move|기록실 이전|traslado del archivo|档案室搬迁
+51–49 vote|51 대 49 투표|votación 51 a 49|51比49的投票
+bus route changes|버스 노선 변경|cambio de ruta|公交改线
+optional classes and scores|자율 보충반과 성적|clases optativas y notas|自愿补习与成绩
+axis starting at 98|98에서 시작하는 축|eje que empieza en 98|从98开始的坐标轴
+chronology of film clips|영상 촬영 순서|cronología de las tomas|拍摄先后
+QR-only survey|QR 전용 설문|encuesta solo por QR|仅限二维码的调查
+24 duplicates in 240 records|240건 중 중복 24건|24 duplicados entre 240 registros|240条中的24条重复记录

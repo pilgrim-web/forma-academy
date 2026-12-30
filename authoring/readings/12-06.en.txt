@@ -1,0 +1,20 @@
+Without Saying a Single Number
+A Statistic That Must Stay Private
+A fictional evaluation agency has a rule that it must not disclose the exact number of qualifiers. All evaluators know that everyone has passed. When a journalist asks if there were any dropouts, the official replies, "There are qualifiers." We must address both the risk of revealing results and the danger of creating a misleading impression.
+First, distinguish between directly stating numbers and providing information that allows the audience to figure out the exact figure. Though both rules serve the same purpose, they permit different behaviors.
+
+Readers Put the Pieces Together
+If the school's brochure already reveals that there were ten test-takers, then the answer "no dropouts" accurately conveys the total number of qualifiers. But the argument that avoids using numbers overlooks the power of combining information. On the other hand, a reader who doesn't know the size of the test group can only learn the pass rate from the same answer.
+Also, there are cases where the journalist knows the list of test-takers, but a general reader does not. The agency must explain on what basis of background knowledge it decides to release or withhold the information. If we assume that a reader has all possible knowledge, then the argument collapses and essentially nothing can be said.
+
+Lying and Misleading
+The view that cases where someone asserts a statement believed to be false should be considered central examples of lying leaves room for the act of misleading someone with a true statement to fall outside the definition of lying. But just because a classification differs doesn't mean it's ethically permissible.
+Should the journalist have anticipated that a weak statement would be misinterpreted as a partial withdrawal, actively exploited that interpretation, or instead tried to correct the misunderstanding? That distinction must be made. Even between simple prediction and intent, debate remains possible.
+
+When Refusing to Answer Sends a Signal
+When an agency has a dropout, it always says so—and only when all are cleared does it refuse to answer. In that case, the refusal itself conveys information. A journalist who knows the agency’s usual response can infer the answer from silence. It's the difference between evaluating a single sentence and evaluating a repeated policy.
+Regardless of the outcome, providing the same explanation for questions in the same category reduces this signal. Instead, overly restricting access to publicly available information may make it difficult to verify the agency’s performance. We must compare the cost of transparency to the cost of silence.
+
+Two Principles at a Press Conference
+The proposal is to report only aggregate statistics for groups, not individual results. However, if two groups differ by just one person, we could calculate the difference and infer that person’s outcome. Simply relying on group size doesn’t resolve the issue.
+Advocate for either "I will not respond" or "At least one person passed," and then apply that policy to all results. What additional background information would change your decision? Finally, propose a review pathway that lets the organization avoid blame while still keeping information confidential.

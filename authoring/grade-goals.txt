@@ -1,0 +1,40 @@
+[philosophy]
+Give a reason for a choice in an everyday story.|생활 속 이야기를 듣고 내 선택의 이유를 말할 수 있어요.|Justifica una decisión cotidiana.|能说明日常选择的理由。
+Explain another person's reasons as well as your own.|나와 다른 사람의 입장에서 그 사람의 이유도 설명할 수 있어요.|Explica tus razones y las de otra persona.|能解释自己和他人的理由。
+Test a rule on a new example and revise it.|새 사례에 규칙을 적용하고 맞지 않는 부분을 고칠 수 있어요.|Pon a prueba una regla con otro caso y ajústala.|能用新例子检验并修改规则。
+Define a concept using examples and borderline cases.|사례와 경계 사례를 비교해 개념을 정의할 수 있어요.|Define un concepto con ejemplos y casos límite.|能比较典型和边界案例来定义概念。
+Identify assumptions that connect facts to conclusions.|사실에서 결론으로 넘어갈 때 필요한 숨은 가정을 찾을 수 있어요.|Identifica los supuestos que conectan hechos y conclusiones.|能找出连接事实和结论的隐含假设。
+Compare two strong arguments and locate their disagreement.|두 주장의 근거를 비교하고 판단이 갈리는 지점을 짚을 수 있어요.|Compara dos argumentos y localiza el desacuerdo.|能比较两种论证并指出分歧。
+Use counterexamples to test whether a conclusion follows.|반례로 전제에서 결론이 따라오는지 검토할 수 있어요.|Usa contraejemplos para evaluar una inferencia.|能用反例检验推论。
+Defend a priority when principles conflict.|원칙이 충돌할 때 무엇을 우선할지 정당화할 수 있어요.|Justifica qué principio debe prevalecer en un conflicto.|能论证原则冲突时的优先顺序。
+Answer objections and specify when your position would change.|반론에 답하고 입장을 바꿀 조건을 밝힐 수 있어요.|Responde a objeciones y señala cuándo cambiarías de postura.|能回应反驳并说明改变立场的条件。
+[communication]
+Give a listener enough information to act.|듣는 사람이 행동에 옮길 수 있게 필요한 정보를 전달할 수 있어요.|Da información suficiente para actuar.|能提供足以让听者行动的信息。
+Use a question to uncover misunderstandings.|확인 질문으로 오해를 찾고 표현을 고칠 수 있어요.|Detecta malentendidos con una pregunta y corrige el mensaje.|能用提问发现误解并改写信息。
+Turn a spoken message into a clear written notice.|말로 한 설명을 읽기 쉬운 안내문으로 바꿀 수 있어요.|Convierte una explicación oral en un aviso claro.|能把口头说明改成清晰的通知。
+Separate confirmed information from open questions.|확인된 정보와 더 물어볼 내용을 구분할 수 있어요.|Distingue datos confirmados y preguntas pendientes.|能区分已确认信息和待核实问题。
+Adapt a message to two audiences without changing the facts.|사실을 유지하며 두 청중에 맞게 표현을 바꿀 수 있어요.|Adapta el mensaje a dos públicos sin alterar los hechos.|能为两类受众改写而不改变事实。
+Respond to a skeptical reader without guessing motives.|상대의 의도를 단정하지 않고 의문에 답할 수 있어요.|Responde a dudas sin suponer motivos.|能回应质疑而不揣测动机。
+Separate a verifiable claim from its interpretation.|검증할 수 있는 주장과 해석을 구별해 보도할 수 있어요.|Distingue una afirmación verificable de su interpretación.|能区分可核实的主张与解读。
+Revise a proposal in response to a strong objection.|영향을 받는 사람의 반론을 반영해 제안서를 고칠 수 있어요.|Revisa una propuesta según las objeciones de quienes afecta.|能根据受影响者的反对意见修订提案。
+Test how a message is understood and correct public errors.|전달 결과를 확인하고 공개된 오류를 바로잡을 수 있어요.|Comprueba la comprensión y corrige errores públicos.|能检验传播效果并公开纠错。
+[music]
+Match a sound or a rest to each beat.|한 박마다 소리와 쉼을 구분해 기호로 나타낼 수 있어요.|Representa el sonido o silencio de cada pulso.|能用符号记录每拍的声音或休止。
+Locate the first difference between two short phrases.|짧은 두 가락에서 처음 달라지는 곳을 찾을 수 있어요.|Localiza la primera diferencia entre dos frases.|能找出两个乐句最先不同之处。
+Write a pattern that another person can perform.|친구가 그대로 연주할 수 있는 기호 악보를 만들 수 있어요.|Escribe un patrón que otra persona pueda tocar.|能写出他人可演奏的符号谱。
+Compare repeated and changing musical features.|반복되는 요소와 변하는 요소를 구분해 설명할 수 있어요.|Distingue los elementos que se repiten y los que cambian.|能区分重复和变化的音乐要素。
+Predict how moving a sound changes the phrase.|소리의 위치를 바꿨을 때 가락이 어떻게 달라질지 예상할 수 있어요.|Predice el efecto de mover un sonido.|能预测移动一个音的效果。
+Compose an answering phrase with a shared feature.|공통점을 하나 남겨 응답하는 가락을 만들 수 있어요.|Crea una respuesta musical con un rasgo común.|能保留一个共同特征创作答句。
+Support an interpretation with evidence from two beats.|두 박을 근거로 음악을 해석한 이유를 설명할 수 있어요.|Sustenta una interpretación con dos pulsos concretos.|能以两拍为依据说明音乐解读。
+Vary one element and test whether the motif remains recognizable.|요소 하나를 바꾸고 동기를 알아볼 수 있는지 검사할 수 있어요.|Varía un elemento y prueba si se reconoce el motivo.|能改变一个要素并检验动机是否可辨。
+Arrange a three-part form and justify performance choices.|세 부분으로 편곡하고 연주 방법을 선택한 이유를 설명할 수 있어요.|Arregla tres secciones y justifica cómo interpretarlas.|能编排三段式并解释演奏选择。
+[biology]
+Describe an observation separately from a possible cause.|관찰한 사실과 원인에 대한 생각을 구분해 말할 수 있어요.|Distingue una observación de una causa posible.|能区分观察事实和可能的原因。
+Compare repeated observations under fair conditions.|두 번의 관찰을 비교하고 같게 유지할 조건을 정할 수 있어요.|Compara observaciones e identifica qué mantener constante.|能比较重复观察并确定控制条件。
+Test a prediction with a new observation.|새 관찰 결과로 나의 예상을 점검할 수 있어요.|Comprueba una predicción con una nueva observación.|能用新观察检验预测。
+Explain the direction and size of differences between paired observations.|짝지은 관찰값의 차이가 나타내는 방향과 크기를 설명할 수 있어요.|Interpreta el signo y tamaño de diferencias entre pares.|能解释配对差值的方向和大小。
+Compare an average with individual results and explain variation.|평균과 개별 결과를 비교해 차이가 나는 이유를 탐구할 수 있어요.|Compara promedios y resultados individuales e investiga la variación.|能比较平均值和个别结果并探究差异。
+Distinguish a measured association from a causal explanation.|측정한 관계와 인과 설명을 구별하고 다른 원인을 제안할 수 있어요.|Distingue asociación y causa y propón otra explicación.|能区分相关和因果并提出另一种解释。
+Use variation and sampling limits to qualify a conclusion.|자료의 변동과 표본 선정의 한계를 고려해 결론의 범위를 정할 수 있어요.|Delimita conclusiones según la variación y el muestreo.|能根据变异和抽样局限限定结论。
+Check whether one observation drives a result.|관찰값 하나를 제외했을 때 결론이 유지되는지 판단할 수 있어요.|Evalúa si el resultado depende de una observación.|能判断结果是否依赖某个观测值。
+Design a comparison that distinguishes competing explanations.|두 설명을 구별할 수 있는 새 관찰을 설계할 수 있어요.|Diseña una comparación para distinguir dos explicaciones.|能设计区分两种解释的新观察。

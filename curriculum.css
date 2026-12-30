@@ -32,3 +32,47 @@ label.missing:has(input:invalid){outline:2px solid #af3c24;outline-offset:3px}
 @media print{#record h2{break-after:avoid}#record .lines{break-inside:avoid;padding-bottom:64px;border-bottom:1px solid #777}#record section+section{break-before:page}}
 
 #investigate{width:100%;margin-bottom:12px;font-size:15px;background:#e2f7ec;color:#144e3e;border-color:#a9d7c5;text-align:left}
+
+@media screen {
+  body.grade-page {max-width:none;padding:0 0 48px}
+  .grade-page header {background:white;margin:0 0 22px}
+  .grade-page header .shell {display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:74px;font-weight:650}
+  .grade-page header .brand {font-family:inherit}
+  .grade-page nav {margin-bottom:16px}
+  .grade-page nav button,.grade-page article button,.grade-page .hint button {border-radius:30px;font-weight:650}
+  .grade-page nav button {padding:9px 22px}
+  .grade-page .banner {
+    position:relative;isolation:isolate;overflow:hidden;display:grid;gap:18px;
+    background:var(--tint);color:var(--ink);border-radius:26px;padding:28px 40% 28px 32px;
+  }
+  .banner img {position:absolute;inset:0 0 0 auto;width:41%;height:100%;object-fit:cover;object-position:50% 33%;mask-image:linear-gradient(to right,transparent,#000 34%);z-index:-1}
+  .grade-page .banner select {background:white;border:0;color:var(--ink);border-radius:24px;font-weight:650}
+  .banner label {font-weight:650}
+  .grade-page .banner h1 {display:flex;gap:12px;align-items:center;line-height:1.25;letter-spacing:-.04em}
+  .grade-page .banner h1:before {width:50px;height:50px}
+  .banner p,.counter small {color:var(--muted)}
+  .counter {display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .counter b {font-size:20px;color:var(--accent)}
+  .counter progress {accent-color:var(--accent);height:12px;max-width:100%}
+  .grade-page .hint {display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0}
+  .hint button {font-size:14px;padding:8px 14px}
+  #worksheet {margin-left:auto}
+  .workspace {gap:26px}
+  #steps button {border-color:transparent;border-radius:12px;font-size:15px}
+  .grade-page article :is(details,blockquote) {background:var(--tint);border-radius:16px}
+  .grade-page article h2 {font-size:clamp(23px,2.3vw,30px);line-height:1.4;letter-spacing:-.035em}
+  .grade-page article textarea {background:#fbfcff;border-color:var(--line);border-radius:14px}
+  .grade-page article {padding:clamp(18px,3vw,36px)}
+  @media(max-width:760px){
+    .grade-page header .shell {min-height:60px;font-size:13px}
+    .grade-page nav {gap:6px}
+    .grade-page nav button {padding:9px 12px;flex:auto}
+    .grade-page .banner {padding:18px;gap:10px}
+    .banner img {display:none}
+    .grade-page .banner h1:before {width:40px;height:40px}
+    .counter {gap:8px}
+    #worksheet {margin-left:0}
+    .grade-page .hint {margin:14px 0}
+    .grade-page aside {padding:12px}
+  }
+}

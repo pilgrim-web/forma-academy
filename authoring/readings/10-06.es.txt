@@ -1,0 +1,20 @@
+Una verdad que deja una impresión falsa
+El día en que todos aprobaron
+El evaluador lleva el informe diciendo que los doce estudiantes pasaron. Le dice a la familia que espera en el pasillo: “Algunos estudiantes pasaron”. La familia inmediatamente pregunta quién no pasó. El evaluador se queja diciendo que nunca ha dicho que alguien se quedara atrás.
+Aquí acordamos que “algunos” significa “uno o más, y podría ser todos”. En una conversación cotidiana, “algunos” suele sugerir que no son todos. Aunque hicimos este acuerdo, aún hay malentendidos. ¿Por qué?
+
+¿En qué dirección va la inferencia?
+Si se sabe que al menos uno aprobó, y que todos aprobaron, entonces también se puede decir que al menos uno aprobó. Pero el recíproco no es válido. El caso contrario sería que solo uno aprobó entre doce. Entonces, ¿se puede concluir que no todos aprobaron si se sabe que al menos uno aprobó?
+La escena inicial misma es un contraejemplo. Aunque todos los doce aprobaron, la condición de que al menos uno aprobó se cumple. Pero no está descartado que la suposición del grupo familiar haya sido un error sin razón.
+
+Grice y la conversación
+El filósofo Paul Grice distinguió entre lo que se transmite directamente con las palabras y lo que se transmite indirectamente a través del contexto. Porque esperamos que nuestra interlocutora coopere con nuestro propósito, nosotros inferimos por qué eligió precisamente esa expresión. Ese contenido indirecto se llama implicación en la conversación.
+Imagina que un evaluador que conoce todos los resultados puede hablar libremente y que la familia quiere saber el resultado de todos. Si todos aprobaron, sería más útil decirlo así. La familia imaginaría que no podía usar una expresión más fuerte porque había elegido una más débil.
+
+Una frase más
+Si el evaluador dice que "al menos una persona aprobó y, de hecho, todos aprobaron", aunque la primera oración suene un poco forzada, no hay contradicción lógica. Por el contrario, decir que "al menos una persona aprobó y nadie aprobó" no puede ser cierto al mismo tiempo.
+Este detalle marca la diferencia entre suposiciones que se pueden eliminar y condiciones que directamente siguen del significado de la oración. Solo porque una impresión fuerte se formó en la familia no significa que sea una consecuencia lógica necesaria. Al revés, aunque una impresión sea eliminable, no se puede concluir que el hablante no tenga ninguna responsabilidad.
+
+De la verdad a la honestidad
+La afirmación «el evaluador dijo la verdad, por lo tanto el evaluador fue honesto» requiere siempre un supuesto de honestidad. Si asumimos que eligió una expresión débil con el propósito de hacer creer que hay un rechazado, entonces resulta más difícil sostener ese supuesto.
+Ahora imagina que el evaluador no vio toda la lista, sino que solo revisó la primera fila. El valor de verdad de la misma oración sigue siendo el mismo, ¿pero cambia la evaluación de honestidad? Vamos a anotar como supuestos lo que el hablante sabe, la impresión que espera generar y el criterio de honestidad que usó.

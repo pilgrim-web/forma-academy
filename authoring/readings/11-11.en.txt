@@ -1,0 +1,21 @@
+What a 60% Chance of Success Leaves Out
+The Two Figures Left Off the Slide
+The Wetland Project Committee announced a 60% chance of success. The screen shows the profit if successful and the loss if it fails—but those numbers are hidden. One committee member says, "We should try it since it's over half." Another counters, "It's only a 4 out of 10 failure rate, so we shouldn't go ahead."
+They both interpreted the same probability differently. Now we need to know how each outcome affects the village. We also need to know the outcome for the reference park.
+
+Working Out the Expected Value
+Suppose that if the wetland succeeds, the net profit is 100, and if it fails, the net loss is 20. The park guarantees a net profit of 40. These values are classroom-generated numbers, assumed to represent various influences scaled down to a common measure. The expected value of the wetland is 52—calculated as 0.6 times 100 minus 0.4 times 20.
+Just because the expected value is 52 doesn’t mean the actual town ends up with 52. The outcome of this problem is either 100 or minus 20. The expected value is a single number derived by assigning each possible outcome a weight equal to its probability.
+
+One Number Reverses the Ranking
+If we call the loss in the event of failure L, then the expected value of the wetland is the amount you get by subtracting 0.4L from 60. The point where the park's value equals 40 happens when L is 50. If the loss is less than 50, the wetland is ahead; if it's more than 50, the park takes the lead. The probability of success was never changed from the start.
+Even when the loss is 20, the principle of only comparing the worst-case outcome still rates the park's 40 as higher than the wetland's minus 20. The reason these two principles disagree lies not in calculation errors, but in how each principle handles risk.
+
+What If the Probability Is an Estimate?
+then rechecking the data shows that 60% comes from the observation that six out of six previous business ventures in similar past projects succeeded. You’d need evidence of comparability to apply the same probability to villages with different climates and topography. There’s also a limitation in sample size.
+If we fix the loss at 20, then when the success probability is exactly half, the expected value is precisely 40. If there's evidence that the estimate can drop down to near 50%, additional research could change the decision. We don’t need to investigate all uncertainties equally.
+
+Who Bears the Loss?
+Distinguish between a scenario where the entire village shares a loss of 20, and one where just a few households along the river are completely destroyed. Even if the total loss is the same, the risk borne by individual households may differ significantly—some may have far less capacity to recover. Average gains and individual loss tolerance are separate pieces of information.
+Suggest to the committee that they report both the expected value and the worst-case outcome, and propose a threshold at which minimum protective measures should be applied first. If insurance or emergency reserves are established to provide that protection, their costs must be factored back into the analysis.
+When a principle changes, what number should be checked first?

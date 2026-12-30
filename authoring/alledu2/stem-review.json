@@ -1,0 +1,90 @@
+{
+  "status": "teacher_review_required",
+  "release": false,
+  "inputs": {
+    "reading.js": "f29cc69242437b82489bb99fb10f4bf91531c19df5b201c60b5ad5db5771a172",
+    "reading.css": "e709395e4b0fef096ae2b04f1fda8cd326d9ea7e02099083f48a843e2ab4f220",
+    "reading.cjs": "c15e6f04aa8edd2fe4a1faab374121f640cc7e1e28763a2090f1f1d309bf8989",
+    "explore.js": "b858df97c337788d4dc5f9db3f9ba5ad4d3c32a1c3376cd50c7831d83c540591",
+    "study.js": "748f96066e1a3a0b811961a9f1fa0a05ccc166399b248b80018c8f79f6976e7e",
+    "render.js": "9aeb2c25e2e923972a94ab55eae80d4d44e0989372ccdefee17aea39bd1cfef6",
+    "courses.js": "79179c7480f5e81d3b420ba4a6beb7e4e3fa9054630d0bdc6ae9843c9f4adf0d",
+    "purify.js": "4393b00a2550753ce7ea2b54034f88d9a0759242af9d28c4315823ee52aaf4f9",
+    "math.js": "d333c0c448a37fe37337436bedbffba889a0ae4000502b62b64336fd995a5fab",
+    "math.html": "c14918ff0bd0525c34f0df35e7f27aa6b64d95587641373d9f1bf8ffd6a418a3",
+    "math-reading.js": "bc5acc903b88eeda7e4bd9a422c2d05994a631dbde4da1cf8c9fa8cdb1daa774",
+    "physics.js": "6c2024fcecf1c86719353d483bf75035ab7b4dcd346be13ef2c937d437671fc4",
+    "physics.html": "af0926675ecf4cd431937ddfd47907921628e2c32340f4b69d0b596af16497eb",
+    "physics-reading.js": "164223d31beb92fdafeb06a39fae8ec09c398aac4411fec86bead20755c2b71e",
+    "biology.js": "6e924652047d25ecd55b6e7f838441264bba275e419b4d6ebf973cbd16a148c9",
+    "biology.html": "651e5d34828aedf879fbd7fd7919761cf6faa1c300c86360e39dddf88228b0e9",
+    "biology-reading.js": "32d6c9438eb72f7e85fdd3ef8dd68d0791b72f1598988de22f9bdc3ddbdd8dd2",
+    "engine-feedback.json": "e3181757dddbb70272c69f183a07c9356dc419975cc890e6b9357e146d2f9468",
+    "questions.json": "461b778fb045ec260c188ffc01b80a2b64cd8bcda5272e31589fe3e86c546059",
+    "engine.py": "2c3af3591b659c728f7c56dcc51fbc7b5d23e4b778d09cd8f1a1b17ca6eaa198",
+    "stem_review.py": "71ce7859ef1112b7359feaa4e5d7ef6f2891b7fc7cdd7c663bba5dd424f77004",
+    "alledu.py": "14298419b0840b606366ca9155ab3d47a9ce6944807a6eee12fa576130cc86dd"
+  },
+  "issues": [],
+  "draft_sha256": "bbc0da0ee6701266cf19d203a0caad7607c334bbca49110dd9cb737d0d19be73",
+  "counts": {
+    "math": 156,
+    "physics": 38,
+    "biology": 108
+  },
+  "locales": 4,
+  "scope": "Student reading supplements. Structure and UI checks only. No standards or teaching approval.",
+  "jobs": [
+    {
+      "id": "fa2-65793ee9924e",
+      "subject": "수학",
+      "item": "69",
+      "acceptance": "식이 주어지지 않아도 두 값을 읽고 단위와 의미를 설명한다",
+      "stage": "independent_subject_review",
+      "missing": [],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-d428a552a7de",
+      "subject": "수학",
+      "item": "57",
+      "acceptance": "6학년 기초 생성에서는 음수 해가 없고 확장에는 필요한 선행 설명이 있다",
+      "stage": "independent_subject_review",
+      "missing": [],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-907547a58823",
+      "subject": "물리",
+      "item": "dynamics",
+      "acceptance": "힘과 질량을 각각 고정한 비교에서 가속도를 구하고 관측 근거로 설명한다",
+      "stage": "independent_subject_review",
+      "missing": [],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-a366cf021121",
+      "subject": "생물학",
+      "item": "49",
+      "acceptance": "학생이 비교 대상을 말하고 원인 단정에 필요한 추가 관찰을 제안한다",
+      "stage": "independent_subject_review",
+      "missing": [],
+      "planning_only": true,
+      "policy": "pass"
+    },
+    {
+      "id": "fa2-331168f6f9c4",
+      "subject": "생물학",
+      "item": "97",
+      "acceptance": "초등 관찰만으로 고교 목표가 통과되지 않는다",
+      "stage": "independent_subject_review",
+      "missing": [],
+      "planning_only": true,
+      "policy": "pass"
+    }
+  ],
+  "vnext": "technical_check_only"
+}

@@ -1,0 +1,10 @@
+{
+  "id":"fairness","version":"2.1","subject":"philosophy","audience":"Grade 5","minutes":25,
+  "locales":{
+    "ko":["똑같이 나누면 언제나 공평할까?","내가 선택한 기준을 설명하고 다른 기준으로도 생각해 봐요.","네 친구가 함께 그림을 그려요. 아라에게만 색연필이 여섯 자루 있어요. 새로 받은 여덟 자루를 어떻게 나눌까요?","새로 받는 수와 마지막에 가진 수를 비교해요. 어느 쪽을 같게 하고 싶나요? 그 이유를 써 보세요.","다른 방법을 고른 친구라면 어떤 이유를 들까요? 그 친구의 입장에서 가장 좋은 이유를 말해 보세요.","처음에 모두 빈손이었다면요? 내 생각이 바뀌었거나 그대로인 이유를 설명해 보세요."],
+    "en":["Is an equal share always fair?","Explain your rule for sharing and consider a different rule.","Four friends are drawing together. Only Ara has colored pencils. She has six. How should they share eight new pencils?","Compare what each friend gets with what each ends up with. Which would you try to make equal? Explain why.","What would a friend who chose another way say? Give the strongest reason you can for that choice.","What if everyone started with no pencils? Explain why you kept your rule or changed it."],
+    "es":["¿Repartir por igual siempre es justo?","Explica tu criterio para repartir y considera otro punto de vista.","Cuatro amigos van a dibujar. Solo Ara tiene lápices de colores. Tiene seis. ¿Cómo repartirías ocho lápices nuevos?","Compara cuántos recibe cada quien y cuántos tiene al final. ¿Qué cantidad intentarías igualar? Explica por qué.","Imagina que alguien prefiere otro reparto. ¿Cuál sería su mejor argumento?","¿Y si al principio nadie tuviera lápices? Explica por qué mantendrías o cambiarías tu criterio."],
+    "zh-Hans":["平均分就一定公平吗？","说说你分配的理由，再换个角度想一想。","四个朋友一起画画。只有阿拉有彩色铅笔，她有六支。现在又有八支新笔，该怎么分？","比一比每个人新分到的笔和最后拥有的笔。你想让哪个数量相同？为什么？","想一想，如果朋友提出另一种分法，你能替他说出一个有说服力的理由吗？","如果一开始大家都没有笔呢？说说你为什么会坚持原来的分法或改变主意。"]
+  },
+  "teacher":{"criteria":["배분과 이유를 연결한다.","다른 사람의 입장에서 근거를 설명한다.","조건이 바뀌었을 때 자신의 규칙을 다시 검토한다."],"retry":"새로 받은 수와 모두 가진 수 중 무엇을 같게 하려고 했는지 물어본다.","access":"실물 색연필을 옮기거나 숫자를 말하고 짝에게 기록을 부탁한다."}
+}

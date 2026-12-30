@@ -1,0 +1,21 @@
+Lo que no dice un 60 % de probabilidad de éxito
+Las dos cifras que faltan en la presentación
+El comité de recuperación dijo que la probabilidad de éxito del proyecto de humedal es del 60 por ciento. En la pantalla, los beneficios en caso de éxito y las pérdidas en caso de fracaso están ocultos. Un miembro del comité dice que como el porcentaje es más del 50 por ciento, vale la pena probarlo. Otro miembro dice que el fracaso ocurre una vez de cada cuatro intentos, así que no lo hagamos.
+Ambos interpretan la misma probabilidad de forma diferente. Ahora hay que ver qué diferencia hace cada resultado en el pueblo. También hay que saber qué pasa con el parque de referencia.
+
+Cómo calcular el valor esperado
+Supón que si el humedal sale bien, el beneficio neto es 100, y si falla, la pérdida neta es 20. El parque da un beneficio neto seguro de 40. Todos los valores son cifras de ejemplo, asumiendo que se han convertido en una escala común para comparar varios factores. El valor esperado del humedal es 52, que se calcula restando 0.4 por 20 de 0.6 por 100.
+No es cierto que, simplemente porque el valor esperado sea 52, el pueblo obtenga realmente 52. El resultado de este problema es o 100 o menos 20. El valor esperado es simplemente un número que le da peso a cada resultado según su probabilidad.
+
+Una cifra que invierte el orden
+Llamemos L a la pérdida si fracasa el proyecto del humedal. Su valor esperado es 60 − 0.4L. ¿Cuándo empata con los 40 del parque? Cuando L vale 50. Por debajo de 50 conviene el humedal y por encima conviene el parque. La probabilidad de éxito sigue siendo la misma.
+Ahora volvamos a una pérdida de 20. Si solo comparamos el peor resultado de cada proyecto, gana el parque. Sus 40 seguros superan los −20 que podría dejar el humedal. Los dos criterios dan respuestas distintas porque tratan el riesgo de maneras distintas. ¿Cuál defenderías ante quienes tendrían que asumir la pérdida?
+
+¿Y si la probabilidad es una estimación?
+al leer de nuevo los datos, vemos que el 60% proviene de la observación de que de seis lugares entre seis anteriores, seis lugares tuvieron éxito. Si queremos aplicar la misma probabilidad a pueblos con clima y topografía diferentes, necesitamos tener una base de comparabilidad. También hay un límite por el tamaño pequeño de la muestra.
+Si fijamos el costo en 20, entonces cuando la probabilidad de éxito es del 50%, el valor esperado es exactamente 40. Si hay una base para decir que el estimado puede bajar hasta alrededor del 50%, la información adicional obtenida mediante investigaciones adicionales podría cambiar la decisión. No es necesario investigar con igual rigor todas las incertidumbres.
+
+¿Quién asume la pérdida?
+Distingue entre el caso en que el pueblo entero reparte una pérdida de 20 y el caso en que unos pocos hogares, cerca del río, pierden todo. Aunque el total sea igual, el riesgo que soportan los hogares que no tienen recursos para recuperarse puede ser muy diferente. El beneficio promedio y la pérdida que cada individuo puede soportar son información distinta.
+Propón a la comisión que muestre tanto el valor esperado como el peor escenario, y diga a qué nivel aplicarán primero las condiciones mínimas de protección. Si se organizan seguros o fondos de reserva para garantizar esa protección, hay que incluir nuevamente el costo.
+¿Cuál es el número que primero debes revisar cuando cambia la regla?

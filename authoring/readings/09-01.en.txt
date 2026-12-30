@@ -1,0 +1,25 @@
+Whose Name Never Made It into the Drawing?
+The Tenth Name
+The school has ten laptops to lend. Should the first ten students in line get them? The student council proposes a compromise. Five laptops will go to the first five students, and the other five will go to names drawn at random. Students can pick up a ticket outside the library at 7:50 a.m.
+Just before the meeting ends, a student writes the arrival time of the last bus on the board. 8:10. The room goes quiet. Everyone has been arguing about the rules for drawing names. Nobody has asked who gets a chance to put a name in the box.
+At what point does chance enter the process? Drawing tickets at random may give everyone in the box an equal shot. What if the timetable has already decided whose names can go in?
+
+What Public Rules Promise
+There's an ongoing philosophical debate about equal opportunity that asks: when competing, what barriers are we willing to accept? Formal equality of opportunity provides a powerful argument against practices that block applicants simply because of their background or connections. If clear, publicly available standards and a process for challenging decisions are in place, you can at least track the examiners’ subjective biases.
+But even if students take the same test under anonymous conditions, their preparation opportunities might have been vastly different. If only students who stayed behind after class got access to the exam material, how much does the anonymity of the test really solve?
+A practical view of opportunity looks back at the conditions before selection. Jumping to the conclusion that results are unfair just because there’s a small difference is premature. You have to examine whether the differences stem from the applicants’ own choices—or from barriers that were hard to overcome.
+
+What a Losing Ticket Is Worth
+Let’s start with the most favorable case. Suppose you give five devices to ten students who all have similar needs. Each student gets one ticket, and after one draw, the ticket is removed. So each student has a 50% chance of winning. You can explain to students that a student who doesn’t win isn’t excluded because of the examiner’s preference—just because they didn’t win.
+But if you run five independent draws, one each from Monday through Friday, the chance that one student misses out for five consecutive days is just 1 in 32. On the other hand, if you give priority to the person who missed out yesterday, the probability for the next day changes. If you keep the probability the same for each day, there could still be a gap in actual usage over the week.
+Here, the time unit for fairness becomes the issue. How much should yesterday’s result matter to today’s applicant? A student who has to do the same task every day will likely have a different answer.
+
+Why Waiting Matters
+One of the strongest arguments from students who support first-come, first-served is that it's not just about rewarding effort. He says you need to be able to predict which device you'll get tomorrow so you can plan your team assignments. With a daily random draw, it's hard for six teammates to agree on a schedule. Predictability actually has value in helping students learn.
+Students who support the draw also have to admit this. Instead, they argue that if only a small group of people can always plan ahead, then the rest of the class should bear the cost of that stability. They agree that team work requires planning—but they disagree on who should get guaranteed planning rights.
+What if we draw devices the day before and then lend them out the next day? This alternative shows that predictability and access to participation don’t have to clash. The only catch is that students who missed class the day before must still have a way to sign up.
+
+Back to the Meeting a Month Later
+The student council places application slips in each classroom the day before, then randomly selects five winners. Winners are removed from the first-come, first-served list the next day. That creates a new problem: since the winning students don’t return their devices until the next day, the class will be unable to use computers during the first class session.
+Two committee members want to evaluate the results, but they’re asking for additional data. The first member requests the number of applicants per commuting route and the number of students who borrowed at least one device. The second member wants to know the time periods when devices were idle and the number of group assignments completed before the deadline. These two sets of data could produce very different outcomes for the same policy.
+If you were in charge of the meeting minutes, what piece of information would change the half-to-half ratio? And if device usage and access opportunities come into direct conflict, whose interests should take priority? For the first question, you should establish an observation plan. For the second, you should establish a principle that others can also review.

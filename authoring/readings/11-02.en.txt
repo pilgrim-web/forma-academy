@@ -1,0 +1,20 @@
+One Model Tested 100 Times or 100 Models Tested Once?
+What the Test Count Hides
+Both labs have the same budget. Lab A runs a single model through the conveyor 100 times. Lab B runs 100 separate models, each through the conveyor once. Both reports start with a 100% success rate. Once you ask what they actually found out, the details in the reports start to differ.
+If you want to know when a part wears out under repeated loading, Lab A's data is more useful. If you're trying to understand how much variation exists in assembly quality from unit to unit, Lab B's data provides more insight. The "100" being counted differs—Lab A counts usage per unit, while Lab B counts the number of units produced.
+
+The Kind of Test Popper Wanted
+Cal Popper raised doubts about the approach of gathering examples that are favorable to a theory. Any theory that can explain any observation seems incredibly flexible on the surface. But if it’s never exposed to the risk of being wrong, then the very meaning of passing a test becomes weak.
+Take the claim: "All models in this design can withstand a specified load." If you test a hundred models, one at a time, you’ll never catch a flaw that only shows up on the forty-first test. Abundant observation doesn’t always mean rigorous testing.
+
+Refuting and Diagnosing
+After the 40th pass, the model collapsed. The designer claims the actual weight of the cart exceeded specifications. This response might be a way to avoid admitting unfavorable evidence, but it could also reflect a legitimate concern worth investigating.
+If the scale has independent records and the cart's weight was within specifications, this explanation weakens significantly. On the other hand, if the scale showed a large discrepancy when retested with a standard weight, the design judgment must be suspended. The test challenges both the claim about the design and an auxiliary assumption about the measuring device.
+
+Two Principles for a Limited Budget
+The first principle gives priority to tests that can actually reveal the most severe failure hypotheses. The second principle investigates unexamined manufacturing variances as broadly as possible. Both principles are reasonable, but if manufacturing defects and long-term fatigue represent different risks, the budget should be allocated differently.
+A compromise of testing ten units, each ten times, looks balanced. However, if damage only appears starting at the eleventh test, then every test ends right after the previous one. The fact that the compromise is symmetric does not guarantee the design's validity.
+
+One Change That Could Reverse a Decision
+New information has come in. The model is used in only one exhibition and is not reused. The manufacturing process and total testing costs remain the same. How does the value of knowledge about cyclic loading change, and how does the relative value of knowledge about manufacturing variability shift?
+Now let's reverse the scenario and consider a model that's exhibited every day. If we're to maintain the same allocation in both cases, we'd need additional reasons to justify the level of risk involved. Suppose we publicly disclose one failure we might have missed in a single test, and then write a decision statement advocating for the same budget allocation despite that limitation.

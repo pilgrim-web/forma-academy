@@ -1,0 +1,20 @@
+Palabras de guion y conductas aprendidas
+Dos caminos para responder
+Al abrir el registro, vimos que la frase sobre el dolor del robot fue ingresada por persona. Por otro lado, el comportamiento de evitar objetos peligrosos fue el resultado de múltiples intentos y ajustes que el dispositivo hizo por sí mismo. Un investigador dijo que como el lenguaje es el texto original, todas las reacciones deben considerarse falsas. Otro investigador está seguro de que, al haber aprendido a huir, también debe sentir dolor.
+La primera conclusión depende del origen del lenguaje y de la naturaleza de otros comportamientos. La segunda pasa del principio de cambio de comportamiento a la existencia de experiencias. ¿Dónde creen que deben complementar la explicación?
+
+La habitación china de Searle
+En 1980, John Searle propuso un experimento mental en el que una persona que no conocía el chino, al ver solo símbolos y reglas dentro del cuarto, podía dar una respuesta adecuada en chino. La pregunta es: ¿puede que, aunque fuera solo por seguir reglas, la persona entienda el significado del chino?
+El objetivo de Searle era cuestionar la idea de que entender un lenguaje solo por ejecutar un programa formal sea suficiente. Entender el lenguaje y experimentar dolor no son lo mismo. Al trasladar esta historia a un robot, lo que debemos comparar es solo la estructura del razonamiento que va desde el comportamiento externo al estado interno.
+
+¿Podría comprender la habitación en su conjunto?
+El argumento del sistema dice que, aunque un individuo no pueda entender chino, el conjunto completo del entorno —con sus reglas, materiales, y mecanismos de memoria— podría entenderlo. Es completamente normal que un conjunto tenga capacidades que no posee ninguno de sus componentes individuales.
+Solo porque el módulo de generación de frases del robot no tenga capacidad de aprendizaje no significa que no pueda tener habilidades en el robot en conjunto. Pero decir que el robot entiende o siente dolor por ser un todo no prueba nada. Se debe descubrir qué relación es clave dentro del sistema.
+
+Cambiar solo la forma de aprender
+Ahora cargamos la evitación que ya estaba guardada en la tabla de movimiento. En la misma situación, el robot responde con la misma reacción que el anterior, por fuera parecido. Así podrás comparar las predicciones y ver las diferencias entre las dos explicaciones.
+Una regla dice que solo se puede juzgar un dolor si hay suficiente evidencia de experiencia. Otra regla dice que si se puede evitar daño grave y el costo es bajo, aunque no tengas mucha seguridad, sí tomas medidas de protección. Cuando cambia a la tabla de movimiento, no es necesario que cambie también el nivel de creencia ni las recomendaciones de acción.
+
+La evidencia para creer y para actuar
+Si comparamos los fundamentos que se necesitan para decir que una experiencia ha sido confirmada en un informe de investigación, con los fundamentos que justifican detener temporalmente pruebas innecesarias, se ve que ambos errores pueden tener consecuencias distintas. Un error científico equivocado puede llevar a investigaciones posteriores en el camino incorrecto, y hacer demasiadas pruebas puede aumentar el sufrimiento cuando ya se tiene experiencia. Los costos de ambos errores no son los mismos.
+Propón una sola observación para investigar una hipótesis y una sola acción inmediata que tomar. Explica cuál umbral cambia cuando los costos de protección aumentan, y cuál umbral cambia cuando se confirma la evidencia de un nuevo aprendizaje.

@@ -1,0 +1,20 @@
+Una deuda y dos libros de cuentas
+Las cuentas de quien prestó el dinero
+Antes de copiar, una persona prestó 100 a un amigo. Después de copiar, los dos recuerdan cómo recibieron el dinero. En el libro del amigo aparece el monto original de 100, solo una vez. Supongamos que no hay intereses, ni pérdidas, ni contrato especial. Este escenario no trata de predecir una sentencia legal, sino de desglosar obligaciones morales.
+El monto total que el acreedor puede recuperar, el porcentaje que cada sucesor debe pagar, y el ajuste que se hace cuando una persona paga primero: estos son los tres problemas. Si los unes en una sola pregunta, la conclusión de que el monto a recuperar debe ser el doble sale fácilmente.
+
+Respetar la promesa
+El primer principio es que se prioriza el acuerdo que el acreedor podía confiar y actuar sobre él. Copiar no es algo que eligió el acreedor, y no debe considerarse que el valor del acuerdo original se reduzca por las circunstancias de los sucesores. Este principio critica cualquier situación en la que alguien retrasa el pago porque no es el único original.
+Pero si el resultado acordado es la recuperación del capital, pedir nuevamente 100 bajo los mismos fundamentos después de que todo el capital haya regresado es difícil. Es justo que el mismo principio que protege fuertemente los acuerdos también limite el monto que se puede recuperar.
+
+Seguir el beneficio
+El segundo principio consiste en ver quién hereda los beneficios derivados del dinero prestado. Si el equipo comprado con ese dinero queda enteramente para N y S ni siquiera tiene derecho de uso, ¿cómo se puede exigir que pague la mitad? Esa exigencia parece injusta. Los recuerdos copiados y los bienes heredados pueden seguir caminos distintos.
+Este principio también tiene debilidades. Si se organiza un espectáculo con dinero prestado y termina fallando, y no queda nada en el activo, ¿debería el amigo asumir todos los daños porque no hay nadie que herede beneficios? Entonces se tendría que distinguir entre la relación entre acreedores y herederos y el pago entre herederos.
+
+Cambiar solo quién recibe el beneficio
+Al principio, se asume que cada uno puede usar la mitad del equipo y que ambos tienen el mismo poder de pago. Acuerdan que cada uno pagará 50. Ahora, mantienen igual el poder y la memoria, pero transfieren todo el derecho de uso del equipo a N. El monto que debe devolverse al acreedor no cambia, pero sí se puede reevaluar el peso interno de cada uno.
+Si S envía primero 100 por problemas de entrega, se separan claramente el pedido del acreedor y el pedido de ajuste de S. En el libro del acreedor, donde se borra una línea, puede aparecer una nueva línea entre los sucesores. El monto de esa nueva línea depende de qué criterio de carga justa se elija.
+
+Una solución en dos niveles a prueba
+Una propuesta es garantizar el cobro total acordado al exterior, pero dentro del sistema considerar los beneficios reales y la capacidad de pago. Esta opción protege a quienes creen en el acuerdo, al mismo tiempo que evita que las deudas crezcan sin límites por el problema de copias.
+Ahora imagina que N recibió todos los equipos, pero no tiene capacidad de pago, y que S sí tiene más recursos. ¿Quién debería esperar en este caso? Si no se puede equilibrar a la vez la garantía externa y la justicia interna, ¿quién debe esperar? Anota los costos que cambian según la prioridad en cada libro contable, y justifica esos costos según tus propios principios.

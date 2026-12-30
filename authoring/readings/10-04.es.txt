@@ -1,0 +1,20 @@
+Dos copias, ¿cuántas promesas?
+Una bifurcación en vísperas de la entrega
+Gaon se compromete a enviarle a una amiga una copia de su partitura a más tardar el viernes. Imagina que el jueves por la noche un proceso de duplicación da lugar a dos personas que conservan los recuerdos y las costumbres de trabajo de Gaon. Ambas recuerdan el último cambio que falta. Una va al estudio del norte y otra al del sur.
+El viernes por la mañana la amiga recibe dos llamadas. Las dos personas recuerdan haber hecho la promesa. ¿Puede la amiga exigir dos copias? ¿Podría cualquiera de las dos personas desentenderse del compromiso? Las respuestas podrían ser distintas.
+
+La lógica de la identidad
+Supongamos que antes de la copia, Gaon lo llamamos G, y después a los dos individuos los llamamos N y S. Si G es exactamente N y G es exactamente S, entonces por la simetría y la continuidad de la identidad, N y S también deberían ser iguales. Pero mientras N toca el piano, S está durmiendo en otra ciudad. Son personas distintas, según el supuesto.
+Este paradoja no demuestra que no pueda haber una conexión psicológica que se extienda a dos lugares. De hecho, muestra que si se asume que la conexión psicológica se aplica a ambos lados, es difícil establecer la identidad cuantitativa solo a partir de esa conexión.
+
+Parfit cambia la pregunta
+Derek Parfit exploró si lo que consideramos importante para la supervivencia debe ser estrictamente la misma identidad, a través de este caso de división. Si la memoria, la intención, la personalidad y los planes están conectados mediante relaciones causales adecuadas, podríamos tener muchos elementos clave para preocuparnos por el futuro propio.
+Si solo un lado sobrevive y se considera un éxito en la continuidad, que el otro también haya sobrevivido y aún así se considere un completo fracaso es algo que no encaja. Esa incomodidad nos obliga a evaluar por separado la identidad, como una relación uno-a-uno, y la continuidad psicológica, que puede extenderse en múltiples direcciones.
+
+El paso que falta para justificar la obligación
+‘Dos personas tenían el recuerdo de la promesa. Por lo tanto, cada uno debía enviar un partitura.’ Para completar esta inferencia, se necesita el supuesto de que todos los que tengan el recuerdo de la promesa obtengan por completo el deber independiente de cumplirla. También hay que explicar la diferencia entre la persona que escucha la escena de la promesa y la que no.
+Otro principio de conexión podría establecerse. Es el de que los sucesores que tengan la capacidad de conservar la confianza y la continuidad en la promesa, y que compartan la responsabilidad de que el resultado esperado se cumpla una sola vez. Con este principio, aunque se dé el deber de coordinar a los dos, el producto final que pide el amigo sigue siendo una sola partitura.
+
+¿Y si una copia se adelanta?
+N envió el partitaje completado a mediodía y su amigo confirmó que lo recibió bien. Si S envía otra versión por la tarde, habrá confusión sobre qué versión usar en la práctica del viernes. Esa situación de seguimiento adicional podría acabar perjudicando el propósito de la promesa.
+Supón que ambos sucesores mantienen la continuidad y que el amigo esperaba un solo libro. En ese caso, si se niega la conclusión de que ambos deben cumplir, podrías explicar incluso el caso en que ninguno haga nada. Ajusta el principio de responsabilidad compartida para que funcione así.

@@ -1,0 +1,26 @@
+Two Identical Bus Tickets
+Two Unused Tickets
+There were two tickets for an open lecture happening on Friday night. The library gave one ticket to each student and also handed out round-trip bus passes. But on Saturday morning, both tickets had been returned unused. The staff noted that interest in the lecture had been lower than expected.
+One student was excited by the news that a writer they loved was coming—yet ultimately chose to keep their promise to a friend. The other student had marked the route to the lecture hall on a map and even wrote down their first question. But they learned the last bus to the venue left 10 minutes before the lecture started.
+The two empty spots on the seating chart look identical. One represents a student who had to give up one good option for another. The other shows a student who never had a real choice to begin with. The attendance record doesn’t reflect that difference.
+
+Sen Changes the Question
+Amartya Sen, who studied economics and philosophy together, asked: What should we use as the standard when comparing people's lives? Using one of money, goods, or satisfaction is convenient. But depending on which number we pick, a person's struggles can completely disappear.
+In Sen’s developed concept of capability, "function" refers to the actual state or activity a person achieves. Examples include moving safely, eating adequately, and enjoying time with friends. "Capability" refers to the range of states and activities a person can actually achieve. Here, capability is broader than simply measuring individual skill through tests.
+Attending a lecture is an activity a person has accomplished. Someone who could have gone but chose a different plan still had the capability to attend. So to answer Sen’s question, we must include not just what actually happened, but also what could have happened.
+
+When a Bike Gets You Somewhere
+Suppose the city offers every household a single bike. The extent to which that bike can actually get someone somewhere depends on whether there's a place to store it, whether the person is physically able to ride it, and whether a safe route connects them to their destination.
+These conditions—what we call "switching factors"—can affect whether a bike becomes a practical tool. They include a person's physical condition and the state of the roads, as well as social rules, like traffic restrictions during certain times of day.
+If we record all three factors together as "lack of bike usability," the solution would naturally focus on teaching people how to ride better. But if riding is banned from a certain route, then one detour is far more useful than ten practice rides. What you identify as the cause determines who gets held accountable.
+
+Find the Missing Premise
+The library tells a student who has to take the last bus that anyone who arrives early can borrow equipment.
+Let’s break this sentence into two parts. The idea that anyone who arrives early can get equipment is just a description of the lending process. The claim that anyone has a chance to borrow is a statement about the outcome of that process.
+The first sentence could be true while the second sentence is false. To connect the two sentences, we’d need to assume that every applicant has a way to arrive before the lending process ends. If the designated bus can’t be changed, that assumption falls apart.
+We don’t conclude that the librarian intentionally excluded anyone. The result of a rule and the intent behind the rule are separate pieces of evidence that must be examined independently. Just because we found a missing assumption doesn’t mean we can just invent a new one to fill the gap.
+
+Measuring Freedom at Its Expense
+The supervisor heard the students' situations and extended the bus route. That alone changed the conditions under which students could attend the lecture. Starting next month, they’d give a warning point whenever a supported student missed attendance. Now the seats are full. Can we really attribute this rise in attendance solely to increased freedom?
+A student now has a way home. Another student has lost the option to meet friends. The goal of producing identical results might actually shrink the range of choices available. On the other hand, ignoring the situation where a bus stop is cut due to respect for freedom doesn’t expand choices—it just keeps them the same.
+Next to the library loan form, one question could be added: “Why didn’t you borrow it?” or “If you’d wanted to borrow it, what would have made it possible?” Which would you choose? Picture a student who answers the same way to both questions, and another who gives different answers.

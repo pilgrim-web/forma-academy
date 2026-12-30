@@ -17,7 +17,7 @@
   <script src="subjects/communication/communication.js" defer></script>
   <script src="explore.js" defer></script>
 </head>
-<body class="study-page explore-page">
+<body data-subject="communication" class="study-page explore-page">
   <a class="skip-link" id="skip-content" href="#lesson-content">학습 내용으로 건너뛰기</a>
   <header class="site-header">
     <div class="shell header-inner">
@@ -34,6 +34,7 @@
   </header>
   <div class="course-bar">
     <div class="shell course-bar-inner">
+      <strong class="room-title"></strong>
       <nav class="level-nav" id="bands"></nav>
       <div class="row"><label for="profile" id="profile-label"></label><select id="profile"><option>A</option><option>B</option><option>C</option></select><button class="print-button" id="print"></button></div>
     </div>
@@ -42,6 +43,7 @@
     <aside class="study-sidebar">
       <h2 id="outline"></h2>
       <select id="year"></select>
+      <a data-online-only class="button primary" id="pilot" hidden target="_blank" rel="noopener"></a>
       <nav id="lessons" aria-labelledby="outline"></nav>
     </aside>
     <article class="study-article inquiry" tabindex="-1" id="lesson-content">

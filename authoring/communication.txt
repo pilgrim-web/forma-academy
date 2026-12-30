@@ -1,0 +1,49 @@
+# Topic and revision standard; elementary, middle, high source situations
+Audience · Include what the listener cannot infer.|청중 · 듣는 사람이 모를 정보를 넣어요.|Público · Incluye lo que el oyente no puede deducir.|受众 · 补充听者无法推断的信息。
+Practice moved to the gym at 3. A visiting family has no map.|세 시 연습 장소가 체육관으로 바뀌었어요. 방문 가족에게 지도가 없어요.|La práctica de las tres pasó al gimnasio. La familia visitante no tiene mapa.|三点的训练改在体育馆。来访家庭没有地图。
+The robotics fair requires registration by Friday. Explain it to first-time entrants and judges.|로봇 전시회 신청은 금요일까지다. 처음 참가하는 학생과 심사위원에게 안내하라.|La feria de robótica cierra inscripciones el viernes. Informa a participantes nuevos y jueces.|机器人展周五截止报名。向新选手和评委说明。
+Attendance fell from 90 to 72 after a schedule change. Brief students and the board without implying a cause.|일정 변경 후 참석자가 90명에서 72명으로 줄었다. 원인을 단정하지 않고 학생과 이사회에 보고하라.|La asistencia bajó de 90 a 72 tras cambiar el horario. Informa al alumnado y al consejo sin suponer causalidad.|改期后人数从90降至72。向学生和理事会汇报，别断定因果。
+Listening · Check your interpretation with the speaker.|경청 · 내가 이해한 뜻이 맞는지 상대에게 물어요.|Escucha · Confirma tu interpretación con quien habla.|倾听 · 向说话人核对你的理解。
+“I like drawing but don’t want to show my sketch yet.”|“그림 그리는 건 좋은데 아직 보여 주긴 싫어.”|«Me gusta dibujar, pero aún no quiero mostrar mi boceto».|“我喜欢画画，但还不想给别人看。”
+“I can edit the video, but the last bus leaves at five.”|“영상 편집은 할 수 있지만 막차가 다섯 시야.”|«Puedo editar el video, pero el último autobús sale a las cinco».|“我能剪视频，但末班车五点开。”
+A resident supports a new library but worries about rents. Preserve both points in the minutes.|주민은 도서관 신설에 찬성하지만 임대료를 걱정한다. 회의록에 두 입장을 모두 담아라.|Una vecina apoya la biblioteca y teme que suban las rentas. Conserva ambas ideas en el acta.|居民支持新图书馆，又担心租金。会议记录须保留两点。
+Questions · Ask one thing without assuming the answer.|질문 · 답을 미리 정하지 않고 하나씩 물어요.|Preguntas · Pregunta una cosa sin dar la respuesta por hecha.|提问 · 一次一问，不预设答案。
+“Why did you ruin our tower?” You only saw it fall.|“왜 우리 탑을 망쳤어?” 사실 탑이 쓰러지는 것만 봤어요.|«¿Por qué derribaste la torre?» Solo viste que cayó.|“你为什么弄倒我们的塔？”你只看见它倒下。
+“Do you like our great meals and shorter lunch breaks?” Split this survey question.|“훌륭한 급식과 짧아진 점심시간이 좋나요?” 설문을 나눠 보자.|«¿Te gusta nuestra excelente comida y el recreo más corto?» Divide la pregunta.|“你喜欢美味的午餐和缩短的午休吗？”请拆分问题。
+A poll asks only club members whether every student wants a fee increase.|동아리 회원에게만 전교생이 회비 인상에 찬성하는지 물었다.|La encuesta pregunta solo a socios si todo el alumnado acepta una cuota mayor.|只问社团成员全校是否愿意涨费。
+Precision · Replace vague words with observable details.|정확성 · 모호한 말을 확인할 수 있는 정보로 바꿔요.|Precisión · Sustituye palabras vagas por detalles observables.|准确 · 用可观察的细节替换含糊的词。
+“Meet me there later.” You mean the blue gate at four.|“이따 거기서 만나.” 네 시에 파란 문 앞을 말해요.|«Nos vemos allá más tarde». Quieres decir la puerta azul a las cuatro.|“晚点老地方见。”你指四点在蓝门见。
+“Nearly everyone came.” The tally is 16 of 25 invited.|“거의 다 왔다.” 초대받은 25명 중 16명이 왔다.|«Vino casi todo el grupo». Llegaron 16 de 25 invitados.|“几乎都来了。”受邀25人，来了16人。
+“Participation doubled.” The rate rose from 2% to 4% in one year.|“참여율이 두 배가 됐다.” 1년 동안 2%에서 4%가 됐다.|«Se duplicó la participación». Pasó del 2 % al 4 % en un año.|“参与率翻倍。”一年内从2%升至4%。
+Sequence · Put prerequisites before actions.|순서 · 먼저 필요한 조건부터 알려요.|Secuencia · Indica primero lo necesario.|顺序 · 先说前提再说步骤。
+A classmate must fold a sheet in half, draw a heart on the fold and open it.|친구가 종이를 반으로 접고 접힌 선에 하트를 그린 뒤 펼쳐야 해요.|Un compañero debe doblar una hoja, dibujar un corazón en el doblez y abrirla.|同学要对折纸，在折痕上画心再展开。
+An offline lesson must be saved online before the bus leaves.|버스가 떠나기 전에 인터넷으로 수업을 미리 저장해야 한다.|Hay que guardar la clase con conexión antes de salir el autobús.|上车前须联网保存离线课程。
+A school archive moves on Friday. Requests submitted by Wednesday use the old system.|학교 기록실이 금요일에 이전한다. 수요일까지 접수한 요청은 기존 시스템에서 처리한다.|El archivo se muda el viernes. Las solicitudes recibidas hasta el miércoles usan el sistema anterior.|档案室周五搬迁。周三及以前的申请走旧系统。
+Perspective · Separate what you saw from what you inferred.|관점 · 본 일과 짐작한 일을 구분해요.|Perspectiva · Separa lo observado de lo inferido.|视角 · 区分观察和推断。
+A friend walked past without waving. You think they are angry.|친구가 손을 흔들지 않고 지나갔어요. 화가 났다고 생각했어요.|Un amigo pasó sin saludar. Crees que está enojado.|朋友没招手就走了。你觉得他生气了。
+A classmate missed the meeting but sent notes. Someone calls them lazy.|회의에 빠진 친구가 메모를 보내왔다. 누군가 게으르다고 한다.|Alguien faltó a la reunión pero envió notas. Lo llaman flojo.|同学没参会却发来了笔记。有人说他懒。
+Two papers call the same vote a victory and a setback. The count was 51 to 49.|같은 투표를 두 신문이 각각 승리와 후퇴라고 썼다. 결과는 51대 49였다.|Dos diarios llaman al mismo voto victoria y retroceso. El resultado fue 51 a 49.|同一场表决被报道成胜利和倒退。票数为51比49。
+Conflict · Describe an effect and request a specific change.|갈등 · 어떤 영향이 있었는지 말하고 구체적으로 부탁해요.|Conflicto · Describe el efecto y pide un cambio concreto.|冲突 · 说明影响，提出具体请求。
+Two readers need the same book today.|오늘 두 사람이 같은 책을 읽어야 해요.|Dos personas necesitan el mismo libro hoy.|今天两个人都需要同一本书。
+The band rehearses next to students recording a quiet interview.|밴드가 조용한 인터뷰를 녹음하는 학생들 옆에서 연습한다.|La banda ensaya junto a quienes graban una entrevista.|乐队在录制访谈的同学旁排练。
+A bus route saves ten minutes for 80 riders but adds twenty for 15.|버스 노선 변경으로 80명은 10분을 아끼지만 15명은 20분이 더 걸린다.|Una ruta ahorra diez minutos a 80 personas y añade veinte a 15.|改线让80人节省10分钟，却让15人多花20分钟。
+Evidence · Connect a claim to evidence and state the limit.|근거 · 주장과 증거를 연결하고 한계를 밝혀요.|Evidencia · Conecta la afirmación con datos y reconoce sus límites.|证据 · 把观点与证据联系起来，说明局限。
+Four of six classmates liked the story. Can you speak for the school?|친구 여섯 명 중 네 명이 이야기를 좋아했어요. 학교 전체를 대표할까요?|A cuatro de seis compañeros les gustó el cuento. ¿Hablan por toda la escuela?|六人中四人喜欢故事。能代表全校吗？
+A recycling poster went up in May. Collected cans rose from 40 to 60 in June.|5월에 재활용 포스터를 붙였다. 6월에 수거한 캔이 40개에서 60개로 늘었다.|En mayo pusieron un cartel. En junio las latas recogidas subieron de 40 a 60.|五月张贴回收海报，六月回收罐从40增至60个。
+An optional tutoring group outperformed nonparticipants. No starting scores were recorded.|자율 보충반의 성적이 더 높았지만 시작 점수는 없다.|El grupo de tutoría voluntaria obtuvo mejores resultados. No hay notas iniciales.|自愿辅导组成绩更高，缺少初始分数。
+Feedback · Name a strength and one practical next step.|피드백 · 장점과 다음 행동 하나를 짚어요.|Comentarios · Señala un acierto y un próximo paso concreto.|反馈 · 指出优点和可行的下一步。
+A map has clear colors but no labels.|지도의 색은 선명하지만 장소 이름이 없어요.|Un mapa tiene colores claros, pero no nombres.|地图颜色分明，却没有地名。
+A speech opens with a vivid story but never names its request.|연설은 생생한 이야기로 시작하지만 무엇을 요청하는지 말하지 않는다.|Un discurso comienza con una historia vívida pero no hace una petición clara.|演讲开头生动，却没说希望大家做什么。
+A report cites sources well but its axis starts at 98, exaggerating a change from 99 to 100.|보고서의 출처는 명확하지만 축이 98에서 시작해 99에서 100으로의 변화를 과장한다.|El informe cita bien, pero un eje que empieza en 98 exagera el cambio de 99 a 100.|报告引用清晰，但坐标轴从98开始，夸大了99到100的变化。
+Story · Link an event, a choice and a consequence.|이야기 · 사건과 선택, 결과를 이어 보세요.|Relato · Une un suceso, una decisión y una consecuencia.|叙事 · 连接事件、选择和结果。
+A kite lands in a tree. A child asks for help and gets it back.|연이 나무에 걸려요. 아이가 도움을 청해 연을 되찾아요.|Una cometa queda en un árbol. Una niña pide ayuda y la recupera.|风筝挂在树上。孩子求助后取回风筝。
+A goalkeeper admits touching the ball. A call changes and the crowd goes quiet.|골키퍼가 공에 닿았다고 말한다. 판정이 바뀌고 관중이 조용해진다.|El portero admite que tocó el balón. Cambia el fallo y el público calla.|守门员承认碰球。判罚改变，观众安静下来。
+A film cuts from a protest to a broken window filmed a day earlier.|영화는 시위 장면 다음에 전날 찍은 깨진 창문을 보여 준다.|Una película muestra una protesta y luego una ventana rota filmada el día anterior.|影片在抗议画面后接上前一天拍的碎窗。
+Access · Convey meaning through more than one channel.|접근성 · 여러 방식으로 뜻을 전달해요.|Accesibilidad · Comunica por más de un medio.|无障碍 · 用多种方式传达信息。
+Only a red dot tells players to stop.|빨간 점만 정지 신호로 써요.|Solo un punto rojo indica que hay que parar.|只有红点表示停下。
+A morning announcement gives room changes only over a loudspeaker.|아침에 바뀐 교실을 방송으로만 알려 준다.|El cambio de aula se anuncia solo por altavoz.|换教室只通过广播通知。
+A town survey uses a QR code and assumes every family has internet.|마을 설문은 QR 코드만 쓰고 모든 가정에 인터넷이 있다고 가정한다.|Una encuesta usa solo un código QR y supone que todas las familias tienen conexión.|社区问卷仅用二维码，假定每家都能上网。
+Correction · Say what changed and what remains uncertain.|정정 · 바뀐 사실과 아직 모르는 점을 밝혀요.|Corrección · Explica qué cambió y qué sigue en duda.|更正 · 说明更改和未确定之处。
+The invitation says Tuesday. The event is Wednesday at the same time.|초대장에는 화요일이라고 적혔지만 행사는 수요일 같은 시각이에요.|La invitación dice martes. El evento es el miércoles a la misma hora.|请柬写周二，实际是周三，时间不变。
+A team photo credits the wrong photographer. The correct name needs confirmation.|단체 사진의 촬영자 이름이 잘못됐다. 정확한 이름은 확인 중이다.|La foto del equipo tiene un crédito incorrecto. Falta confirmar el nombre.|合照署名有误，正确姓名待核实。
+A public chart counted 24 duplicate entries among 240. The conclusion may change.|공개 도표의 240건 중 24건이 중복됐다. 결론도 달라질 수 있다.|Una gráfica pública incluye 24 duplicados entre 240 registros. La conclusión podría cambiar.|公开图表的240条记录有24条重复，结论可能改变。

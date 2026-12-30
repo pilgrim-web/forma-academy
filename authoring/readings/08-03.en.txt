@@ -1,0 +1,20 @@
+The Day You Can’t Delete
+Two Calendars
+When you sign up, the photos you take are deletable one year later. Jimin marks the first day he can sign up on the calendar. The administrator marks the day the original files are deleted from the server. The two calendars show the same date.
+In between, the photos were used in event brochures and sent to a few friends who passed them along to their families. The two people know when the originals disappeared, but no one knows when the last backup vanished. When is it true that the deletion is complete?
+
+How Information Travels
+Helen Nissenbaum argues that to understand privacy, we must examine the context in which information is shared—specifically, with whom, for what purpose, and under what principles. This is called contextual integrity. It may sound unfamiliar, but it's a distinction we're already making in the classroom.
+Telling a teacher why a friend missed class is different from posting the same information on a hallway bulletin board. Both convey the truth and involve the same person speaking. What differs is the recipient and the purpose for sharing the information.
+
+Four Stops on a Photo’s Journey
+From photographer to club officer, from officer to school website, then from website to graduate’s personal album—information moved step by step. Now let’s note who at each stop can erase it. The school officer doesn’t have the keys to all the stops.
+Just the fact of having shown it once is hard to delete, like a file that’s already saved. That doesn’t mean deleting it has no consequence either. We can reduce the number of people who see it for the first time by improving searchability. We have to distinguish between past exposure and future exposure.
+
+The Assumption Behind the Promise
+"The fact that we can delete it later means there's nothing to lose by allowing it now." For this to hold true, either every result generated during public exposure must be reversible, or the results must not matter to the people involved. Neither condition is proven just by the existence of a delete button.
+On the other hand, "if someone can copy it, then a delete request is pointless" also contains an unstated assumption. Does every potential audience have to already have a copy? If we allow the possibility that only some people saw it, then there's still a reason to limit future exposure.
+
+Change the Timing
+Another club sends photos a day before the public posting and allows students to reject the posting. After posting, the club can request deletion one year later, just like the first club. The difference between the two clubs is what the involved parties can do before any spectators show up.
+Rewrite the original agreement as a sentence anyone can verify. Figure out what's stored, when, and what remains after. Even after reading that sentence, the decision to join remains up to the individual.

@@ -1,0 +1,20 @@
+One Debt, Two Ledgers
+The Lender’s Ledger
+One person borrowed 100 from a friend before replication. After replication, both remember the moment the money was lent. In the friend's ledger, the principal amount of 100 appears once. Suppose there's no interest, no loss, and no separate agreement. This is a setup meant to break down moral obligations, not to predict legal rulings.
+The three issues are: the total amount the creditor can recover, the share each subsequent debtor is responsible for, and the settlement after one person pays first. When these three are bundled into a single question, the conclusion that the recovery amount doubles naturally follows.
+
+Honor the Promise
+The first principle is that promises must be honored—promises that creditors could reasonably rely on. Copying a promise isn't the creditor's choice, and the value of the original promise shouldn't diminish just because subsequent holders have different circumstances. This principle criticizes anyone who delays repayment simply because they're not the original party.
+However, if the promised outcome is principal repayment, it's hard to demand 100 again once the principal has been fully returned. It's precisely because promises are protected that there's a limit to how much can be recovered.
+
+Follow the Benefit
+Second principle: it examines who inherits the profit generated from borrowed funds. If the equipment purchased with those funds is fully owned by N and S has no right to use it at all, then demanding that each pay half seems unfair. Duplicate memories and inherited assets can follow different paths.
+This principle has its weaknesses. If a performance planned with borrowed money fails and no assets remain, should a friend be expected to absorb all the losses simply because no one inherited the profit? That would create a need to distinguish between the relationship between creditors and successors, and among successors themselves.
+
+Change Only Who Benefits
+At first, assume each person can use half the equipment and that both have equal repayment capacity. They agree to split the cost evenly—50 each. Now, keep their abilities and memories the same, but transfer full usage rights of the equipment to N. The amount owed to creditors stays the same, but internal responsibilities can be renegotiated.
+Even if S sends 100 first due to a deadline, the creditor’s demand and S’s own settlement request remain separate. A new line could appear in the creditor’s ledger where a previous line was erased. The amount of that new line depends on what standard of fair responsibility you use.
+
+A Two-Part Solution Under Pressure
+One proposal is to guarantee repayment of the agreed total amount to outsiders, while internally adjusting based on actual profits and the ability to bear costs. This approach protects those who trusted the promise while preventing claims from spiraling infinitely due to duplication.
+Now suppose N has received all the equipment but lacks the ability to repay, while S is financially secure. When external guarantees and internal fairness can't coexist, who should wait? After determining the cost of each priority, record it in the respective ledger and justify the cost according to your own principles.

@@ -1,0 +1,21 @@
+¿Por qué cruzar el puente por vez 101?
+Cien pruebas sin fallas
+El laboratorio imaginario envió cien veces una carreta con el mismo peso sobre un modelo de pierna pequeña. Mantuvieron la temperatura y la humedad constantes y el modelo no sufrió deformaciones. El investigador escribió en el informe que todas las pruebas salieron bien. El patrocinador añadió al final: “Por lo tanto, la próxima prueba también saldrá bien”.
+Entre esas dos frases hay un límite que no se ve a simple vista. Para negar la primera oración, basta con revisar de nuevo el registro de la prueba. La segunda oración habla de un evento que aún no ha ocurrido. En ningún lugar del registro completo aparece el registro de la cienava prueba.
+
+Por qué Hume se fijó en el billar
+En el siglo XVIII, el filósofo escocés David Hume pensó en la escena de una bola que se mueve y choca contra otra que está en reposo. Si alguien nunca había visto antes este tipo de movimiento, ¿cómo podría saber, solo por ver la forma, qué pasará después del impacto?
+A nosotros nos parece obvio qué pasará a continuación porque tenemos experiencias anteriores. Hume explicó que, al ver repetidamente eventos que ocurren juntos, acabamos desarrollando la costumbre de esperar que un evento siga a otro. El hecho de que esta expectativa surja de forma natural no implica que sea necesariamente correcta.
+
+El puente que faltaba
+¿qué tal si completamos el supuesto de que "hasta ahora ha sido así, por lo tanto también será así"? Supongamos que las condiciones y el modo de funcionamiento siguen siendo los mismos, entonces el resultado seguirá siendo el mismo. Ahora bien, lo importante es que haya una base real que demuestre que esas condiciones realmente se mantienen.
+Si el investigador responde que durante cien ocasiones anteriores las condiciones sí se mantuvieron, entonces vuelve a aparecer el mismo problema. Porque al pasar de lo que pasó en el pasado a lo que ocurrirá en el futuro, volvemos a usar el mismo razonamiento. Es un círculo vicioso: usamos el argumento de legitimación como base para justificarlo.
+
+Un mundo donde la conclusión es falsa
+Imagina que en el modelo hay una pequeña grieta que no se nota, pero que crece un poco cada vez. A la octava prueba soporta la carga, pero en la siguiente se rompe. Esta historia no contradice ninguna de las observaciones anteriores. Por lo tanto, el argumento de que el siguiente éxito es inevitable solo cae por tierra.
+No se ha encontrado evidencia de que realmente exista esa pequeña grieta. Un contraejemplo lógico muestra que no toda conclusión debe salir necesariamente de sus premisas. Para afirmar que mañana podría ocurrir un accidente, se necesitan otras bases, como medir el desgaste del material.
+
+¿Qué grado de certeza admite el informe?
+El laboratorio ahora quiere predecir resultados obtenidos en otros climas. Aunque el primer informe dio información sobre cargas repetidas, nunca lograron observar directamente cómo reaccionan los sistemas cuando cambia la temperatura. Aunque hayan acumulado datos en una sola temperatura, no los han podido ver en acción.
+Por eso, el tipo de evidencia debe cambiar también para responder a esta nueva pregunta.
+Veamos las conclusiones del informe divididas en tres oraciones. El rango en que se observó directamente, las predicciones respaldadas por los datos, y la observación que podría desmentir esa predicción. Aunque no logren resolver el problema de Hume, sí pueden decir al lector hasta dónde llegaron y desde dónde comenzaron a adivinar.

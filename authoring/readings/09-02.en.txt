@@ -1,0 +1,20 @@
+A Rainy Day at the Finish Line
+A Challenge to the Results
+The sensor that passed the correction test yesterday recorded the white player first today. Two officials standing beside the finish line say the black player won. It was raining, and water droplets were visible on the camera lens. These three facts are currently confirmed.
+The white team argues the machine is more precise than the human eye. The black team points to the water droplets. But the droplets were observed through the camera. How can that fact be used as evidence of sensor failure? We need to verify the type and operating mechanism of the device.
+
+Rules Shape What We Observe
+Suppose the decision rule is "the moment the body's torso crosses a vertical plane." The sensor measures the instant the player's wrist-mounted device passes a certain point. Even if both the machine and the human official accurately record the event, the result could still differ if one player stretches his arm past the finish line.
+Measurement precision and measurement suitability are two different things. A machine that can record down to one-thousandth of a second can't just be used for any event's timing—what it detects must match what the rule demands. The first step is to compare what the machine senses against what the rule requires.
+
+Competing Explanations Predict Different Outcomes
+One explanation is that moisture affected the detection. Another is that the referee appeared to be closer to the player who was nearer to the sideline. If either explanation were true, what kind of scene would we see again?
+To test the first explanation, keep the object moving steadily and just switch between wet and dry conditions. To test the second explanation, simply switch the referee’s position and observe the same scene. But if you change both the conditions and the referee’s position, the results may change—making it hard to justify what happened.
+
+What Yesterday’s Calibration Tells Us
+A correction is the process of comparing a reference value to the instrument's reading. Yesterday's record tells us how close the reference was to the actual conditions at the time. For that record to remain useful today, we have to know what changes occurred between yesterday and today.
+If yesterday's test took place under conditions similar to today's, the argument that rain occurred is weakened. On the other hand, if the instrument has previously performed well even in rain, today's internal anomalies might be more significant than the rain. We must examine both the number of past records and how well they match today's conditions.
+
+Time to Decide, Even If We’re Unsure
+While preparing for a retest, the time had come for the next match between the two teams. On one hand, the need to continue the investigation; on the other, the need to decide who will advance. Even a late, correct ruling might not be enough to salvage a student's opportunity.
+A joint advancement, a replay, or official records first—each option carries different costs. After presenting the strongest arguments for the sensors and eyewitnesses, let’s write out what would trigger the end of that argument. When the truth remains unknown, let’s also establish the rules that will apply in advance of the match.

@@ -1,0 +1,50 @@
+{
+  "id": "physics-dynamics",
+  "version": "2.0.0-alpha1",
+  "subject": "physics",
+  "audience": "Grades 9–12 · HS-PS2-1",
+  "minutes": 20,
+  "locales": {
+    "ko": [
+      "같은 힘으로 밀면 왜 가벼운 수레가 더 빨리 속도를 낼까?",
+      "두 수레의 속도 기록에서 가속도를 구하고, 질량과 알짜힘이 가속도에 미치는 영향을 근거를 들어 설명합니다.",
+      "수평 선로에서 수레가 정지 상태로 출발합니다. 오른쪽을 양의 방향으로 잡고, 각 수레에 작용하는 알짜힘은 2초 동안 일정하다고 가정합니다.",
+      "A와 B에서 같은 길이의 보라색 화살표를 찾으세요. 힘은 같습니다. 더 무거운 B의 속도가 2초 동안 얼마나 변했나요?",
+      "A와 C의 질량은 같습니다. 힘을 두 배로 바꾸면 가속도는 어떻게 달라지나요? 두 행의 수치로 답하세요.",
+      "새 수레가 정지 상태에서 3초 뒤 6 m/s에 도달했습니다. 질량은 4 kg입니다. 일정한 알짜힘은 얼마입니까? 그 힘으로 질량이 두 배인 수레를 밀면 3초 뒤 속도는 얼마일까요?"
+    ],
+    "en": [
+      "Why does a lighter cart speed up faster under the same force?",
+      "Calculate acceleration from velocity records and use evidence to explain the effects of mass and net force.",
+      "Each cart starts at rest on a level track. Right is positive. The net force on each cart stays constant for two seconds.",
+      "Compare the purple arrows for A and B. Their equal lengths mean equal forces. How much does the heavier cart B change its velocity in two seconds?",
+      "A and C have equal mass. What happens to acceleration when force doubles? Cite both rows.",
+      "A new 4 kg cart starts at rest and reaches 6 m/s in 3 s. Find the constant net force. With the same force and twice the mass, what velocity would it reach in 3 s?"
+    ],
+    "es": [
+      "¿Por qué acelera más el carrito ligero con la misma fuerza?",
+      "Calcula la aceleración a partir de velocidades y explica con datos cómo influyen la masa y la fuerza neta.",
+      "Cada carrito parte del reposo en una vía horizontal. La derecha es positiva. La fuerza neta en cada carrito es constante durante dos segundos.",
+      "Compara las flechas moradas de A y B. La misma longitud indica la misma fuerza. ¿Cuánto cambia la velocidad de B, el más pesado, en dos segundos?",
+      "A y C tienen la misma masa. ¿Qué ocurre con la aceleración al duplicar la fuerza? Usa ambas filas.",
+      "Un carrito de 4 kg parte del reposo y alcanza 6 m/s en 3 s. Calcula la fuerza neta constante. Con la misma fuerza y el doble de masa, ¿qué velocidad alcanzaría en 3 s?"
+    ],
+    "zh-Hans": [
+      "同样的力为什么能让较轻的小车加速得更快？",
+      "根据速度记录计算加速度，用数据解释质量和合力对加速度的影响。",
+      "小车在水平轨道上从静止出发。规定向右为正方向，每辆车受到的合力在两秒内保持不变。",
+      "比较 A 和 B 的紫色箭头。长度相同表示合力相同。两秒内，较重的 B 车速度变化了多少？",
+      "A 和 C 的质量相同。合力变为两倍，加速度怎么变？用两行数据说明。",
+      "一辆质量为 4 kg 的小车从静止出发，3 秒后速度达到 6 m/s。恒定的合力是多少？若合力不变，质量加倍，3 秒后速度是多少？"
+    ]
+  },
+  "teacher": {
+    "criteria": [
+      "Use A/B to isolate mass and A/C to isolate force.",
+      "Use velocity change divided by elapsed time with correct units.",
+      "Justify the new case with net force and mass."
+    ],
+    "retry": "Distinguish velocity from its change per second.",
+    "access": "Use the numerical table in place of the arrows."
+  }
+}

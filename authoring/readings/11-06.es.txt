@@ -1,0 +1,20 @@
+El experimento de cambiar una pregunta
+Dos veces la misma respuesta
+El primer entrevistador pregunta si hay al menos un candidato aprobado. El segundo pregunta si hay al menos un rechazado. El evaluador que sabe que todos fueron aprobados responde a ambas preguntas: “al menos hay uno aprobado”.
+Al primer entrevistador le basta decir “sí” en el cuaderno. El segundo entrevistador no puede decir ni “sí” ni “no” porque no sabe si la afirmación es verdadera o falsa. Es un pequeño experimento que muestra que no todos tienen la misma capacidad para entender el significado de una frase o para interpretar una pregunta.
+
+Cómo una pregunta divide las posibilidades
+Imagina que cuatro personas se presentaron. El número de aprobados puede ser de 0 a 4, cinco casos posibles. La pregunta de si hay al menos un aprobado separa el caso 0 de los demás. La pregunta de si hay al menos un rechazado separa el caso 4 de los demás. Ambas preguntas tienen límites distintos.
+“Al menos un aprobado” elimina solo el caso 0. De los demás, 1, 2, 3, 4, en los primeros tres casos hay rechazados, y en el último no hay ninguno. Se puede verificar por qué la respuesta no aporta información suficiente para resolver la pregunta, analizando los casos posibles.
+
+Información y pertinencia
+En la cooperación en la conversación que Grice habla, hay la expectativa de que se ofrezca la cantidad de información necesaria y que se hable de forma adecuada al propósito de la conversación. Si alguien pregunta por el estado de una familia y el evaluador dice exactamente cuántas sillas hay en el salón de pruebas, aunque haya muchos hechos, eso no servirá de mucho.
+Por el contrario, una respuesta corta como “no” puede indicar claramente el destino de todos, dependiendo de la pregunta que siga. No se puede juzgar la fidelidad de la respuesta por el número de letras. Primero hay que definir claramente el propósito de la conversación.
+
+¿Quién está autorizado a decir qué?
+el primer principio es que evitas hablar más allá de los hechos verificados. El segundo es que exiges que la otra persona responda claramente a cualquier pregunta que quiera resolver. Si tienes acceso a todos los datos y también a la autoridad para presentar resultados, puedes decir que todos los casos pasaron y que no hay rechazos.
+Ahora cambia solo el conocimiento. Si el evaluador solo revisó los datos de un candidato, no puede decir sí o no a la segunda pregunta. En ese caso, decir "no pude verificarlo" no solo evita dar una conclusión falsa, sino que también ayuda a que la otra persona no se quede con una idea equivocada.
+
+Cuando el silencio ayuda
+Sabes que algo es así, pero no puedes decírselo, y no sabes que algo es así porque no lo sabes, son cosas distintas. Si los tratas como el mismo “no sé”, podrías proteger la información, pero también podrías crear una creencia equivocada sobre lo que sabe la persona que habla.
+Vuelve a las dos preguntas iniciales: en la primera, solo pregunta, en la segunda, solo cambia la información del hablante. Escribe la respuesta con solo la pregunta, luego con solo la información del hablante. Cuando no puedas resolver la duda del otro, decide hasta qué punto vas a explicar el motivo, y solo di ese motivo, y verás que en ese caso, el resultado se revela.

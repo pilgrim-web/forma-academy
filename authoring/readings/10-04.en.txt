@@ -1,0 +1,21 @@
+Two Copies, How Many Promises?
+A Split the Day Before the Deadline
+Gaon, a composer, promises to send a friend a copy of a score by Friday. In our thought experiment, a procedure on Thursday night produces two people who share Gaon’s memories and working habits. Both remember the final edit the piece needs. One heads to the north studio, the other to the south.
+On Friday morning the friend gets two calls. Both callers remember making the promise. Is the friend entitled to two copies? Could either caller walk away from the obligation? These questions may have different answers.
+
+The Logic of Identity
+Let G be the person before copying, and let N and S be the two people after the copy. If G is identical to N and G is identical to S, then by the symmetry and continuity of identity, N and S must also be identical. But while N is playing the piano, S is sleeping in a different city. By definition, they are two different people.
+This contradiction does not prove that psychological connections can't extend to two locations. On the contrary, it shows that when we assume psychological connections apply to both sides, it becomes difficult to establish numerical identity based solely on that connection.
+
+Parfit Shifts the Question
+Derek Parfit explored whether what we take to be important for survival must necessarily involve strict identity. If memory, intention, character, and plans are linked by appropriate causal relations, then a great deal of what matters in worrying about one's future can still be preserved.
+It would be strange to call a successful continuity situation a complete failure simply because the other side survived. This discomfort forces us to evaluate identity and psychological continuity separately.
+
+The Missing Link to Obligation
+"Two people had a memory of the agreement. Therefore, each should send one copy of the score." To complete this inference, we need to assume that every person who remembers the agreement acquires a full, independent duty to perform. We also need to explain the difference between someone who heard the agreement and someone who was present at the scene.
+Another linking principle could be established. It would be the ability and continuity of successors to preserve the trust established by the agreement, and jointly take responsibility for ensuring the originally expected outcome is realized once. Under this principle, even if two people have a mutual obligation to coordinate, the friend's final deliverable would still be just one copy.
+
+What If One Copy Sends It First?
+N sent the score completed at noon and the friend confirmed it was received properly. If S sends another version in the evening, that would create confusion about which version to use during Friday practice. This additional action could actually undermine the original agreement.
+Keep both assumptions: the two follow-ups are continuous, and the friend expected one complete version. Under those assumptions, argue against the conclusion that both must be fully carried out, and explain how it might even lead to the situation where neither side acts.
+Modify the principle of shared responsibility to allow for that.

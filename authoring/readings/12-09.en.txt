@@ -1,0 +1,20 @@
+Only One Editor Can Issue a Correction
+A Newsroom with Divided Authority
+Editor A published the wrong location and has no access to the correction tool. Editor B skipped the very same check, but B’s article happened to be accurate. Only B can update the website. Readers are still following the faulty map. “I take responsibility,” says A. “It wasn’t my story,” says B.
+What would it take for A’s words to help those readers? Someone has to flag the error, decide what to do, change the map and explain the correction. We often assume the person who caused the problem can do all of that. Here the assumption breaks down.
+
+Acting and Failing to Prevent
+Is there a morally significant difference between directly causing harmful outcomes and knowingly allowing ongoing harm, even when you could have intervened to stop it? This question goes beyond the distinction between active conduct and negligence. Even if you just sit still, you might violate your assigned monitoring duties. And even if you take active steps, you might still fail to reduce harm caused by someone else.
+We must separate the period before the error was discovered from the period after being notified. Simply having authority doesn't prove capability—there must also be a clear explanation of what you knew and what role you were assigned in order to establish specific duties.
+
+In Defense of Editorial Boundaries
+Just because someone has authority doesn't mean they should be allowed to edit any article at will—doing so could undermine editorial independence. Actions like altering another person's article without fact-checking or arbitrarily suppressing critical pieces could easily be disguised as emergency measures. The purpose of a duty editor's approval process is to prevent abuse of power.
+If we take this argument seriously, we still need to take the minimum possible actions while waiting for a colleague's review. For instance, we can flag an article as "under review" and preserve both the original and the revision history, giving readers a warning while temporarily holding off on judgment.
+
+The Costs of Waiting and Correcting
+When a performance is scheduled to start in five minutes, simply posting a warning doesn’t tell the reader where to go. If the venue’s latest notice can be immediately verified, that gives the correction stronger credibility. On the other hand, if there are two conflicting notices, a hasty change might mislead another group.
+The threshold for distinguishing between these two scenarios isn’t just about authority. It also involves the time needed for additional verification, how quickly misinformation spreads, how far back a correction can be undone, and the quality of current evidence. Changing just one of these factors can create a situation where a recommendation reverses itself.
+
+Who Owes Whom an Explanation?
+A finds the original notice, flags the error and explains to readers what happened. B corrects what can be verified or posts a warning. Management explains why only one person can edit the site and sets out a backup procedure for emergencies. Assigning these tasks doesn’t tell us who deserves the most blame.
+The strongest objection is that every urgent request could become an open-ended obligation for B. Would you make the same demand after B’s night shift ends? In your ruling, specify when the organization must take over and what costs your proposal still leaves someone to bear.

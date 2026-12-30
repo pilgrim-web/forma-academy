@@ -4,16 +4,17 @@
 <title>학년별 과정 · Forma Academy</title>
 <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="curriculum.css">
 <script defer src="publication.js"></script><script defer src="curriculum-data.js"></script><script defer src="curriculum.js"></script>
-</head><body>
-<header><a href="index.html">Forma Academy</a>　 /　 한국어 학년별 과정</header>
-<main>
+</head><body class="grade-page">
+<header><div class="shell"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Forma Academy</a><span>한국어 학년별 과정</span></div></header>
+<main class="shell">
 <nav aria-label="과목"></nav>
 <div class="banner">
-<div><label>과정 선택　<select id="grade"></select></label><h1></h1><p id="goal"></p></div>
+<img src="forma-learning.webp" width="1536" height="1024" alt="">
+<div><label>학년 선택　<select id="grade"></select></label><h1></h1><p id="goal"></p></div>
 <div class="counter"><b id="total"></b><progress aria-label="평가와 자기점검 완료"></progress><small>평가와 자기점검 완료</small></div>
 </div>
 <p class="hint">이 탭에서만 응답을 유지합니다. 새로고침이나 종료 전에 필요한 기록을 인쇄하세요. 연결 수업은 새 탭에서 열립니다. <button id="worksheet">빈 학습지 인쇄</button> <button id="report">기록 인쇄</button></p>
-<div class="workspace"><aside><h2>학습 순서</h2><button id="investigate" hidden></button><div id="steps"></div></aside><article tabindex="-1"></article></div>
+<div class="workspace"><aside><h2>학습 순서</h2><button id="investigate" hidden></button><a id="pilot" class="button primary" hidden target="_blank" rel="noopener"></a><div id="steps"></div></aside><article tabindex="-1"></article></div>
 <section id="award" hidden><label>표시할 이름 또는 별칭 <input id="name" maxlength="30" required></label> <button id="print">수료증 인쇄 · PDF</button>
 <div id="paper"><b>F O R M A　 A C A D E M Y</b><h2>Certificate of Completion</h2>자기주도 학습 과정 수료증<h3 id="student"></h3><hr><strong id="course"></strong><p id="evidence"></p><div id="date"></div><small>학습자 제출 및 자기점검에 근거한 비공인 기록입니다.<br>학교 학점, 공인 자격 또는 교사의 성취 판정을 부여하지 않습니다.</small></div></section>
 </main><section id="record"></section>

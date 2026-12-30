@@ -1,0 +1,49 @@
+# Rows by theme. Grades 8, 9, 11, 12
+Late bus mandatory|늦은 버스 탑승 의무|Autobús tardío obligatorio|必须乘末班车
+Half reserved by lottery|절반은 추첨 예약|Mitad por sorteo|一半抽签预留
+Equal odds for each position|세 위치의 확률 동일|Posiciones equiprobables|各位置等概率
+Minimum needed to live = 5|생존에 필요한 최솟값 5|Mínimo vital de 5|生存底线为5
+Both watched one replay|둘은 같은 녹화를 봄|Ambos vieron la misma grabación|两人看同一录像
+Sensor calibrated yesterday, rain today|어제 센서 보정, 오늘 비|Calibración ayer, lluvia hoy|昨天校准，今天下雨
+All trials on one model|한 모형만 반복 시험|Un solo modelo en todas las pruebas|只测试一个模型
+New climate doubles humidity|새 기후에서 습도 두 배|Se duplica la humedad|湿度翻倍
+Photo removable only after a year|사진 삭제는 1년 후 가능|Borrado solo tras un año|一年后才可删除
+Equivalent club without photos nearby|근처에 사진 없는 동등한 동아리|Club equivalente sin fotos cerca|附近有同类免拍社团
+Plain summary, no choice|쉬운 요약 제공, 선택권 없음|Resumen claro sin opción|摘要易懂，无选择
+Paper option with a two-day delay|종이 과제는 이틀 지연|Opción impresa dos días después|纸质作业晚两天
+One memory implanted|한쪽 기억은 이식됨|Un recuerdo implantado|一方记忆为植入
+Conflicting diaries|엇갈리는 일기 기록|Diarios contradictorios|日记相互矛盾
+Promise to repay one loan|한 건의 빚을 갚기로 약속|Promesa de pagar una deuda|承诺还一笔债
+Only one clone remembers the promise|한 명만 약속을 기억함|Solo una copia recuerda la promesa|只有一个副本记得承诺
+Shared home computer, one hour each|가족 공용 컴퓨터, 한 명당 한 시간|Equipo compartido, una hora por persona|共用电脑每人一小时
+School lends devices but no internet|학교 기기 대여, 인터넷 미제공|Préstamo sin internet|学校借电脑但无网络
+Unanimous vote|만장일치|Voto unánime|全票通过
+Future citizens demand a vote|미래 시민들의 투표 요구|Las generaciones siguientes exigen votar|新一代要求投票
+Receipt lacks a date|영수증 날짜 없음|Recibo sin fecha|收据无日期
+Store confirms amount only|가게는 금액만 확인|Tienda confirma solo el importe|店家只确认金额
+Reader asks if anyone failed|독자는 탈락자가 있는지 질문|Preguntan si alguien reprobó|读者问是否有人没通过
+Privacy rule bars exact counts|보호 규칙상 정확한 수 공개 금지|Se prohíbe publicar cifras exactas|隐私规则禁止公布确切人数
+Captain wrote the scoring rules|주장이 채점 규칙 작성|El capitán fijó los criterios|队长制定评分规则
+Lottery promised before tryouts|선발 전 추첨 약속|Sorteo prometido antes de las pruebas|选拔前已承诺抽签
+Prior promise to sibling|형제에게 먼저 약속|Promesa previa al hermano|已向手足承诺
+Help funded by public grant|공공 기금으로 지원|Ayuda con fondos públicos|公共资金资助
+Artist frames rain pattern|작가가 빗물 무늬에 액자를 씌움|Artista enmarca la huella de lluvia|艺术家装裱雨痕
+Audience sees identical photos only|관객은 똑같은 사진만 봄|Público solo ve fotos idénticas|观众只见相同照片
+Author changed views years later|작가가 몇 년 뒤 견해 변경|Autor cambia de opinión años después|作者多年后改变看法
+A reader cites a disputed translation|독자가 논란이 있는 번역문을 근거로 삼음|Una persona cita una traducción cuestionada|读者引用了有争议的译文
+Bins locked all day|하루 종일 잠긴 쓰레기통|Botes cerrados todo el día|垃圾桶全天上锁
+One class already cleaned yesterday|한 반은 어제 이미 청소함|Un grupo ya limpió ayer|一个班昨天已打扫
+Identical deadline pressure|두 사람의 마감 압박 동일|Misma presión de tiempo|截稿压力相同
+Only one editor can issue corrections|한 명만 정정 권한 보유|Solo uno puede publicar correcciones|只有一人能发布更正
+Only gardeners surveyed later|나중에 정원 참여자만 조사|Segunda encuesta solo a jardineros|后来只调查园丁
+Next class loses its play space|다음 학급은 놀이 공간 상실|El próximo grupo pierde su patio|下一班失去游戏场地
+Right to override every choice|모든 선택을 거부할 권리|Derecho a rechazar cada elección|每次都可拒绝
+Manual skills fade after a year|1년 뒤 직접 선택하는 능력 저하|Tras un año cuesta elegir sin ayuda|一年后自主选择能力下降
+Disturbance only during nesting|둥지를 트는 기간에만 방해|Molestia solo al anidar|仅筑巢期受干扰
+Trail fees fund habitat protection|입장료로 서식지 보호|Entradas financian la conservación|门票用于保护栖息地
+Restoration success probability 60%|복원 성공 확률 60%|Probabilidad de éxito del 60%|修复成功率60%
+Wetland also reduces flooding today|습지가 현재 홍수 피해도 줄임|El humedal también reduce inundaciones hoy|湿地现在也能防洪
+Team races a clock|팀 전체가 시간과 경쟁|Equipo contra reloj|团队与时间赛跑
+No time limit or scoring|시간 제한과 점수 없음|Sin reloj ni puntos|不限时不计分
+Pain report scripted, avoidance learned|통증 보고는 대본, 회피는 학습|Queja programada y evasión aprendida|诉痛预设，回避习得
+Robot pays a cost to avoid damage in silence|말없이 비용을 감수하며 손상 회피|Evita daños en silencio con un costo|默默付出代价避免损伤

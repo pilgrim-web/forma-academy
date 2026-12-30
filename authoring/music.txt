@@ -1,0 +1,24 @@
+Pulse and rests · Silence takes time too.|박과 쉼 · 쉬는 동안에도 박은 흘러요.|Pulso y silencio · El silencio también dura.|节拍与休止 · 休止也占时间。
+1101 1011
+Pitch · A higher frequency sounds higher.|음높이 · 진동수가 클수록 높은 소리가 나요.|Altura · A mayor frecuencia, más agudo el sonido.|音高 · 频率越高，音越高。
+1122 2211
+Contour · Trace the rises and falls of a melody.|가락선 · 가락이 오르내리는 모양을 따라가요.|Contorno · Sigue los ascensos y descensos de la melodía.|旋律线 · 追踪旋律的起伏。
+1232 3212
+Repetition · A motif is a short recognizable idea.|반복 · 동기는 귀에 익는 짧은 음악적 생각이에요.|Repetición · Un motivo es una idea musical breve y reconocible.|重复 · 动机是短小而可辨认的音乐想法。
+1212 1313
+Contrast · A change draws attention to a new phrase.|대조 · 변화가 새로운 악구를 돋보이게 해요.|Contraste · Un cambio destaca una frase nueva.|对比 · 变化使新的乐句更突出。
+1111 3303
+Tempo · Speed can change while the pattern stays the same.|빠르기 · 무늬가 같아도 연주 속도는 달라질 수 있어요.|Tempo · La velocidad puede variar sin cambiar el patrón.|速度 · 同一节奏型可以用不同速度演奏。
+1203 1203
+Dynamics · Loudness and pitch are different properties.|셈여림 · 소리의 크기와 높이는 달라요.|Dinámica · Intensidad y altura son distintas.|力度 · 响度与音高不同。
+1221 1221
+Placement · Move a sound to a different beat and listen for the shift.|소리의 위치 · 소리를 다른 박으로 옮겨 차이를 들어요.|Ubicación · Cambia un sonido de pulso y escucha el efecto.|位置 · 把音移到另一拍，听听变化。
+1010 0101
+Intervals · Compare the distance between successive pitches.|음정 · 이어지는 두 음의 높이 차이를 비교해요.|Intervalos · Compara la distancia entre notas sucesivas.|音程 · 比较相邻两个音的音高距离。
+1221 1331
+Question and answer · One phrase can respond to the shape of another.|문답 · 한 악구의 모양에 다른 악구가 응답할 수 있어요.|Pregunta y respuesta · Una frase puede responder a la forma de otra.|问答 · 一个乐句可以呼应另一个乐句的形状。
+1123 3321
+Variation · Keep a recognizable feature while changing another.|변주 · 한 특징을 남겨 두고 다른 특징을 바꿔요.|Variación · Conserva un rasgo reconocible y cambia otro.|变奏 · 保留一个可辨认的特点，改变另一个。
+1231 1031
+Form · A return to the opening creates an A–B–A structure.|형식 · 첫 악구로 돌아오면 A–B–A 형식이 돼요.|Forma · Volver a la primera frase crea la forma A–B–A.|曲式 · 回到开头的乐句就形成 A–B–A 结构。
+1231 3023

@@ -1,0 +1,20 @@
+Does a Benefit Count Less a Century from Now?
+The Trap in Comparing a Park and a Wetland
+The village has only enough funds for one project. If we build a park, residents can use it right away. If we restore a wetland, the main benefits will flow to future generations. Can we really say that people who choose the park have undervalued future generations?
+Different projects have different natures, beneficiaries, timing of benefits, and chances of success. Someone who knows more about parks might see a higher success rate. To test the moral weight of time, we’d have to temporarily set aside all the other differences.
+
+The Same Bench at Two Points in Time
+The first plan is to open a small park when children born this year turn fifteen. The second plan is to open the same park when children born thirty years from now turn fifteen. The number of users, living standards, costs, and success rates are all assumed to be the same, and it's stipulated that users from the earlier group cannot use the park later.
+Even under these conditions, if we give less weight to the benefits of the later group, the reason might simply be tied to when the benefit occurs. The concept of pure time preference refers to the issue of valuing different times differently—even after removing all other differences.
+
+What Goes into a Discount Rate?
+When comparing future benefits to their present value, we often use a discounting calculation. For example, dividing 105 from one year in the future by 1.05 gives us 100, the value today. This is the arithmetic result when a 5% rate is applied. The question is, what rate should we use?
+The possibility of using current resources to generate more resources, the expectation that future people will be wealthier, and the risk that a business might fail—all these are separate reasons. If we've already included these factors in cost or success probability, and then apply the same reasons again for discounting, we're effectively double-counting one condition.
+
+The Case for Urgent Needs Today
+Right now, the village has no safe places for children to play, and if we assume that future residents will already have several parks available, the argument for building parks first grows stronger. However, the core of this shift is not the urgency itself, but the present community's lack of resources.
+If we flip the situation and imagine future generations facing even greater space shortages due to extreme heat, the same need-based principle can justify future investments. It's a case where the principle remains, but the conclusion changes.
+
+Keeping Numbers and Values Distinct
+Let’s figure out who can benefit from wetland improvements and in what units—starting with the original plan. If it’s hard to measure rest periods and ecosystem recovery in the same unit, instead of just adding them up, we can first establish the minimum requirements each project must meet.
+When evaluating the premise that "future benefits are uncertain," compare it against a clear, certain benefit versus a benefit that’s immediate but easily lost. By presenting both future predictions and judgments about future values under different assumptions, it becomes clear which side the counterexamples point to.
