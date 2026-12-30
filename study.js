@@ -2,6 +2,16 @@ const moneyCourseLabel = 'Money & Economics|돈과 경제|Dinero y economía|货
 
 function localizeStudy(translate) {
   localizeCourses(translate);
+  queueMicrotask(refreshRoomPractice);
+  const room=document.body.dataset.subject;
+  const featured={math:['math-8','lesson-69','그래프와 요금'],physics:['physics-8','lesson-force','수레 실험'],economy:['economy-12','week-1','기회비용']}[room];
+  const entry=document.querySelector('#pilot');
+  if(featured&&entry){
+    const [key,anchor,title]=featured;
+    entry.hidden=document.documentElement.lang!=='ko'||!lessonVisible(room,anchor);
+    entry.href='pilot.html?lesson='+key;
+    entry.textContent='대표 수업 · '+title+' ↗';
+  }
   document.querySelector(".room-title").textContent = translate(courseNames[document.body.dataset.subject]);
   const labels = {
     '[data-footer="donate"]': 'Give with Zelle|Zelle 후원|Donar con Zelle|通过 Zelle 捐赠',

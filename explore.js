@@ -140,8 +140,8 @@
     const pilot=el('pilot');
     if(pilot){
       const key=activity.key+'-'+(grade+4);
-      const name={'biology-4':'잎과 물의 이동','biology-9':'생물다양성','communication-8':'엇갈린 진술'}[key];
-      pilot.hidden=state.lang!=='ko'||!name||!lessonVisible(activity.key,'unit-'+({'biology-4':2,'biology-9':72,'communication-8':51}[key]));
+      const name={'biology-4':'잎과 물의 이동','biology-9':'생물다양성','communication-8':'엇갈린 진술','philosophy-5':'공평한 분배','music-6':'박과 쉼'}[key];
+      pilot.hidden=state.lang!=='ko'||!name||!lessonVisible(activity.key,'unit-'+({'biology-4':2,'biology-9':72,'communication-8':51,'philosophy-5':13,'music-6':25}[key]));
       if(!pilot.hidden){
         pilot.href='pilot.html?lesson='+key;
         pilot.textContent='시범 수업 · '+name+' ↗';

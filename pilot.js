@@ -64,15 +64,20 @@ const lessons={
 const $=s=>document.querySelector(s), page=$('article');
 const review=new URLSearchParams(location.search).has('review');
 const key=new URLSearchParams(location.search).get('lesson')||'biology-4';
+for(const [id,c] of Object.entries(newCourses)){
+ const tasks=c.cases.map(([title,text,,answer])=>[title,text,null,answer]);
+ lessons[id]={...c,tasks:tasks.slice(0,3)};
+ pilotDepth[id]={...c,later:tasks[3],extra:c.cases.map(r=>r[2]),probes:c.cases.map(r=>r[4])};
+}
 const lesson=Object.hasOwn(lessons,key)&&lessons[key];
 const [subject,grade]=key.split('-'),talk=subject==='communication';
 const local=['file:'].includes(location.protocol)||['localhost','127.0.0.1'].includes(location.hostname);
-if(!lesson||(!local&&publication[subject]?.status!=='published')||publication[subject].hiddenLessons.includes('unit-'+lesson.unit)){
+if(!lesson||(!local&&publication[subject]?.status!=='published')||publication[subject].hiddenLessons.includes(lesson.anchor?.replace(/-reader$/,'')||'unit-'+lesson.unit)){
  document.querySelector('main').textContent='현재 열려 있는 수업이 아닙니다.';return;
 }
 document.body.dataset.subject=subject;
-$('#back').href=subject+'.html#unit-'+lesson.unit;
-$('#intro strong').textContent=(talk?'소통의 기술':'생물학')+' · '+grade+'학년 · 약 '+lesson.time+'분 · 시범 수업';
+$('#back').href=subject+'.html#'+(lesson.anchor||'unit-'+lesson.unit);
+$('#intro strong').textContent=(lesson.subject||(talk?'소통의 기술':'생물학'))+' · '+grade+'학년 · 약 '+lesson.time+'분 · 시범 수업';
 document.title=$('h1').textContent=lesson.title;
 $('#intro p').textContent=lesson.goal;
 const depth=pilotDepth[key];
@@ -97,7 +102,7 @@ try{
 }catch{ $('#status').textContent='기기 저장을 사용할 수 없어요. 기록을 인쇄하세요.' }
 if(review){
  $('#back').href='pilot-review.html';
- $('#back').textContent='세 수업 목록';
+ $('#back').textContent='대표 수업 목록';
  $('aside label').hidden=$('aside small').hidden=$('#print').hidden=true;
  $('#status').textContent='검토용 화면입니다. 순서에 관계없이 열 수 있으며 답을 저장하지 않습니다.';
  labels[4]='평가 기준';
@@ -146,7 +151,7 @@ function checkpoint(w,n){
   if(choice){
    input.add(new Option('고르세요',''));
    opts.forEach((v,k)=>input.add(new Option(v,String(k))));
-  }else{input.type='number';input.inputMode='numeric';input.min=0}
+  }else{input.type='number';input.inputMode='decimal';input.step='any'}
   input.value=w.responses?.[j]??'';
   input.onchange=()=>{w.responses??=[];w.responses[j]=input.value;save()};
   const note=add(section,'small');
@@ -175,7 +180,7 @@ function teach(){
  }
  add(page,'h3',talk?'먼저 한 대화를 읽어 볼까요?':'함께 살펴보기');
  add(page,'p',lesson.model,'example');
- pilotLab(page,key);
+ if(lesson.cases)courseLab(page,key);else pilotLab(page,key);
  chapters(depth.after);
  add(page,'h3',lesson.practice);
  const group=add(page,'div','','actions'),msg=add(page,'p');msg.setAttribute('role','status');
@@ -229,6 +234,20 @@ function task(i){
  }
  add(page,'blockquote',caseText);
  if(rows)draw(rows);
+ if(key==='music-6'){
+  const box=add(page,'section','','lab');
+  const d=rhythm(box,lesson.cases[n][5]);
+  if(!review){
+   if(w.symbols)d.open=true;
+   d.ontoggle=()=>{if(d.open&&!w.submitted){w.symbols=true;save()}};
+   if(!w.submitted){
+    const performed=add(add(box,'label',' 직접 손뼉이나 악기로 연주했어요.'),'input');
+    performed.type='checkbox';performed.parentElement.prepend(performed);performed.checked=!!w.played;
+    performed.onchange=()=>{w.played=performed.checked;save()};
+   }
+  }
+ }
+ if(key==='math-8')plotLine(page,lesson.cases[n][5],n>=2);
  if(key==='biology-4'&&n===1)add(page,'small','가상 자료 · 두 병 모두 입구를 막고 같은 시간 동안 같은 빛과 온도에 두었어요.');
  add(page,'p',depth.extra[n]);
  if(!w.started){w.started=Date.now();save()}
@@ -318,8 +337,13 @@ function report(parent){
    add(parent,'p',lesson.tasks[i][1]+' '+depth.extra[i]);
    for(const [name,...values] of lesson.tasks[i][2]||[])add(parent,'p',name+' · '+(values.length===1?values[0]+' mL':values.map((v,j)=>'가나다'[j]+' '+v).join(', ')));
   }
+  if(key==='math-8'&&(w.submitted||w.draft)){
+   const [x,y,m,b,end]=lesson.cases[i][5];
+   add(parent,'p',x+' / '+y+'　'+Array.from({length:end+1},(_,t)=>'('+t+','+(m*t+b)+')').join(' '));
+  }
   if(w.hint)add(parent,'p','힌트 열람 '+new Date(w.hint).toLocaleString('ko-KR')+' · 이전 초안 '+(w.before||'없음'));
   if(!w.submitted){add(parent,'p',w.draft?'작성 중 · '+w.draft:'미제출');return}
+  if(key==='music-6')add(parent,'small',(w.symbols?'기호 참고':'기호 미열람')+' · '+(w.played?'연주 자기보고':'연주 미확인')+' · 청음·연주 관찰 대기');
   add(parent,'strong',mode(w,i)+' · '+new Date(w.submitted).toLocaleString('ko-KR'));
   add(parent,'blockquote',w.first);
   if(w.started)add(parent,'small','과제 열람부터 첫 답까지 '+Math.max(0,Math.round((w.submitted-w.started)/1000))+'초 · 자리 비운 시간 포함');
@@ -331,7 +355,7 @@ function report(parent){
  });
 }
 function render(){
- clearInterval(timer);
+ clearInterval(timer);stopRhythm();
  const nav=$('nav');nav.replaceChildren();page.replaceChildren();
  labels.forEach((v,i)=>{
   const b=button(nav,v,()=>go(i));

@@ -61,3 +61,8 @@ summary{cursor:pointer;font-weight:650}
 @media(min-width:741px) and (min-height:700px){.desk aside{position:sticky;top:16px}}
 .lab input.probe{display:block;width:9em;max-width:100%;height:auto;padding:10px;border:1px solid var(--line);border-radius:12px;font:inherit}
 .lab select.probe{display:block;width:100%;white-space:normal}
+.reviews .math div{background-position:0 center}
+.reviews .physics div{background-position:33.333% center}
+.reviews .economy div{background-position:66.667% center}
+.reviews .philosophy div,.reviews .music div{background-image:url("arts.svg");background-size:300% 100%;background-position:left}
+.reviews .music div{background-position:center}

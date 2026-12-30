@@ -109,7 +109,7 @@ const server=http.createServer((req,res)=>{
       }
       if(page==='physics'||page==='economy'){
         await p.goto(base+(page==='physics'?'physics.html#lesson-speed':'economy.html#week-1'));
-        await p.locator('.inquiry-check summary').click();
+        await p.locator('.inquiry-check:not(#retrieval) summary').click();
       }
       if(page==='math'){
         await p.goto(base+'math.html#lesson-7');
@@ -117,7 +117,7 @@ const server=http.createServer((req,res)=>{
         await p.locator('#explore svg').first().waitFor();
         assert(await p.locator('#explore svg *').count()>0);
         await p.click('.menu6 [data-tab="2"]');
-        await p.locator('.inquiry-check summary').click();
+        await p.locator('.inquiry-check:not(#retrieval) summary').click();
         await p.click('.menu6 [data-tab="4"]');
         await p.locator('#start').click();
         const cell=p.locator('.cell').first();

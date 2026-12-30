@@ -16,6 +16,7 @@
   <script src="purify.js" defer></script>
   <script src="render.js" defer></script>
   <script src="subjects/math/textbook.js" defer></script>
+  <script src="retrieval.js" defer></script>
   <script src="study.js" defer></script>
   <link rel="stylesheet" href="reading.css">
   <script src="reading.js" defer></script>
@@ -49,7 +50,9 @@
     <aside class="study-sidebar">
       <label for="course" id="outline">학습 목차</label>
       <select id="course"></select>
+      <a data-online-only class="button primary" id="pilot" hidden target="_blank" rel="noopener"></a>
       <nav id="lessons" aria-labelledby="outline"></nav>
+      <details id="retrieval" class="inquiry-check" hidden></details>
     </aside>
     <article id="lesson-content" class="study-article" tabindex="-1">
       <noscript>이 학습실을 사용하려면 JavaScript를 켜 주세요.</noscript>

@@ -8,13 +8,28 @@
   biology:['관찰과 추론을 구분하고 생물의 구조와 변화를 설명합니다.','관찰한 사실과 그 사실로 설명할 수 있는 것','그림에 관계를 화살표로 표시하고 아직 모르는 것을 찾아보세요.'],
   economy:['사료와 수치를 대조하고 선택의 비용과 수혜자를 분석합니다.','자료의 출처, 판단 근거와 다른 선택의 비용','다른 집단의 반론을 쓰고 어떤 자료가 생기면 결론을 바꿀지 설명하세요.']
  };
+ Object.assign(methods,{
+  philosophy:['규칙을 정하고 반례를 만나면 적용 범위를 다시 따집니다.','내 주장과 이유, 가장 강한 반론','내 규칙이 불리하게 작용하는 위치에서도 유지할 이유를 쓰세요.'],
+  communication:['상대의 말을 확인하고 듣는 사람에 맞춰 다시 전합니다.','내가 전할 말과 상대가 정정한 내용','다른 청중에게 다시 말하고 반응에 따라 한 문장을 바꾸세요. 실제로 말하지 못했다면 원고라고 적으세요.'],
+  music:['듣고 표현한 뒤 달라진 순간을 찾아 다시 연주합니다.','들은 위치와 직접 해 본 부분','한 요소만 바꿔 다시 연주하세요. 듣기·연주 없이 기호만 본 경우에는 그 사실을 적으세요.']
+ });
  const criteria={
   math:['그림이나 식으로 나타낸 양','다른 풀이, 대입 또는 반례를 이용한 확인'],
   physics:['같게 둔 조건과 비교한 값','예상과 관찰의 차이나 측정의 한계'],
   biology:['직접 관찰했거나 자료에서 읽은 사실','자료가 뒷받침하는 설명과 더 필요한 관찰'],
   economy:['자료명과 계산에 사용한 단위·기준량','이익과 비용을 부담하는 집단, 반론에 대한 답']
  };
- const subjects=Object.keys(academyCourses).filter(id=>publication[id]?.status==='published');
+ Object.assign(criteria,{
+  philosophy:['주장과 근거를 잇는 전제','반대 입장을 공정하게 다룬 부분'],
+  communication:['청중과 변하지 않은 사실','상대 질문에 따라 수정한 문장'],
+  music:['다시 들을 위치와 근거','바꾼 요소와 표현 의도']
+ });
+ const preview=(location.protocol==='file:'||['localhost','127.0.0.1','[::1]'].includes(location.hostname))&&new URLSearchParams(location.search).get('review')==='1';
+ if(preview){
+  Object.assign(academyCourses,renewalData.special);
+  $('header .shell > span').textContent='한국어 학년별 과정 · 로컬 검토본';
+ }
+ const subjects=Object.keys(academyCourses).filter(id=>preview||publication[id]?.status==='published');
  let id,grade,course,state;
  const youngGrade=()=>grade==='K'||Number(grade)<=3;
  const evidence=()=>id==='economy'&&grade!=='12'?'표에서 읽은 값과 선택한 이유':methods[id][1];
@@ -65,11 +80,11 @@
   for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',b.dataset.id===id);
   $('h1').textContent=course.title;$('#goal').textContent=id==='economy'&&grade!=='12'?(grade==='5'?'한정된 돈으로 선택하고 포기한 것과 얻은 것을 설명해요.':'기간과 단위를 통일해 예산과 거래량을 비교합니다.'):methods[id][0];
   const pilot=$('#pilot');
-  const unit={'biology-4':2,'biology-9':72}[key];
-  pilot.hidden=!unit||publication[id].hiddenLessons.includes('unit-'+unit);
+  const featured={'music-6':['unit-25','박과 쉼'],'philosophy-5':['unit-13','공평한 분배'],'communication-8':['unit-51','엇갈린 진술'],'biology-4':['unit-2','잎과 물의 이동'],'biology-9':['unit-72','생물다양성'],'math-8':['lesson-69','그래프와 요금'],'physics-8':['lesson-force','수레 실험'],'economy-12':['week-1','기회비용']}[key];
+  pilot.hidden=!featured||publication[id].hiddenLessons.includes(featured[0]);
   if(!pilot.hidden){
    pilot.href='pilot.html?lesson='+key;
-   pilot.textContent='시범 탐구 · '+(unit===2?'잎과 물의 이동':'생물다양성')+' ↗';
+   pilot.textContent='대표 수업 · '+featured[1]+' ↗';
   }
   const added=course.steps.findIndex(s=>s.phase==='개념');
   const jump=$('#investigate');
@@ -87,9 +102,28 @@
   article.focus({preventScroll:true});
   article.scrollIntoView({block:'start'});
  }
+ function transferTask(item,[topic,prompt,guide]){
+  const box=add(article,'section');
+  add(box,'h3','새 자료로 확인 · '+topic);
+  add(box,'small','선택 연습 · 기존 평가와 수료 조건에는 영향을 주지 않아요.');
+  add(box,'p',prompt);
+  if(!item.transferFirst){
+   const t=field(box,'예시를 보기 전 내 생각',item.transferDraft,v=>item.transferDraft=v);
+   t.required=false;
+   button(box,'첫 답 남기고 해설 확인',()=>{
+    if(!t.value.trim()){t.focus();return}
+    item.transferFirst=t.value;render();article.querySelector('section:last-of-type').scrollIntoView({block:'center'});
+   });
+  }else{
+   add(box,'p','첫 답 · '+item.transferFirst);
+   add(box,'blockquote',guide);
+   field(box,'보완한 근거와 아직 확인할 점',item.transferRevision,v=>item.transferRevision=v).required=false;
+  }
+ }
  function render(){
   const i=state.index,step=course.steps[i],item=state.items[i],done=state.items.filter(x=>x.complete).length;
   const all=done===course.steps.length;
+  const extra=renewalData.transfer[id+'-'+grade];
   $('#total').textContent=done+' / '+course.steps.length;
   $('progress').max=course.steps.length;$('progress').value=done;
   $('#steps').replaceChildren();
@@ -98,7 +132,7 @@
    b.setAttribute('aria-current',i===j);
    if(i===j)$('#steps').scrollLeft=b.offsetLeft-$('#steps').offsetLeft;
   });
-  $('#award').hidden=!all;
+  $('#award').hidden=!all||!!renewalData.special[id];
   if(all){
    state.date??=new Date().toLocaleDateString('ko-KR');
    $('#date').textContent=state.date;$('#course').textContent=title();
@@ -108,6 +142,7 @@
   article.replaceChildren();
   add(article,'small',academyCourses[id].label+'　/　'+stages[step.kind]+'　·　'+(i+1)+' / '+course.steps.length);
   add(article,'h2',name(step,i));
+  if(renewalData.special[id])add(article,'small','검토본 · 자기점검 기록입니다. 글만으로 발표·청음·연주 수행을 판정하지 않습니다. 수료증은 발급하지 않습니다.');
   if(step.kind==='Q'&&id==='economy'&&grade==='12')add(article,'small','A에서 원자료를 확인하고 B에서 다른 상황을 해석하세요. 아래 계산 수치는 수업용 가상 자료입니다.');
   if(i===0){
    add(article,'blockquote','시작 전　'+course.readiness);
@@ -132,6 +167,10 @@
     const a=add(box,'a',l.topic+' ↗');a.target='_blank';a.rel='noopener';a.href=id+'.html'+(['math','physics'].includes(id)?'?read=1':'')+'#'+l.anchor;
     add(box,'p',l.task);
     const detail=add(box,'details');
+    detail.ontoggle=()=>{
+     if(!detail.open||item.complete||item.submitted)return;
+     item.viewed??={};item.viewed[l.anchor]=true;
+    };
     add(detail,'summary',youngGrade()?'생각 비교하기':'풀이와 판단 근거');
     add(detail,'p',l.guide);
     if(!item.complete&&!item.submitted){
@@ -163,6 +202,10 @@
    add(article,'p',item.mode+' · '+item.review);
    add(article,'h3',step.kind==='F'?'더 깊이 탐구하기':'다른 상황에서도 확인하기');
    add(article,'p',step.kind==='F'?course.extension:methods[id][2]);
+   if(step.kind==='M'&&extra)transferTask(item,extra);
+   if(all&&renewalData.special[id]){
+    button(article,'기록 인쇄',()=>$('#report').click());return;
+   }
    const next=state.items.findIndex((x,j)=>j>i&&!x.complete);
    const fallback=next<0?state.items.findIndex(x=>!x.complete):next;
    add(article,'br');
@@ -247,7 +290,12 @@
   state.items.forEach((x,i)=>{
    const s=course.steps[i];add(page,'h2',name(s,i)+' · '+(x.complete?'자기점검 완료':'미완료'));
    for(const l of s.links.filter(visible))add(page,'p',(x.work[l.anchor]?'✓ ':'□ ')+l.topic+' · '+l.task);
+   if(x.transferFirst||x.transferDraft){
+    add(page,'p',renewalData.transfer[id+'-'+grade][1]);
+    add(page,'p','추가 도전 · '+(x.transferFirst||x.transferDraft)+' / 보완 · '+(x.transferRevision||'미작성'));
+   }
    if(x.observation)add(page,'p','탐구 기록　'+x.observation);
+   if(x.viewed)add(page,'p','활동 풀이 열람 · '+Object.keys(x.viewed).join(', '));
    if(!x.answer&&!x.submitted)return;
    add(page,'p',s.prompt);
    for(const a of [...x.history,x])add(page,'p',(a.mode||'초안')+'　'+a.answer+'\n자기점검　'+(a.review||'미작성'));

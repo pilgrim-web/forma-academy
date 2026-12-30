@@ -9,7 +9,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{pat
    await p.setViewportSize({width,height:900});
    await p.goto(pathToFileURL('pilot-review.html').href);
    const links=await p.locator('.reviews a.button-quiet').evaluateAll(nodes=>nodes.map(n=>n.href));
-   assert.equal(links.length,3);
+   assert.equal(links.length,8);
    for(const [i,url] of links.entries()){
     await p.goto(url);
     const sliders=p.locator('.lab input');
@@ -18,7 +18,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{pat
     }else if(i===1){
      await p.locator('.questions button').nth(1).click();await p.locator('.questions button').nth(2).click();
      assert.match(await p.innerText('.lab'),/오늘 입장/);
-    }else{
+    }else if(i===2){
      await sliders.nth(2).press('Home');
      for(let x=0;x<3;x++)await sliders.first().press('ArrowRight');
      assert.match(await p.innerText('.lab [role=status]'),/총 10그루 · 관찰 2종/);
